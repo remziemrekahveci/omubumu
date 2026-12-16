@@ -558,3 +558,11 @@ kbd {
   /* Animasyon kapalıyken tur adı sabit görünsün (aksi halde son kare opacity:0 kalır) */
   .round-splash span { animation: none !important; }
 }
+
+/* Telefonda kategori kartları daha basık olsun, hepsi kolay görünsün */
+@media (max-width: 600px) {
+  .cat-grid { gap: 10px; }
+  .cat-card .photo { aspect-ratio: 16 / 9; }
+  .cat-title { font-size: 22px; }
+  .cat-info { padding: 36px 16px 12px; }
+}

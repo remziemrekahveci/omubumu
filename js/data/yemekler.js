@@ -8,6 +8,7 @@ window.CATEGORIES.push({
   noun: "Türk yemeği",
   question: "Hangisini yersin?",
   intro: "İki lezzet, tek seçim. Her eşleşmede birini ele, en sevdiğin yemek kalana kadar devam et.",
+  cover: "iskender",
   items: [
     { id: "doner", name: "Döner", tag: "Sokak lezzeti", wiki: "Döner" },
     { id: "lahmacun", name: "Lahmacun", tag: "Hamur işi", wiki: "Lahmacun" },

@@ -3067,5 +3067,391 @@ window.IMAGES = {
    "author": "Serkan Yakın",
    "license": "CC BY-SA 3.0"
   }
+ },
+ "yeni-sanatcilar": {
+  "mustafa-ceceli": {
+   "src": "img/yeni-sanatcilar/mustafa-ceceli.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mustafa_Ceceli.jpg",
+   "author": "kucukcekmece",
+   "license": "CC BY-SA 2.0"
+  },
+  "simge": {
+   "src": "img/yeni-sanatcilar/simge.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Simge_-_15._Radyo_Bo%C4%9Fazi%C3%A7i_%C3%96d%C3%BClleri_(cropped).jpg",
+   "author": "MHIRM",
+   "license": "CC BY-SA 3.0"
+  },
+  "aleyna-tilki": {
+   "src": "img/yeni-sanatcilar/aleyna-tilki.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Aleyna_Tilki.png",
+   "author": "DİMES",
+   "license": "CC BY 3.0"
+  },
+  "ezhel": {
+   "src": "img/yeni-sanatcilar/ezhel.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ezhel_-_15._Radyo_Bo%C4%9Fazi%C3%A7i_%C3%96d%C3%BClleri_(2).jpg",
+   "author": "MHIRM",
+   "license": "CC BY-SA 3.0"
+  },
+  "edis": {
+   "src": "img/yeni-sanatcilar/edis.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Edis_-_15._Radyo_Bo%C4%9Fazi%C3%A7i_%C3%96d%C3%BClleri_(1)_-_cropped.jpg",
+   "author": "MHIRM",
+   "license": "CC BY-SA 3.0"
+  },
+  "buray": {
+   "src": "img/yeni-sanatcilar/buray.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Singer_Buray_Ho%C5%9Fs%C3%B6z_2022.jpg",
+   "author": "Shadow4dark",
+   "license": "CC0"
+  },
+  "oguzhan-koc": {
+   "src": "img/yeni-sanatcilar/oguzhan-koc.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:O%C4%9Fuzhan_Ko%C3%A7_(cropped).jpg",
+   "author": "Assassin2005727",
+   "license": "CC BY-SA 4.0"
+  },
+  "murat-dalkilic": {
+   "src": "img/yeni-sanatcilar/murat-dalkilic.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Murat_Dalk%C4%B1l%C4%B1%C3%A7_Harbiye_2016.jpg",
+   "author": "Emre Kara",
+   "license": "CC BY 2.0"
+  },
+  "sinan-akcil": {
+   "src": "img/yeni-sanatcilar/sinan-akcil.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Sinan_Ak%C3%A7%C4%B1l_-_%C4%B0%C5%9Fte_Benim_Stilim_-_2016_(1).png",
+   "author": "İşte Benim Stilim",
+   "license": "CC BY 3.0"
+  },
+  "gokhan-turkmen": {
+   "src": "img/yeni-sanatcilar/gokhan-turkmen.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:G%C3%B6khan_T%C3%BCrkmen.jpg",
+   "author": "Sabri76",
+   "license": "CC0"
+  },
+  "reynmen": {
+   "src": "img/yeni-sanatcilar/reynmen.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Reynmen_M%C3%BCzikonair.jpg",
+   "author": "Müzikonair",
+   "license": "CC BY 3.0"
+  },
+  "zeynep-bastik": {
+   "src": "img/yeni-sanatcilar/zeynep-bastik.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Zeynep_Bast%C4%B1k_(February_2020).png",
+   "author": "Müzikonair",
+   "license": "CC BY 3.0"
+  },
+  "irem-derici": {
+   "src": "img/yeni-sanatcilar/irem-derici.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C4%B0rem_Derici.jpg",
+   "author": "Serkan Yakın",
+   "license": "CC BY-SA 3.0"
+  },
+  "merve-ozbey": {
+   "src": "img/yeni-sanatcilar/merve-ozbey.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Merve_%C3%96zbey_2017_(2)_-_cropped.png",
+   "author": "Merve Özbey",
+   "license": "CC BY 3.0"
+  },
+  "lvbel-c5": {
+   "src": "img/yeni-sanatcilar/lvbel-c5.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Lvbel_C5_(2023)_(cropped).png",
+   "author": "Mixtape Madness",
+   "license": "CC BY 3.0"
+  },
+  "semicenk": {
+   "src": "img/yeni-sanatcilar/semicenk.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Semicenk_(Dec_2024)_(cropped).png",
+   "author": "Magazin Burada",
+   "license": "CC BY 3.0"
+  },
+  "mabel-matiz": {
+   "src": "img/yeni-sanatcilar/mabel-matiz.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mabel_Matiz_-_15._Radyo_Bo%C4%9Fazi%C3%A7i_%C3%96d%C3%BClleri_(1)_-_cropped.jpg",
+   "author": "MHIRM",
+   "license": "CC BY-SA 3.0"
+  },
+  "mehmet-erdem": {
+   "src": "img/yeni-sanatcilar/mehmet-erdem.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sezen_Aksu_ile_Mehmet_Erdem_2012.jpg",
+   "author": "Lubunya",
+   "license": "CC BY-SA 4.0"
+  },
+  "manus-baba": {
+   "src": "img/yeni-sanatcilar/manus-baba.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Manu%C5%9F_Baba_-_24.3.17.jpg",
+   "author": "Onur",
+   "license": "CC BY-SA 4.0"
+  },
+  "can-bonomo": {
+   "src": "img/yeni-sanatcilar/can-bonomo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:CanBonomo.jpg",
+   "author": "Maneki Neko",
+   "license": "CC BY-SA 3.0"
+  },
+  "emir-can-igrek": {
+   "src": "img/yeni-sanatcilar/emir-can-igrek.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emir_Can_%C4%B0%C4%9Frek_-_26.11.21b.jpg",
+   "author": "Onur",
+   "license": "CC BY-SA 4.0"
+  },
+  "kalben": {
+   "src": "img/yeni-sanatcilar/kalben.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kalben_-_IF_-_13.10.15_(1).jpg",
+   "author": "Onur",
+   "license": "CC BY-SA 4.0"
+  },
+  "cakal": {
+   "src": "img/yeni-sanatcilar/cakal.png",
+   "page": "https://commons.wikimedia.org/wiki/File:%C3%87akal_at_M%C3%BCzikonair_%C3%96d%C3%BClleri_2021.png",
+   "author": "Müzikonair",
+   "license": "CC BY 3.0"
+  },
+  "saniser": {
+   "src": "img/yeni-sanatcilar/saniser.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C5%9Ean%C4%B1%C5%9Fer_-_A%C3%9CAKS_-_23.11.18_(cropped).jpg",
+   "author": "Onur",
+   "license": "CC BY-SA 4.0"
+  },
+  "melike-sahin": {
+   "src": "img/yeni-sanatcilar/melike-sahin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Melike_%C5%9Eahin_4.jpg",
+   "author": "Jwslubbock",
+   "license": "CC BY-SA 4.0"
+  },
+  "derya-ulug": {
+   "src": "img/yeni-sanatcilar/derya-ulug.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Derya_Ulu%C4%9F_(Mar_2024)_(cropped).png",
+   "author": "Müzikonair",
+   "license": "CC BY 3.0"
+  },
+  "fatma-turgut": {
+   "src": "img/yeni-sanatcilar/fatma-turgut.webp",
+   "page": "https://commons.wikimedia.org/wiki/File:FATMA_TURGUT.webp",
+   "author": "Blank information",
+   "license": "CC BY-SA 4.0"
+  },
+  "yuzyuzeyken-konusuruz": {
+   "src": "img/yeni-sanatcilar/yuzyuzeyken-konusuruz.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Y%C3%BCzy%C3%BCzeyken_Konu%C5%9Furuz_-_17.7.18.jpg",
+   "author": "Onur",
+   "license": "CC BY-SA 4.0"
+  },
+  "dolu-kadehi-ters-tut": {
+   "src": "img/yeni-sanatcilar/dolu-kadehi-ters-tut.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oastabis_x_Dolu_Kadehi_Ters_Tut.jpg",
+   "author": "Oastabiss",
+   "license": "CC BY-SA 4.0"
+  },
+  "model": {
+   "src": "img/yeni-sanatcilar/model.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Model_(6714545707).jpg",
+   "author": "Küçükçekmece",
+   "license": "CC BY-SA 2.0"
+  },
+  "can-ozan": {
+   "src": "img/yeni-sanatcilar/can-ozan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Can_Ozan_-_22.11.19.jpg",
+   "author": "Onur",
+   "license": "CC BY-SA 4.0"
+  },
+  "norm-ender": {
+   "src": "img/yeni-sanatcilar/norm-ender.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Norm_Ender.jpg",
+   "author": "Carpuzzz",
+   "license": "CC BY-SA 3.0"
+  },
+  "irmak-arici": {
+   "src": "img/yeni-sanatcilar/irmak-arici.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Irmak_Ar%C4%B1c%C4%B1.jpg",
+   "author": "Müzikonair",
+   "license": "CC BY 3.0"
+  },
+  "anil-piyanci": {
+   "src": "img/yeni-sanatcilar/anil-piyanci.png",
+   "page": "https://commons.wikimedia.org/wiki/File:An%C4%B1l_Piyanc%C4%B1.png",
+   "author": "Kargaşa",
+   "license": "CC BY 3.0"
+  },
+  "allame": {
+   "src": "img/yeni-sanatcilar/allame.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Allame.jpg",
+   "author": "Oltnilhn",
+   "license": "CC BY-SA 4.0"
+  },
+  "contra": {
+   "src": "img/yeni-sanatcilar/contra.png",
+   "page": "https://commons.wikimedia.org/wiki/File:%C3%87a%C4%9Fda%C5%9F_Terzi_(cropped).png",
+   "author": "Rıdvan Baysal",
+   "license": "CC BY 3.0"
+  },
+  "sansar-salvo": {
+   "src": "img/yeni-sanatcilar/sansar-salvo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sansar_Salvo_-_Noxus_-_12.6.15.jpg",
+   "author": "Onur",
+   "license": "CC BY-SA 4.0"
+  },
+  "yasli-amca": {
+   "src": "img/yeni-sanatcilar/yasli-amca.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yasliamca.jpg",
+   "author": "Jamboydabircy",
+   "license": "CC0"
+  },
+  "nova-norda": {
+   "src": "img/yeni-sanatcilar/nova-norda.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nova_Norda_-_28.10.18.jpg",
+   "author": "Onur",
+   "license": "CC BY-SA 4.0"
+  },
+  "altin-gun": {
+   "src": "img/yeni-sanatcilar/altin-gun.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Festival_des_Vieilles_Charrues_2018_-_Altin_G%C3%BCn_-_020.jpg",
+   "author": "Thesupermat",
+   "license": "CC BY-SA 4.0"
+  },
+  "buyuk-ev-ablukada": {
+   "src": "img/yeni-sanatcilar/buyuk-ev-ablukada.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:B%C3%BCy%C3%BCk_Ev_Ablukada_-_29.4.12.jpg",
+   "author": "Onur",
+   "license": "CC BY-SA 4.0"
+  },
+  "dedubluman": {
+   "src": "img/yeni-sanatcilar/dedubluman.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dedubl%C3%BCman_-_16.6.22.jpg",
+   "author": "Onur",
+   "license": "CC BY-SA 4.0"
+  },
+  "gaye-su-akyol": {
+   "src": "img/yeni-sanatcilar/gaye-su-akyol.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gaye_Su_Akyol_Tromso.jpg",
+   "author": "Evgenii Salganik",
+   "license": "CC BY-SA 4.0"
+  },
+  "jehan-barbur": {
+   "src": "img/yeni-sanatcilar/jehan-barbur.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jehan_Barbur_10_Sanat_Y%C4%B1l%C4%B1_Konseri.jpg",
+   "author": "Onur Mehame",
+   "license": "CC BY 3.0"
+  },
+  "yasemin-mori": {
+   "src": "img/yeni-sanatcilar/yasemin-mori.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yasemin_Mori_-_9.9.23a.jpg",
+   "author": "Onur",
+   "license": "CC BY-SA 4.0"
+  },
+  "deniz-tekin": {
+   "src": "img/yeni-sanatcilar/deniz-tekin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Deniz_Tekin_-_IF_-_4.11.15_(cropped).jpg",
+   "author": "Onur",
+   "license": "CC BY-SA 4.0"
+  },
+  "eypio": {
+   "src": "img/yeni-sanatcilar/eypio.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eypio_on_2024.jpg",
+   "author": "Shadow4dark",
+   "license": "CC0"
+  },
+  "can-kazaz": {
+   "src": "img/yeni-sanatcilar/can-kazaz.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Can_Kazaz_-_29.3.19.jpg",
+   "author": "Onur",
+   "license": "CC BY-SA 4.0"
+  },
+  "mert-demir": {
+   "src": "img/yeni-sanatcilar/mert-demir.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:93.%C4%B0EF%27te_Mert_Demir_01.jpg",
+   "author": "Satirdan kahraman",
+   "license": "CC BY-SA 4.0"
+  },
+  "emre-fel": {
+   "src": "img/yeni-sanatcilar/emre-fel.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:EmreFel_2026.jpg",
+   "author": "Vincent Vega",
+   "license": "CC BY-SA 4.0"
+  },
+  "sena-sener": {
+   "src": "img/yeni-sanatcilar/sena-sener.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sena_%C5%9Eener_-_20.10.22.jpg",
+   "author": "Onur",
+   "license": "CC BY-SA 4.0"
+  },
+  "tan-tasci": {
+   "src": "img/yeni-sanatcilar/tan-tasci.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tan_Ta%C5%9F%C3%A7%C4%B1_Konser_18.jpg",
+   "author": "Wooze",
+   "license": "CC BY-SA 4.0"
+  },
+  "ufuk-beydemir": {
+   "src": "img/yeni-sanatcilar/ufuk-beydemir.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ufuk_Beydemir_-_9.8.19.jpg",
+   "author": "Onur",
+   "license": "CC BY-SA 4.0"
+  },
+  "ece-mumay": {
+   "src": "img/yeni-sanatcilar/ece-mumay.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ece_Mumay.jpg",
+   "author": "Müzikonair",
+   "license": "CC BY 3.0"
+  },
+  "fikri-karayel": {
+   "src": "img/yeni-sanatcilar/fikri-karayel.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ahmet_Evan,_Fikri_Karayel,_Mehmet_Harmanc%C4%B1_at_B%C3%BCy%C3%BCk_Han.jpg",
+   "author": "Nicosia Turkish Municipality",
+   "license": "CC BY-SA 4.0"
+  },
+  "ebru-polat": {
+   "src": "img/yeni-sanatcilar/ebru-polat.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ebru_Polat_in_David_People_coffee-shop_(cropped).jpg",
+   "author": "Halil öztaş",
+   "license": "CC BY-SA 4.0"
+  },
+  "tugba-yurt": {
+   "src": "img/yeni-sanatcilar/tugba-yurt.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tu%C4%9Fba_Yurt_Jolly_Joker_konseri.JPG",
+   "author": "Caglarctr",
+   "license": "CC BY-SA 4.0"
+  },
+  "eda-baba": {
+   "src": "img/yeni-sanatcilar/eda-baba.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eda_Baba_20191120_(1).jpg",
+   "author": "Sakhalinio",
+   "license": "CC BY-SA 4.0"
+  },
+  "yusuf-guney": {
+   "src": "img/yeni-sanatcilar/yusuf-guney.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yusuf_G%C3%BCney.jpg",
+   "author": "Şafak Kent",
+   "license": "CC BY-SA 3.0"
+  },
+  "kaan-bosnak": {
+   "src": "img/yeni-sanatcilar/kaan-bosnak.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kaan_Bo%C5%9Fnak.jpg",
+   "author": "File:Yüzyüzeyken Konuşuruz - 17.7.18.jpg: Onur derivative work: Gogolplex",
+   "license": "CC BY-SA 4.0"
+  },
+  "palmiyeler": {
+   "src": "img/yeni-sanatcilar/palmiyeler.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Palmiyeler.jpg",
+   "author": "Ranauludag",
+   "license": "CC BY-SA 4.0"
+  },
+  "aydilge": {
+   "src": "img/yeni-sanatcilar/aydilge.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aydilge_01.jpg",
+   "author": "Maneki Neko",
+   "license": "CC BY-SA 3.0"
+  },
+  "kubat": {
+   "src": "img/yeni-sanatcilar/kubat.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ramazan_Kubat.jpg",
+   "author": "http://www.kubat.com.tr",
+   "license": "CC BY 2.5"
+  },
+  "toygar-isikli": {
+   "src": "img/yeni-sanatcilar/toygar-isikli.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Toygar_I%C5%9F%C4%B1kl%C4%B1_on_Rehearsal.jpg",
+   "author": "@GTelci Gökhan Telci",
+   "license": "CC0"
+  }
  }
 };
