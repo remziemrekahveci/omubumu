@@ -72,7 +72,5 @@ window.CATEGORIES.push({
     {"id": "basenji", "name": "Basenji", "tag": "Afrika ırkı", "wiki": "en:Basenji"},
     {"id": "leonberger", "name": "Leonberger", "tag": "Dev ırk", "wiki": "en:Leonberger"},
     {"id": "eski-ingiliz-coban-kopegi", "name": "Eski İngiliz Çoban Köpeği", "tag": "Çoban köpeği", "wiki": "en:Old English Sheepdog"},
-    {"id": "akbas", "name": "Akbaş", "tag": "Türk ırkı", "wiki": "en:Akbash"},
-    {"id": "tazi-turk", "name": "Tazı (Türk)", "tag": "Türk ırkı", "wiki": "en:Saluki"},
   ],
 });

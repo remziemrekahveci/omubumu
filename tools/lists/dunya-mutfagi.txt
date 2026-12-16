@@ -103,14 +103,12 @@ Istakoz Sandviç|ABD|Lobster roll
 Clam Chowder|ABD
 Buffalo Kanat|ABD|Buffalo wing
 Barbekü Kaburga|ABD|Pork ribs
-Pulled Pork|ABD
 Club Sandviç|ABD|Club sandwich
 Eggs Benedict|ABD
 Fransız Tostu|Fransa|French toast
 Bagel|ABD
 Baget|Fransa|Baguette
 Kiş|Fransa|Quiche
-Ratatuy|Fransa|Ratatouille (dish)
 Bouillabaisse|Fransa
 Coq au Vin|Fransa|Coq au vin
 Salyangoz|Fransa|Escargot
@@ -135,6 +133,3 @@ Mısır Ekmeği|ABD|Cornbread
 Fajita|Meksika
 Paneer Tikka|Hindistan
 Croque Monsieur|Fransa|Croque monsieur
-Mapo Tofu|Çin
-Okonomi Tako|Japonya|Taiyaki
-Kare-raisu|Japonya|Japanese curry

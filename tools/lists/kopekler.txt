@@ -69,5 +69,3 @@ Havanese|Küçük ırk|Havanese dog
 Basenji|Afrika ırkı|Basenji
 Leonberger|Dev ırk|Leonberger
 Eski İngiliz Çoban Köpeği|Çoban köpeği|Old English Sheepdog
-Akbaş|Türk ırkı|Akbash
-Tazı (Türk)|Türk ırkı|Saluki

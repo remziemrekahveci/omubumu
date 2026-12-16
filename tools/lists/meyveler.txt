@@ -15,7 +15,7 @@ Elma|Klasik|Apple
 Şeftali|Yaz meyvesi|Peach
 Portakal|Turunçgil|Orange (fruit)
 Ananas|Tropik|Pineapple
-Kavun|Yaz meyvesi|Muskmelon
+Kavun|Yaz meyvesi|Cantaloupe
 Mandalina|Turunçgil|Mandarin orange
 İncir|Akdeniz|Common fig
 Nar|Akdeniz|Pomegranate
@@ -61,7 +61,7 @@ Keçiboynuzu|Akdeniz|Carob
 Altın Çilek|Egzotik|Physalis peruviana
 Feijoa|Egzotik|Feijoa
 Longan|Egzotik|Longan
-Yılan Meyvesi|Egzotik|Salak (fruit)
+Yılan Meyvesi|Egzotik|Salacca zalacca
 Kirimoya|Egzotik|Cherimoya
 Boynuzlu Kavun|Egzotik|Kiwano
 Pomelo|Turunçgil|Pomelo

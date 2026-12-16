@@ -5763,5 +5763,2703 @@ window.IMAGES = {
    "author": "티비텐",
    "license": "CC BY 3.0"
   }
+ },
+ "dunya-mutfagi": {
+  "pizza": {
+   "src": "img/dunya-mutfagi/pizza.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pizza-3007395.jpg",
+   "author": "igorovsyannykov",
+   "license": "CC0"
+  },
+  "hamburger": {
+   "src": "img/dunya-mutfagi/hamburger.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:RedDot_Burger.jpg",
+   "author": "Hongreddotbrewhouse",
+   "license": "CC BY-SA 3.0"
+  },
+  "susi": {
+   "src": "img/dunya-mutfagi/susi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sushi_platter.jpg",
+   "author": "chidorian from Japan",
+   "license": "CC BY-SA 2.0"
+  },
+  "makarna-carbonara": {
+   "src": "img/dunya-mutfagi/makarna-carbonara.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Espaguetis_carbonara.jpg",
+   "author": "Javier Somoza",
+   "license": "CC BY-SA 4.0"
+  },
+  "lazanya": {
+   "src": "img/dunya-mutfagi/lazanya.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lasagne_-_stonesoup.jpg",
+   "author": "jules / stonesoup",
+   "license": "CC BY 2.0"
+  },
+  "tako": {
+   "src": "img/dunya-mutfagi/tako.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:001_Tacos_de_carnitas,_carne_asada_y_al_pastor.jpg",
+   "author": "Larry Miller",
+   "license": "CC BY-SA 2.0"
+  },
+  "patates-kizartmasi": {
+   "src": "img/dunya-mutfagi/patates-kizartmasi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:French_Fries.JPG",
+   "author": "StockSnap",
+   "license": "CC0"
+  },
+  "kizarmis-tavuk": {
+   "src": "img/dunya-mutfagi/kizarmis-tavuk.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fried-Chicken-Set.jpg",
+   "author": "Evan-Amos",
+   "license": "CC0"
+  },
+  "ramen": {
+   "src": "img/dunya-mutfagi/ramen.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Shoyu_Ramen%EF%BC%88Tokyo_Ramen%EF%BC%89_-_01.jpg",
+   "author": "Quercus acuta",
+   "license": "CC BY-SA 4.0"
+  },
+  "croissant": {
+   "src": "img/dunya-mutfagi/croissant.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Croissant-Petr_Kratochvil.jpg",
+   "author": "Petr Kratochvil",
+   "license": "CC0"
+  },
+  "tiramisu": {
+   "src": "img/dunya-mutfagi/tiramisu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tiramisu_-_Raffaele_Diomede.jpg",
+   "author": "Raffaele Diomede from Pordenone, ITALIA",
+   "license": "CC BY 2.0"
+  },
+  "cheesecake": {
+   "src": "img/dunya-mutfagi/cheesecake.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Baked_cheesecake_with_raspberries_and_blueberries.jpg",
+   "author": "zingyyellow",
+   "license": "CC BY 2.0"
+  },
+  "waffle": {
+   "src": "img/dunya-mutfagi/waffle.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Waffles_with_Strawberries.jpg",
+   "author": "Parkerman &amp; Christie from San Diego, USA",
+   "license": "CC BY 2.0"
+  },
+  "pankek": {
+   "src": "img/dunya-mutfagi/pankek.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Foodiesfeed.com_pouring-honey-on-pancakes-with-walnuts.jpg",
+   "author": "Mae Mu",
+   "license": "CC0"
+  },
+  "krep": {
+   "src": "img/dunya-mutfagi/krep.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Crepes_dsc07085.jpg",
+   "author": "David Monniaux",
+   "license": "CC BY-SA 3.0"
+  },
+  "donut": {
+   "src": "img/dunya-mutfagi/donut.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Glazed-Donut.jpg",
+   "author": "Evan-Amos",
+   "license": "Public domain"
+  },
+  "sosisli-sandvic": {
+   "src": "img/dunya-mutfagi/sosisli-sandvic.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Hot_dog_with_mustard.png",
+   "author": "Czar, original photographed by Renee Comet",
+   "license": "Public domain"
+  },
+  "biftek": {
+   "src": "img/dunya-mutfagi/biftek.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Steak_with_shitaki_mushrooms.jpg",
+   "author": "Jon Sullivan",
+   "license": "Public domain"
+  },
+  "paella": {
+   "src": "img/dunya-mutfagi/paella.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:01_Paella_Valenciana_original.jpg",
+   "author": "Jan Harenburg",
+   "license": "CC BY-SA 4.0"
+  },
+  "burrito": {
+   "src": "img/dunya-mutfagi/burrito.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Burrito.JPG",
+   "author": "samuelfernandezrivera",
+   "license": "CC0"
+  },
+  "nachos": {
+   "src": "img/dunya-mutfagi/nachos.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nachos-cheese.jpg",
+   "author": "chee.hong from Kuala Lumpur, Malaysia",
+   "license": "CC BY 2.0"
+  },
+  "falafel": {
+   "src": "img/dunya-mutfagi/falafel.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Falafels_2.jpg",
+   "author": "Popo le Chien",
+   "license": "CC BY-SA 3.0"
+  },
+  "shawarma": {
+   "src": "img/dunya-mutfagi/shawarma.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Shawarma_2.jpg",
+   "author": "Vis M",
+   "license": "CC BY-SA 4.0"
+  },
+  "butter-chicken": {
+   "src": "img/dunya-mutfagi/butter-chicken.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Butter_Chicken_%26_Butter_Naan_-_Home_-_Chandigarh_-_India_-_0006.jpg",
+   "author": "Yuvraj Singh 97",
+   "license": "CC BY-SA 4.0"
+  },
+  "biryani": {
+   "src": "img/dunya-mutfagi/biryani.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%22Hyderabadi_Dum_Biryani%22.jpg",
+   "author": "Mahi Tatavarty",
+   "license": "CC BY-SA 4.0"
+  },
+  "pad-thai": {
+   "src": "img/dunya-mutfagi/pad-thai.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Phat_Thai_kung_Chang_Khien_street_stall.jpg",
+   "author": "Takeaway",
+   "license": "CC BY-SA 3.0"
+  },
+  "pho": {
+   "src": "img/dunya-mutfagi/pho.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bowl_of_Meatball_pho.jpg",
+   "author": "SerraKnightz",
+   "license": "CC BY 4.0"
+  },
+  "dim-sum": {
+   "src": "img/dunya-mutfagi/dim-sum.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chinese_DimSum_(9023590541).jpg",
+   "author": "LeonardKong",
+   "license": "CC BY 2.0"
+  },
+  "pekin-ordegi": {
+   "src": "img/dunya-mutfagi/pekin-ordegi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Peking_Duck,_2014_(02).jpg",
+   "author": "City Foodsters",
+   "license": "CC BY 2.0"
+  },
+  "kizarmis-pilav": {
+   "src": "img/dunya-mutfagi/kizarmis-pilav.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Koh_Mak,_Thailand,_Fried_rice_with_seafood,_Thai_fried_rice.jpg",
+   "author": "Vyacheslav Argenberg",
+   "license": "CC BY 4.0"
+  },
+  "bahar-rulosu": {
+   "src": "img/dunya-mutfagi/bahar-rulosu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Spring_Rolls_(3357696061).jpg",
+   "author": "Donna Benjamin",
+   "license": "CC BY-SA 2.0"
+  },
+  "brownie": {
+   "src": "img/dunya-mutfagi/brownie.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chocolatebrownie.JPG",
+   "author": "Ɱ",
+   "license": "CC BY-SA 3.0"
+  },
+  "makaron": {
+   "src": "img/dunya-mutfagi/makaron.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:VanillaMacaron.jpg",
+   "author": "Michelle Naherny",
+   "license": "CC BY-SA 4.0"
+  },
+  "churros": {
+   "src": "img/dunya-mutfagi/churros.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chocolate_con_churros_(27343655726).jpg",
+   "author": "Joy",
+   "license": "CC BY 2.0"
+  },
+  "elmali-turta": {
+   "src": "img/dunya-mutfagi/elmali-turta.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Apple_pie_14.jpg",
+   "author": "Shisma",
+   "license": "CC BY 4.0"
+  },
+  "gelato": {
+   "src": "img/dunya-mutfagi/gelato.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Delicious_Gelato_on_display.jpg",
+   "author": "EquipmentAndConcepts",
+   "license": "CC BY-SA 4.0"
+  },
+  "fondu": {
+   "src": "img/dunya-mutfagi/fondu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fondue_dish.jpg",
+   "author": "Juliano Mendes",
+   "license": "CC BY 2.0"
+  },
+  "snitzel": {
+   "src": "img/dunya-mutfagi/snitzel.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wiener-Schnitzel02.jpg",
+   "author": "Kobako",
+   "license": "CC BY-SA 2.5"
+  },
+  "bratwurst": {
+   "src": "img/dunya-mutfagi/bratwurst.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:German_Bratw%C3%BCrste.jpg",
+   "author": "Gerbis",
+   "license": "CC BY-SA 3.0"
+  },
+  "pretzel": {
+   "src": "img/dunya-mutfagi/pretzel.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BrezelnSalz02_(cropped).JPG",
+   "author": "Sundar1",
+   "license": "CC BY-SA 3.0"
+  },
+  "gulas": {
+   "src": "img/dunya-mutfagi/gulas.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gulyas080.jpg",
+   "author": "Lily15",
+   "license": "CC BY-SA 3.0"
+  },
+  "pierogi": {
+   "src": "img/dunya-mutfagi/pierogi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pierogi_z_mas%C5%82em_-_2023.03.31.jpg",
+   "author": "Aw58",
+   "license": "CC BY-SA 4.0"
+  },
+  "bors": {
+   "src": "img/dunya-mutfagi/bors.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Borscht_served.jpg",
+   "author": "liz west from Boxborough, MA",
+   "license": "CC BY 2.0"
+  },
+  "pelmeni": {
+   "src": "img/dunya-mutfagi/pelmeni.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pelmeni_Russian.jpg",
+   "author": "Eugene Kim @ Flickr",
+   "license": "CC BY 2.0"
+  },
+  "stroganof": {
+   "src": "img/dunya-mutfagi/stroganof.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Moscow_(8351271825).jpg",
+   "author": "jimmyweee",
+   "license": "CC BY 2.0"
+  },
+  "gazpacho": {
+   "src": "img/dunya-mutfagi/gazpacho.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gazpacho_Malague%C3%B1o_con_su_%E2%80%9Cpica%C3%ADto%E2%80%9D_-_Moreno,_Playa_Burriana_(cropped).jpg",
+   "author": "Haydn Blackey",
+   "license": "CC BY-SA 2.0"
+  },
+  "tortilla-espanola": {
+   "src": "img/dunya-mutfagi/tortilla-espanola.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tortilla_de_patata_-_San_Sebasti%C3%A1n.jpg",
+   "author": "Kent Wang",
+   "license": "CC BY-SA 2.0"
+  },
+  "ceviche": {
+   "src": "img/dunya-mutfagi/ceviche.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cebiche_de_corvina.JPG",
+   "author": "Picanteria karol",
+   "license": "CC BY-SA 4.0"
+  },
+  "empanada": {
+   "src": "img/dunya-mutfagi/empanada.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tapa_de_empanadillitas.JPG",
+   "author": "Tamorlan",
+   "license": "CC BY 3.0"
+  },
+  "feijoada": {
+   "src": "img/dunya-mutfagi/feijoada.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Feijoada_%C3%A0_transmontada.jpg",
+   "author": "Adrião",
+   "license": "CC BY 3.0"
+  },
+  "poutine": {
+   "src": "img/dunya-mutfagi/poutine.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Food_at_WIkimanian_2017_02.jpg",
+   "author": "Camelia.boban",
+   "license": "CC BY-SA 4.0"
+  },
+  "mac-and-cheese": {
+   "src": "img/dunya-mutfagi/mac-and-cheese.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Original_Mac_n_Cheese_.jpg",
+   "author": "Texasfoodgawker",
+   "license": "CC BY-SA 4.0"
+  },
+  "sezar-salata": {
+   "src": "img/dunya-mutfagi/sezar-salata.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Caesar_salad_(2).jpg",
+   "author": "Geoff Peters from Vancouver, BC, Canada",
+   "license": "CC BY 2.0"
+  },
+  "yunan-salatasi": {
+   "src": "img/dunya-mutfagi/yunan-salatasi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Greece_Food_Horiatiki.JPG",
+   "author": "User:Jpatokal",
+   "license": "CC BY-SA 4.0"
+  },
+  "caprese-salata": {
+   "src": "img/dunya-mutfagi/caprese-salata.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Caprese-1_(tigher_crop).jpg",
+   "author": "Rainer Zenz",
+   "license": "CC BY-SA 3.0"
+  },
+  "bruschetta": {
+   "src": "img/dunya-mutfagi/bruschetta.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2014_Bruschetta_The_Larder_Chiang_Mai.jpg",
+   "author": "Takeaway",
+   "license": "CC BY-SA 4.0"
+  },
+  "focaccia": {
+   "src": "img/dunya-mutfagi/focaccia.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Focaccia_with_Crumb.jpg",
+   "author": "Fred Benenson",
+   "license": "CC BY-SA 4.0"
+  },
+  "calzone": {
+   "src": "img/dunya-mutfagi/calzone.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wikimania_2016_Deryck_day_0_-_07_calzone.jpg",
+   "author": "Deryck Chan",
+   "license": "CC BY-SA 4.0"
+  },
+  "gnocchi": {
+   "src": "img/dunya-mutfagi/gnocchi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gnocchi_di_ricotta_burro_e_salvia.jpg",
+   "author": "Paoletta S.",
+   "license": "CC BY 2.0"
+  },
+  "ravioli": {
+   "src": "img/dunya-mutfagi/ravioli.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Flickr_-_cyclonebill_-_Ravioli_med_skinke_og_asparges_i_mascarponecreme.jpg",
+   "author": "cyclonebill",
+   "license": "CC BY-SA 2.0"
+  },
+  "fettuccine-alfredo": {
+   "src": "img/dunya-mutfagi/fettuccine-alfredo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fettuccine_Alfredo_originals.jpg",
+   "author": "Civa61",
+   "license": "CC BY 4.0"
+  },
+  "risotto": {
+   "src": "img/dunya-mutfagi/risotto.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Risotto_with_speck_and_goat_cheese_(6101067436).jpg",
+   "author": "Luca Nebuloni from Milan, Italy",
+   "license": "CC BY 2.0"
+  },
+  "minestrone": {
+   "src": "img/dunya-mutfagi/minestrone.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Minestrone_soup_(5).jpg",
+   "author": "Daniel Ziegener",
+   "license": "CC BY-SA 2.0"
+  },
+  "kimchi": {
+   "src": "img/dunya-mutfagi/kimchi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Various_kimchi.jpg",
+   "author": "국립국어원",
+   "license": "CC BY-SA 2.0 kr"
+  },
+  "bibimbap": {
+   "src": "img/dunya-mutfagi/bibimbap.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dolsot-bibimbap.jpg",
+   "author": "Sous Chef",
+   "license": "CC BY 2.0"
+  },
+  "bulgogi": {
+   "src": "img/dunya-mutfagi/bulgogi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bulgogi_2.jpg",
+   "author": "국립국어원",
+   "license": "CC BY-SA 2.0 kr"
+  },
+  "tteokbokki": {
+   "src": "img/dunya-mutfagi/tteokbokki.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tteokbokki.JPG",
+   "author": "Popo le Chien",
+   "license": "CC0"
+  },
+  "gyoza": {
+   "src": "img/dunya-mutfagi/gyoza.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E7%81%A3%E5%8D%97%E6%8A%95%E8%8D%89%E5%B1%AF%E6%B0%B4%E9%A4%83Nantou,_Taiwan_Caotun_dumplings.jpg",
+   "author": "Yeepunchmen",
+   "license": "CC BY-SA 4.0"
+  },
+  "tempura": {
+   "src": "img/dunya-mutfagi/tempura.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tempura_01.jpg",
+   "author": "Yaco*",
+   "license": "CC BY 2.0"
+  },
+  "tonkatsu": {
+   "src": "img/dunya-mutfagi/tonkatsu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%22Amai-Yuwaku%22_Special_Loin_Pork_Cutlet1.jpg",
+   "author": "ＫｏＺ",
+   "license": "CC BY-SA 4.0"
+  },
+  "udon": {
+   "src": "img/dunya-mutfagi/udon.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%E9%B6%8F%E5%A4%A9%E3%81%AE%E3%81%86%E3%81%A9%E3%82%93.jpg",
+   "author": "加茂川の民",
+   "license": "CC0"
+  },
+  "onigiri": {
+   "src": "img/dunya-mutfagi/onigiri.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%E5%B0%8F%E6%96%99%E7%90%86%E3%83%90%E3%83%AB%E3%81%95%E3%81%8F%E3%82%89_%E7%89%B9%E8%A3%BD%E3%81%8A%E3%81%AB%E3%81%8E%E3%82%8A.jpg",
+   "author": "脇山航",
+   "license": "CC BY-SA 4.0"
+  },
+  "okonomiyaki": {
+   "src": "img/dunya-mutfagi/okonomiyaki.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Okonomiyaki_001.jpg",
+   "author": "ume-y",
+   "license": "CC BY 2.0"
+  },
+  "takoyaki": {
+   "src": "img/dunya-mutfagi/takoyaki.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%E3%82%BD%E3%83%BC%E3%82%B9%E3%81%A8%E3%83%9D%E3%83%B3%E9%85%A2%E3%81%AE%E3%81%9F%E3%81%93%E7%84%BC%E3%81%8D.jpg",
+   "author": "加茂川の民",
+   "license": "CC0"
+  },
+  "mochi": {
+   "src": "img/dunya-mutfagi/mochi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mochi_002.jpg",
+   "author": "Kropsoq",
+   "license": "CC BY-SA 3.0"
+  },
+  "chow-mein": {
+   "src": "img/dunya-mutfagi/chow-mein.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Homemade_Chow_mein_with_shrimps_and_meat_with_a_choy_and_Choung.jpg",
+   "author": "Peachyeung316",
+   "license": "CC BY-SA 4.0"
+  },
+  "tatli-eksi-domuz": {
+   "src": "img/dunya-mutfagi/tatli-eksi-domuz.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sweet_and_sour_pork.jpg",
+   "author": "ProjectManhattan",
+   "license": "CC BY-SA 3.0"
+  },
+  "hot-pot": {
+   "src": "img/dunya-mutfagi/hot-pot.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hot_Pot.jpg",
+   "author": "Praneeth Thalla",
+   "license": "CC BY-SA 4.0"
+  },
+  "laksa": {
+   "src": "img/dunya-mutfagi/laksa.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nyonya_Laksa.jpg",
+   "author": "Giddy98",
+   "license": "CC BY-SA 4.0"
+  },
+  "satay": {
+   "src": "img/dunya-mutfagi/satay.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sate_Udang.JPG",
+   "author": "Gunawan Kartapranata",
+   "license": "CC BY-SA 4.0"
+  },
+  "nasi-goreng": {
+   "src": "img/dunya-mutfagi/nasi-goreng.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nasi_Goreng_Kampung_(11967588375).jpg",
+   "author": "shankar s. from Dubai, united arab emirates",
+   "license": "CC BY 2.0"
+  },
+  "rendang": {
+   "src": "img/dunya-mutfagi/rendang.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rendang_daging_sapi_asli_Padang.JPG",
+   "author": "Midori",
+   "license": "CC BY 3.0"
+  },
+  "tom-yum": {
+   "src": "img/dunya-mutfagi/tom-yum.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom_yam_kung_maenam.jpg",
+   "author": "Takeaway",
+   "license": "CC BY-SA 3.0"
+  },
+  "yesil-kori": {
+   "src": "img/dunya-mutfagi/yesil-kori.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Thai_green_chicken_curry_and_roti.jpg",
+   "author": "Takeaway",
+   "license": "CC BY-SA 3.0"
+  },
+  "banh-mi": {
+   "src": "img/dunya-mutfagi/banh-mi.png",
+   "page": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_m%C3%AC_th%E1%BB%8Bt_n%C6%B0%E1%BB%9Bng.png",
+   "author": "nsaum75¡שיחת!‎",
+   "license": "CC BY-SA 3.0"
+  },
+  "samosa": {
+   "src": "img/dunya-mutfagi/samosa.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Samosas,_snack_food_at_Wikipedia%27s_16th_Birthday_celebration_in_Chittagong_(01).jpg",
+   "author": "Moheen Reeyad",
+   "license": "CC BY-SA 4.0"
+  },
+  "tandir-tavuk": {
+   "src": "img/dunya-mutfagi/tandir-tavuk.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chickentandoori.jpg",
+   "author": "kspoddar",
+   "license": "CC BY-SA 2.0"
+  },
+  "naan": {
+   "src": "img/dunya-mutfagi/naan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Annapurna_Naan.jpg",
+   "author": "snowpea&amp;bokchoi",
+   "license": "CC BY 2.0"
+  },
+  "palak-paneer": {
+   "src": "img/dunya-mutfagi/palak-paneer.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Palakpaneer_Rayagada_Odisha_0009.jpg",
+   "author": "Lopanayak",
+   "license": "CC BY-SA 4.0"
+  },
+  "masala-dosa": {
+   "src": "img/dunya-mutfagi/masala-dosa.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Masala_Dosa_2023.jpg",
+   "author": "Yakshitha",
+   "license": "CC BY-SA 4.0"
+  },
+  "kuskus": {
+   "src": "img/dunya-mutfagi/kuskus.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Moroccan_cuscus,_from_Casablanca,_September_2018.jpg",
+   "author": "Lmmima",
+   "license": "CC BY-SA 4.0"
+  },
+  "tajin": {
+   "src": "img/dunya-mutfagi/tajin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tajine-marocain-un-plat-varie-et-sain_(cropped).jpg",
+   "author": "BBouchra00",
+   "license": "CC BY-SA 4.0"
+  },
+  "saksuka-kuzey-afrika": {
+   "src": "img/dunya-mutfagi/saksuka-kuzey-afrika.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Shakshuka_by_Calliopejen1.jpg",
+   "author": "Calliopejen1",
+   "license": "CC BY-SA 3.0"
+  },
+  "jollof-pilavi": {
+   "src": "img/dunya-mutfagi/jollof-pilavi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jollof_Rice_with_Stew.jpg",
+   "author": "Noahalorwu",
+   "license": "CC BY-SA 4.0"
+  },
+  "istakoz-sandvic": {
+   "src": "img/dunya-mutfagi/istakoz-sandvic.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Lobster_Roll.png",
+   "author": "Maguy23",
+   "license": "CC BY-SA 4.0"
+  },
+  "clam-chowder": {
+   "src": "img/dunya-mutfagi/clam-chowder.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Quail_07_bg_041506.jpg",
+   "author": "Jon SullivanThe original uploader was Y6y6y6 at English Wikipedia.",
+   "license": "Public domain"
+  },
+  "buffalo-kanat": {
+   "src": "img/dunya-mutfagi/buffalo-kanat.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Buffalo_wings-01.jpg",
+   "author": "Clotee Pridgen Allochuku",
+   "license": "CC BY 2.0"
+  },
+  "barbeku-kaburga": {
+   "src": "img/dunya-mutfagi/barbeku-kaburga.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Balinese_Roasted_Pork_Ribs_-_Iga_Babi_Panggang_Bali.JPG",
+   "author": "Gunawan Kartapranata",
+   "license": "CC BY-SA 3.0"
+  },
+  "club-sandvic": {
+   "src": "img/dunya-mutfagi/club-sandvic.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Club_sandwich_at_Caf%C3%A9_Picnic.jpg",
+   "author": "JIP",
+   "license": "CC BY-SA 4.0"
+  },
+  "eggs-benedict": {
+   "src": "img/dunya-mutfagi/eggs-benedict.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Traditional_Eggs_Benedict.jpg",
+   "author": "Mark Miller",
+   "license": "CC BY-SA 4.0"
+  },
+  "fransiz-tostu": {
+   "src": "img/dunya-mutfagi/fransiz-tostu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FrenchToast.JPG",
+   "author": "Jonathunder",
+   "license": "CC BY-SA 3.0"
+  },
+  "bagel": {
+   "src": "img/dunya-mutfagi/bagel.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bagel_with_sesame_3.jpg",
+   "author": "Shisma",
+   "license": "CC BY 4.0"
+  },
+  "baget": {
+   "src": "img/dunya-mutfagi/baget.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Baguettes,_Paris,_France_-_panoramio.jpg",
+   "author": "Nick Thweatt",
+   "license": "CC BY-SA 3.0"
+  },
+  "kis": {
+   "src": "img/dunya-mutfagi/kis.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Quiche.jpg",
+   "author": "Ghouston",
+   "license": "CC0"
+  },
+  "bouillabaisse": {
+   "src": "img/dunya-mutfagi/bouillabaisse.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bullabessa.jpg",
+   "author": "Slastic",
+   "license": "CC BY 3.0"
+  },
+  "coq-au-vin": {
+   "src": "img/dunya-mutfagi/coq-au-vin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gourmet_coq_au_vin.jpg",
+   "author": "Beck from East Midlands, United Kingdon",
+   "license": "CC BY 2.0"
+  },
+  "salyangoz": {
+   "src": "img/dunya-mutfagi/salyangoz.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Escargots_3.jpg",
+   "author": "Marianne Casamance",
+   "license": "CC BY-SA 3.0"
+  },
+  "krem-brule": {
+   "src": "img/dunya-mutfagi/krem-brule.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2014_0531_Cr%C3%A8me_br%C3%BBl%C3%A9e_Doi_Mae_Salong_(cropped).jpg",
+   "author": "Takeaway",
+   "license": "CC BY-SA 3.0"
+  },
+  "profiterol": {
+   "src": "img/dunya-mutfagi/profiterol.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paris_2e_-_Rue_Vivienne_-_Restaurant_Le_Vaudeville_-_Profiteroles_au_chocolat.jpg",
+   "author": "Romainbehar",
+   "license": "CC0"
+  },
+  "panna-cotta": {
+   "src": "img/dunya-mutfagi/panna-cotta.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Panna_Cotta_with_cream_and_garnish.jpg",
+   "author": "hiro",
+   "license": "CC BY-SA 2.0"
+  },
+  "cannoli": {
+   "src": "img/dunya-mutfagi/cannoli.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cannoli_siciliani_al_Caff%C3%A8_Impero,_ad_Alcamo.jpg",
+   "author": "Ensahequ",
+   "license": "CC BY-SA 4.0"
+  },
+  "apfelstrudel": {
+   "src": "img/dunya-mutfagi/apfelstrudel.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Strudel.jpg",
+   "author": "che",
+   "license": "CC BY-SA 2.5"
+  },
+  "kara-orman-pastasi": {
+   "src": "img/dunya-mutfagi/kara-orman-pastasi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Black_Forest_gateau.jpg",
+   "author": "Mikelo",
+   "license": "CC BY-SA 2.0"
+  },
+  "pavlova": {
+   "src": "img/dunya-mutfagi/pavlova.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pavlova_dessert.JPG",
+   "author": "Hazel Fowler",
+   "license": "Public domain"
+  },
+  "fish-and-chips": {
+   "src": "img/dunya-mutfagi/fish-and-chips.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fish_and_chips_blackpool.jpg",
+   "author": "Matthias Meckel",
+   "license": "CC BY-SA 4.0"
+  },
+  "coban-boregi-ingiliz": {
+   "src": "img/dunya-mutfagi/coban-boregi-ingiliz.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Homerton_College_-_Shepherd%27s_pie_(cropped).jpg",
+   "author": "Oxfordian Kissuth",
+   "license": "CC BY-SA 3.0"
+  },
+  "ingiliz-kahvaltisi": {
+   "src": "img/dunya-mutfagi/ingiliz-kahvaltisi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Full_English_breakfast_(cropped).jpg",
+   "author": "Joadl",
+   "license": "CC BY-SA 3.0 at"
+  },
+  "moussaka-yunan": {
+   "src": "img/dunya-mutfagi/moussaka-yunan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:MussakasMeMelitsanesKePatates01.JPG",
+   "author": "Robert Kindermann aka RobertK",
+   "license": "CC BY-SA 2.5"
+  },
+  "souvlaki": {
+   "src": "img/dunya-mutfagi/souvlaki.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%CE%95%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CF%8C_%CE%A3%CE%BF%CF%85%CE%B2%CE%BB%CE%AC%CE%BA%CE%B9_-_panoramio.jpg",
+   "author": "EntaXoyas",
+   "license": "CC BY-SA 3.0"
+  },
+  "gyros": {
+   "src": "img/dunya-mutfagi/gyros.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pita_giros.JPG",
+   "author": "Antonio Fajardo i López",
+   "license": "CC BY-SA 3.0"
+  },
+  "quesadilla": {
+   "src": "img/dunya-mutfagi/quesadilla.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Empanada_flor_de_Calabaza.jpg",
+   "author": "nsaum75¡שיחת!‎",
+   "license": "CC BY-SA 3.0"
+  },
+  "guacamole": {
+   "src": "img/dunya-mutfagi/guacamole.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Guacamole_IMGP1271.jpg",
+   "author": "Nikodem Nijaki",
+   "license": "CC BY-SA 3.0"
+  },
+  "enchilada": {
+   "src": "img/dunya-mutfagi/enchilada.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Enchilada_Rice_Beans.jpg",
+   "author": "Jon Sullivan",
+   "license": "Public domain"
+  },
+  "arepa": {
+   "src": "img/dunya-mutfagi/arepa.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Arepitas_Food_Macro.jpg",
+   "author": "Steven Depolo from Grand Rapids, MI, USA",
+   "license": "CC BY 2.0"
+  },
+  "misir-ekmegi": {
+   "src": "img/dunya-mutfagi/misir-ekmegi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Skillet_cornbread_(cropped).jpg",
+   "author": "Zankopedia",
+   "license": "CC BY-SA 3.0"
+  },
+  "fajita": {
+   "src": "img/dunya-mutfagi/fajita.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chicken_fajita_platter,_Lone_Star_Texas_Grill,_Windsor,_Ontario,_2025-06-14_03.jpg",
+   "author": "Crisco 1492",
+   "license": "CC BY-SA 4.0"
+  },
+  "paneer-tikka": {
+   "src": "img/dunya-mutfagi/paneer-tikka.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paneer_tikka.jpg",
+   "author": "Meghana Mohanty",
+   "license": "CC BY-SA 4.0"
+  },
+  "croque-monsieur": {
+   "src": "img/dunya-mutfagi/croque-monsieur.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Croque_monsieur.jpg",
+   "author": "Michael Brewer",
+   "license": "CC BY-SA 2.5"
+  }
+ },
+ "hayvanlar": {
+  "kedi": {
+   "src": "img/hayvanlar/kedi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Siam_lilacpoint.jpg",
+   "author": "Karin Langner-Bahmann, upload von Martin Bahmann",
+   "license": "CC BY-SA 3.0"
+  },
+  "kopek": {
+   "src": "img/hayvanlar/kopek.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lengthy_body_Kanni.jpg",
+   "author": "Crkuberan",
+   "license": "CC BY-SA 4.0"
+  },
+  "aslan": {
+   "src": "img/hayvanlar/aslan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg",
+   "author": "Giles Laurent",
+   "license": "CC BY-SA 4.0"
+  },
+  "panda": {
+   "src": "img/hayvanlar/panda.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Grosser_Panda.JPG",
+   "author": "J. Patrick Fischer",
+   "license": "CC BY-SA 3.0"
+  },
+  "kaplan": {
+   "src": "img/hayvanlar/kaplan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bengal_tiger_(Panthera_tigris_tigris)_female_3_crop.jpg",
+   "author": "Charles J. Sharp",
+   "license": "CC BY-SA 4.0"
+  },
+  "yunus": {
+   "src": "img/hayvanlar/yunus.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tursiops_truncatus_01.jpg",
+   "author": "NASA",
+   "license": "Public domain"
+  },
+  "penguen": {
+   "src": "img/hayvanlar/penguen.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:South_Shetland-2016-Deception_Island%E2%80%93Chinstrap_penguin_(Pygoscelis_antarctica)_04.jpg",
+   "author": "Godot13",
+   "license": "CC BY-SA 4.0"
+  },
+  "fil": {
+   "src": "img/hayvanlar/fil.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:African_Bush_Elephant.jpg",
+   "author": "Muhammad Mahdi Karim Facebook The making of this document was supported by Wikim",
+   "license": "GFDL 1.2"
+  },
+  "zurafa": {
+   "src": "img/hayvanlar/zurafa.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Giraffe_Mikumi_National_Park.jpg",
+   "author": "Muhammad Mahdi Karim Facebook The making of this document was supported by Wikim",
+   "license": "GFDL 1.2"
+  },
+  "kurt": {
+   "src": "img/hayvanlar/kurt.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eurasian_wolf_2.jpg",
+   "author": "User:Mas3cf",
+   "license": "CC BY-SA 4.0"
+  },
+  "tilki": {
+   "src": "img/hayvanlar/tilki.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_(4%C3%973).jpg",
+   "author": "ClaudiaTen",
+   "license": "CC BY-SA 4.0"
+  },
+  "at": {
+   "src": "img/hayvanlar/at.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nokota_Horses_cropped.jpg",
+   "author": "Nokota_Horses.jpg: François Marchal derivative work: Dana boomer (talk)",
+   "license": "CC BY-SA 3.0"
+  },
+  "tavsan": {
+   "src": "img/hayvanlar/tavsan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oryctolagus_cuniculus_Rcdo.jpg",
+   "author": "JM Ligero Loarte",
+   "license": "CC BY 3.0"
+  },
+  "koala": {
+   "src": "img/hayvanlar/koala.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Koala_climbing_tree.jpg",
+   "author": "Diliff",
+   "license": "CC BY-SA 3.0"
+  },
+  "kartal": {
+   "src": "img/hayvanlar/kartal.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:015_Wild_Golden_Eagle_in_flight_at_Pfyn-Finges_(Switzerland)_Photo_by_Giles_Laurent.jpg",
+   "author": "Giles Laurent",
+   "license": "CC BY-SA 4.0"
+  },
+  "kutup-ayisi": {
+   "src": "img/hayvanlar/kutup-ayisi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Polar_Bear_-_Alaska_(cropped).jpg",
+   "author": "Alan Wilson",
+   "license": "CC BY-SA 3.0"
+  },
+  "bozayi": {
+   "src": "img/hayvanlar/bozayi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2010-kodiak-bear-1.jpg",
+   "author": "Yathin S Krishnappa",
+   "license": "CC BY-SA 3.0"
+  },
+  "kanguru": {
+   "src": "img/hayvanlar/kanguru.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Forester_kangaroo_(Macropus_giganteus_tasmaniensis)_juvenile_hopping_Esk_Valley.jpg",
+   "author": "Charles J. Sharp",
+   "license": "CC BY-SA 4.0"
+  },
+  "zebra": {
+   "src": "img/hayvanlar/zebra.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Plains_Zebra_Equus_quagga_cropped.jpg",
+   "author": "Muhammad Mahdi Karim",
+   "license": "GFDL 1.2"
+  },
+  "cita": {
+   "src": "img/hayvanlar/cita.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Male_cheetah_facing_left_in_South_Africa.jpg",
+   "author": "AfricanConservation",
+   "license": "CC BY-SA 4.0"
+  },
+  "leopar": {
+   "src": "img/hayvanlar/leopar.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:African_leopard_male_(cropped).jpg",
+   "author": "Sumeet Moghe",
+   "license": "CC BY-SA 4.0"
+  },
+  "jaguar": {
+   "src": "img/hayvanlar/jaguar.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Standing_jaguar.jpg",
+   "author": "USFWS",
+   "license": "Public domain"
+  },
+  "goril": {
+   "src": "img/hayvanlar/goril.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gorille_des_plaines_de_l%27ouest_%C3%A0_l%27Espace_Zoologique.jpg",
+   "author": "Thurundir",
+   "license": "CC BY-SA 4.0"
+  },
+  "sempanze": {
+   "src": "img/hayvanlar/sempanze.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:015_Chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg",
+   "author": "Giles Laurent",
+   "license": "CC BY-SA 4.0"
+  },
+  "orangutan": {
+   "src": "img/hayvanlar/orangutan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Orang_Utan,_Semenggok_Forest_Reserve,_Sarawak,_Borneo,_Malaysia.JPG",
+   "author": "Eleifert",
+   "license": "CC BY-SA 3.0"
+  },
+  "sincap": {
+   "src": "img/hayvanlar/sincap.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Squirrel_posing.jpg",
+   "author": "Peter Trimming",
+   "license": "CC BY 2.0"
+  },
+  "kirpi": {
+   "src": "img/hayvanlar/kirpi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Erinaceus_europaeus_LC0119.jpg",
+   "author": "Jörg Hempel",
+   "license": "CC BY-SA 2.0 de"
+  },
+  "baykus": {
+   "src": "img/hayvanlar/baykus.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:SnowyOwlAmericanBlackDuck.jpg",
+   "author": "Chuck Homler d/b/a Focus On Wildlife",
+   "license": "CC BY-SA 3.0"
+  },
+  "papagan": {
+   "src": "img/hayvanlar/papagan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Scarlet_macaw_(Ara_macao_cyanopterus)_Copan.jpg",
+   "author": "Charles J. Sharp",
+   "license": "CC BY-SA 4.0"
+  },
+  "flamingo": {
+   "src": "img/hayvanlar/flamingo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Flamingos_Laguna_Colorada.jpg",
+   "author": "Valdiney Pimenta",
+   "license": "CC BY 2.0"
+  },
+  "tavuskusu": {
+   "src": "img/hayvanlar/tavuskusu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Peacock_on_tree_(52077240794).jpg",
+   "author": "Kandukuru Nagarjun from Bangalore, India",
+   "license": "CC BY 2.0"
+  },
+  "kugu": {
+   "src": "img/hayvanlar/kugu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:CygneVaires.jpg",
+   "author": "Sanchezn",
+   "license": "CC BY-SA 3.0"
+  },
+  "kopekbaligi": {
+   "src": "img/hayvanlar/kopekbaligi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:White_shark.jpg",
+   "author": "Pterantula (Terry Goss) at en.wikipedia",
+   "license": "CC BY 2.5"
+  },
+  "mavi-balina": {
+   "src": "img/hayvanlar/mavi-balina.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg",
+   "author": "NOAA Photo Library",
+   "license": "Public domain"
+  },
+  "ahtapot": {
+   "src": "img/hayvanlar/ahtapot.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Octopus2.jpg",
+   "author": "albert kok",
+   "license": "CC BY-SA 3.0"
+  },
+  "deniz-kaplumbagasi": {
+   "src": "img/hayvanlar/deniz-kaplumbagasi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Green_sea_turtle_(Chelonia_mydas)_Moorea.jpg",
+   "author": "Charles J. Sharp",
+   "license": "CC BY-SA 4.0"
+  },
+  "timsah": {
+   "src": "img/hayvanlar/timsah.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:NileCrocodile.jpg",
+   "author": "Dewet",
+   "license": "CC BY-SA 2.0"
+  },
+  "bukalemun": {
+   "src": "img/hayvanlar/bukalemun.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Panther_Chameleon_738367_(cropped).jpg",
+   "author": "Rod Waddington",
+   "license": "CC BY-SA 2.0"
+  },
+  "kral-kobra": {
+   "src": "img/hayvanlar/kral-kobra.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:12_-_The_Mystical_King_Cobra_and_Coffee_Forests.jpg",
+   "author": "Michael Allen Smith from Seattle, USA",
+   "license": "CC BY-SA 2.0"
+  },
+  "kelebek": {
+   "src": "img/hayvanlar/kelebek.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Monarch_Butterfly_Danaus_plexippus_Male_2664px.jpg",
+   "author": "Photo by and (c)2007 Derek Ramsey (Ram-Man)",
+   "license": "GFDL 1.2"
+  },
+  "ugur-bocegi": {
+   "src": "img/hayvanlar/ugur-bocegi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:7-Spotted-Ladybug-Coccinella-septempunctata-sq1.jpg",
+   "author": "Photographer: Dominik Stodulski Graphic Processing: User:MathKnight",
+   "license": "CC BY-SA 3.0"
+  },
+  "bal-arisi": {
+   "src": "img/hayvanlar/bal-arisi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Apis_mellifera_Western_honey_bee.jpg",
+   "author": "Andreas Trepte",
+   "license": "CC BY-SA 2.5"
+  },
+  "deve": {
+   "src": "img/hayvanlar/deve.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Camelus_dromedarius_in_Nuweiba.jpg",
+   "author": "Florian Prischl",
+   "license": "CC BY-SA 3.0"
+  },
+  "lama": {
+   "src": "img/hayvanlar/lama.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Llamas,_Vernagt-Stausee,_Italy.jpg",
+   "author": "Andrija12345678",
+   "license": "CC BY-SA 4.0"
+  },
+  "alpaka": {
+   "src": "img/hayvanlar/alpaka.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alpaca_in_Higashiyama_Zoo_-_1.jpg",
+   "author": "KKPCW",
+   "license": "CC BY-SA 4.0"
+  },
+  "inek": {
+   "src": "img/hayvanlar/inek.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cow_(Fleckvieh_breed)_Oeschinensee_Slaunger_2009-07-07.jpg",
+   "author": "Kim Hansen",
+   "license": "CC BY-SA 3.0"
+  },
+  "koyun": {
+   "src": "img/hayvanlar/koyun.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Flock_of_sheep.jpg",
+   "author": "Keith Weller",
+   "license": "Public domain"
+  },
+  "keci": {
+   "src": "img/hayvanlar/keci.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hausziege_04.jpg",
+   "author": "Kuebi = Armin Kübelbeck",
+   "license": "CC BY-SA 3.0"
+  },
+  "domuz": {
+   "src": "img/hayvanlar/domuz.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pig_farm_Vampula_1.jpg",
+   "author": "kallerna",
+   "license": "CC BY-SA 4.0"
+  },
+  "tavuk": {
+   "src": "img/hayvanlar/tavuk.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Male_and_female_chicken_sitting_together.jpg",
+   "author": "Andrei Niemimäki from Turku, Finland",
+   "license": "CC BY-SA 2.0"
+  },
+  "ordek": {
+   "src": "img/hayvanlar/ordek.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Anas_platyrhynchos_male_female_quadrat.jpg",
+   "author": "This picture was realized by Richard Bartz by using a Canon EF 70-300mm f/4-5.6 ",
+   "license": "CC BY-SA 2.5"
+  },
+  "kaz": {
+   "src": "img/hayvanlar/kaz.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sunset_Park_-_Las_Vegas_(11044584144).jpg",
+   "author": "Tomás Del Coro from Las Vegas, Nevada, USA",
+   "license": "CC BY-SA 2.0"
+  },
+  "hindi": {
+   "src": "img/hayvanlar/hindi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Male_north_american_turkey_supersaturated.jpg",
+   "author": "photo taken by Lupin on en:Wikipedia",
+   "license": "CC BY-SA 3.0"
+  },
+  "geyik": {
+   "src": "img/hayvanlar/geyik.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cervus_elaphus_Luc_Viatour_6.jpg",
+   "author": "Lviatour",
+   "license": "CC BY-SA 3.0"
+  },
+  "ren-geyigi": {
+   "src": "img/hayvanlar/ren-geyigi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Reinbukken_p%C3%A5_frisk_gr%C3%B8nt_beite._-_panoramio.jpg",
+   "author": "Are G Nilsen",
+   "license": "CC BY-SA 3.0"
+  },
+  "kuzey-geyigi-mus": {
+   "src": "img/hayvanlar/kuzey-geyigi-mus.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alaska_moose.jpg",
+   "author": "Paxson Woelber",
+   "license": "CC BY-SA 4.0"
+  },
+  "bizon": {
+   "src": "img/hayvanlar/bizon.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:American_bison_k5680-1.jpg",
+   "author": "Jack Dykinga",
+   "license": "Public domain"
+  },
+  "rakun": {
+   "src": "img/hayvanlar/rakun.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Raccoon_in_Central_Park_(35264).jpg",
+   "author": "Rhododendrites",
+   "license": "CC BY-SA 4.0"
+  },
+  "kunduz": {
+   "src": "img/hayvanlar/kunduz.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:American_Beaver.jpg",
+   "author": "Steve from Washington, DC, USA",
+   "license": "CC BY-SA 2.0"
+  },
+  "su-samuru": {
+   "src": "img/hayvanlar/su-samuru.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sea_Otter_(Enhydra_lutris)_(25169790524)_crop.jpg",
+   "author": "Marshal Hedin from San Diego",
+   "license": "CC BY-SA 2.0"
+  },
+  "fok": {
+   "src": "img/hayvanlar/fok.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Common_seal_(Phoca_vitulina)_2.jpg",
+   "author": "Charles J. Sharp",
+   "license": "CC BY-SA 4.0"
+  },
+  "mors": {
+   "src": "img/hayvanlar/mors.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Walrus_in_the_Russian_Arctic_National_Park,_Novaya_Zemlya_2015-2.jpg",
+   "author": "Nixette",
+   "license": "CC BY-SA 4.0"
+  },
+  "deniz-aslani": {
+   "src": "img/hayvanlar/deniz-aslani.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:California_Sea_Lion,_Monterey,_California,_United_States_imported_from_iNaturalist_photo_203598492.jpg",
+   "author": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+   "license": "CC BY 4.0"
+  },
+  "tembel-hayvan": {
+   "src": "img/hayvanlar/tembel-hayvan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bicho-pregui%C3%A7a_3.jpg",
+   "author": "Daniella Maraschiello",
+   "license": "CC BY-SA 4.0"
+  },
+  "karincayiyen": {
+   "src": "img/hayvanlar/karincayiyen.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Myresluger2.jpg",
+   "author": "Malene Thyssen",
+   "license": "CC BY-SA 3.0"
+  },
+  "armadillo": {
+   "src": "img/hayvanlar/armadillo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dasypus_novemcinctus_en_Zool%C3%B3gico_de_Paraguan%C3%A1.jpg",
+   "author": "Aramburu Carlos",
+   "license": "CC BY 4.0"
+  },
+  "col-tilkisi": {
+   "src": "img/hayvanlar/col-tilkisi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fennec_Fox_Vulpes_zerda.jpg",
+   "author": "Drew Avery",
+   "license": "CC BY 2.0"
+  },
+  "kizil-panda": {
+   "src": "img/hayvanlar/kizil-panda.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Red_Panda_(24986761703).jpg",
+   "author": "Mathias Appel",
+   "license": "CC0"
+  },
+  "lemur": {
+   "src": "img/hayvanlar/lemur.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ring-tailed_lemur_(Lemur_catta).jpg",
+   "author": "Charles J. Sharp",
+   "license": "CC BY-SA 4.0"
+  },
+  "mirket": {
+   "src": "img/hayvanlar/mirket.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Meerkat_(Suricata_suricatta)_Tswalu.jpg",
+   "author": "Charles J. Sharp",
+   "license": "CC BY-SA 4.0"
+  },
+  "hamster": {
+   "src": "img/hayvanlar/hamster.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Golden_hamster_front_1.jpg",
+   "author": "Adamjennison111 at English Wikipedia",
+   "license": "CC BY 2.5"
+  },
+  "kobay": {
+   "src": "img/hayvanlar/kobay.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:George_the_amazing_guinea_pig.jpg",
+   "author": "Bilinmiyor",
+   "license": "CC BY-SA 3.0"
+  },
+  "gelincik": {
+   "src": "img/hayvanlar/gelincik.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Ferret_2008.png",
+   "author": "Alfredo Gutiérrez",
+   "license": "CC BY-SA 4.0"
+  },
+  "porsuk": {
+   "src": "img/hayvanlar/porsuk.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:European_badger_(Meles_meles_taxus)_Drenthe.jpg",
+   "author": "Charles J. Sharp",
+   "license": "CC BY-SA 4.0"
+  },
+  "vasak": {
+   "src": "img/hayvanlar/vasak.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lynx_Nationalpark_Bayerischer_Wald_01.jpg",
+   "author": "Aconcagua (talk)",
+   "license": "CC BY-SA 3.0"
+  },
+  "kar-leopari": {
+   "src": "img/hayvanlar/kar-leopari.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Irbis4.JPG",
+   "author": "Irbis1983",
+   "license": "Public domain"
+  },
+  "puma": {
+   "src": "img/hayvanlar/puma.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mountain_Lion_in_Glacier_National_Park.jpg",
+   "author": "National Park Service",
+   "license": "Public domain"
+  },
+  "sirtlan": {
+   "src": "img/hayvanlar/sirtlan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Spotted_hyena_(Crocuta_crocuta).jpg",
+   "author": "Charles J. Sharp",
+   "license": "CC BY-SA 4.0"
+  },
+  "cakal": {
+   "src": "img/hayvanlar/cakal.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:033_Golden_jackal_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg",
+   "author": "Giles Laurent",
+   "license": "CC BY-SA 4.0"
+  },
+  "esek": {
+   "src": "img/hayvanlar/esek.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Donkey_in_Clovelly,_North_Devon,_England.jpg",
+   "author": "Adrian Pingstone",
+   "license": "Public domain"
+  },
+  "akbaba": {
+   "src": "img/hayvanlar/akbaba.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gyps_fulvus_in_flight_-_Spain.jpg",
+   "author": "Pierre Dalous",
+   "license": "CC BY-SA 3.0"
+  },
+  "sahin": {
+   "src": "img/hayvanlar/sahin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Falco_peregrinus_m_Humber_Bay_Park_Toronto.jpg",
+   "author": "Mykola Swarnyk",
+   "license": "CC BY-SA 3.0"
+  },
+  "pelikan": {
+   "src": "img/hayvanlar/pelikan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Great_white_pelican_(Pelecanus_onocrotalus).jpg",
+   "author": "Charles J. Sharp",
+   "license": "CC BY-SA 4.0"
+  },
+  "marti": {
+   "src": "img/hayvanlar/marti.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:European_herring_gull_vocalizing_(00170).jpg",
+   "author": "Rhododendrites",
+   "license": "CC BY-SA 4.0"
+  },
+  "leylek": {
+   "src": "img/hayvanlar/leylek.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:White_stork_(Ciconia_ciconia)_Bia%C5%82owieza.jpg",
+   "author": "Charles J. Sharp",
+   "license": "CC BY-SA 4.0"
+  },
+  "tukan": {
+   "src": "img/hayvanlar/tukan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent_(cropped).jpg",
+   "author": "Giles Laurent",
+   "license": "CC BY-SA 4.0"
+  },
+  "sinekkusu": {
+   "src": "img/hayvanlar/sinekkusu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Trinidad_and_Tobago_hummingbirds_composite.jpg",
+   "author": "Charles J. Sharp",
+   "license": "CC BY-SA 4.0"
+  },
+  "devekusu": {
+   "src": "img/hayvanlar/devekusu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Struthio_camelus_-_Etosha_2014_(3).jpg",
+   "author": "Yathin S Krishnappa",
+   "license": "CC BY-SA 4.0"
+  },
+  "emu": {
+   "src": "img/hayvanlar/emu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emu_1_-_Tidbinbilla.jpg",
+   "author": "JJ Harrison (https://www.jjharrison.com.au/)",
+   "license": "CC BY-SA 4.0"
+  },
+  "kivi": {
+   "src": "img/hayvanlar/kivi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:TeTuatahianui.jpg",
+   "author": "Maungatautari Ecological Island Trust",
+   "license": "Public domain"
+  },
+  "karga": {
+   "src": "img/hayvanlar/karga.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hooded_Crow_(Corvus_cornix)_City_Park,_Skopje,_North_Macedonia.jpg",
+   "author": "Chuck Homler d/b/a Focus On Wildlife",
+   "license": "CC BY-SA 4.0"
+  },
+  "serce": {
+   "src": "img/hayvanlar/serce.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:House_sparrow_male_in_Prospect_Park_(53532).jpg",
+   "author": "Rhododendrites",
+   "license": "CC BY-SA 4.0"
+  },
+  "guvercin": {
+   "src": "img/hayvanlar/guvercin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Columba_livia_(Rock_Dove,_wild),_Duncansby_Head,_Caithness,_Scotland_1.jpg",
+   "author": "william_stephens",
+   "license": "CC BY 4.0"
+  },
+  "muhabbet-kusu": {
+   "src": "img/hayvanlar/muhabbet-kusu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Budgerigar-male-strzelecki-qld.jpg",
+   "author": "Benjamint444",
+   "license": "GFDL 1.2"
+  },
+  "japon-baligi": {
+   "src": "img/hayvanlar/japon-baligi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gold_fish1.jpg",
+   "author": "לינה אבוגוש",
+   "license": "CC BY-SA 3.0"
+  },
+  "palyaco-baligi": {
+   "src": "img/hayvanlar/palyaco-baligi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Clown_fish_in_the_Andaman_Coral_Reef.jpg",
+   "author": "Ritiks",
+   "license": "CC BY-SA 3.0"
+  },
+  "denizanasi": {
+   "src": "img/hayvanlar/denizanasi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jelly_cc11.jpg",
+   "author": "Dan90266",
+   "license": "CC BY-SA 2.0"
+  },
+  "denizyildizi": {
+   "src": "img/hayvanlar/denizyildizi.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Starfish_montage.png",
+   "author": "Top left: Klaus Rassinger (Museum Wiesbaden) Top right: Katie Ahlfeld Bottom rig",
+   "license": "CC BY-SA 4.0"
+  },
+  "yengec": {
+   "src": "img/hayvanlar/yengec.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cancer_pagurus.jpg",
+   "author": "Hans Hillewaert",
+   "license": "CC BY-SA 4.0"
+  },
+  "istakoz": {
+   "src": "img/hayvanlar/istakoz.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:KreeftbijDenOsse.jpg",
+   "author": "Bart Braun",
+   "license": "Public domain"
+  },
+  "kalamar": {
+   "src": "img/hayvanlar/kalamar.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sepioteuthis_sepioidea_(Caribbean_Reef_Squid).jpg",
+   "author": "Nhobgood Nick Hobgood",
+   "license": "CC BY-SA 3.0"
+  },
+  "vatoz-manta": {
+   "src": "img/hayvanlar/vatoz-manta.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dharavandhoo_Thila_-_Manata_Black_Pearl.JPG",
+   "author": "Shiyam ElkCloner",
+   "license": "CC BY-SA 3.0"
+  },
+  "katil-balina": {
+   "src": "img/hayvanlar/katil-balina.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Killerwhales_jumping.jpg",
+   "author": "Robert Pittman",
+   "license": "Public domain"
+  },
+  "narval": {
+   "src": "img/hayvanlar/narval.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D1%80%D0%B2%D0%B0%D0%BB_%D0%B2_%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%90%D1%80%D0%BA%D1%82%D0%B8%D0%BA%D0%B5.jpg",
+   "author": "пресс-служба ПАО \"Газпром нефть\"",
+   "license": "CC BY-SA 4.0"
+  },
+  "kara-kaplumbagasi": {
+   "src": "img/hayvanlar/kara-kaplumbagasi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tortue_d%27Hermann_2026.jpg",
+   "author": "Delta3051",
+   "license": "CC BY-SA 4.0"
+  },
+  "kurbaga": {
+   "src": "img/hayvanlar/kurbaga.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:European_Common_Frog_Rana_temporaria.jpg",
+   "author": "Richard Bartz, Munich aka Makro Freak Image:MFB.jpg",
+   "license": "CC BY-SA 2.5"
+  },
+  "semender": {
+   "src": "img/hayvanlar/semender.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Salamandra_salamandra_MHNT_1.jpg",
+   "author": "Didier Descouens",
+   "license": "CC BY-SA 4.0"
+  },
+  "iguana": {
+   "src": "img/hayvanlar/iguana.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iguana_iguana_(male_resting).jpg",
+   "author": "Hans Hillewaert",
+   "license": "CC BY-SA 4.0"
+  },
+  "komodo-ejderi": {
+   "src": "img/hayvanlar/komodo-ejderi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:202306_Varanus_komodoensis.jpg",
+   "author": "James Jolokia (james1203)",
+   "license": "CC BY 4.0"
+  },
+  "anakonda": {
+   "src": "img/hayvanlar/anakonda.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sucuri_verde.jpg",
+   "author": "MKAMPIS",
+   "license": "CC BY-SA 4.0"
+  },
+  "piton": {
+   "src": "img/hayvanlar/piton.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Brooding_female_Python_molurus_bivittatus.jpg",
+   "author": "Tigerpython",
+   "license": "CC BY 3.0"
+  },
+  "akrep": {
+   "src": "img/hayvanlar/akrep.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Scorpion_Photograph_By_Shantanu_Kuveskar.jpg",
+   "author": "Shantanu Kuveskar",
+   "license": "CC BY-SA 4.0"
+  },
+  "tarantula": {
+   "src": "img/hayvanlar/tarantula.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Brachypelma_vagans_p1.jpg",
+   "author": "Carlos Valenzuela Montuy",
+   "license": "CC BY-SA 4.0"
+  },
+  "salyangoz": {
+   "src": "img/hayvanlar/salyangoz.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Helix_pomatia_89a.jpg",
+   "author": "Waugsberg",
+   "license": "CC BY-SA 3.0"
+  },
+  "okapi": {
+   "src": "img/hayvanlar/okapi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Saint-Aignan_(Loir-et-Cher)._Okapi.jpg",
+   "author": "Daniel Jolivet",
+   "license": "CC BY 2.0"
+  },
+  "tapir": {
+   "src": "img/hayvanlar/tapir.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Schabrackentapir_Tapirus_indicus_Tiergarten-Nuernberg-1.jpg",
+   "author": "Rufus46",
+   "license": "CC BY-SA 3.0"
+  },
+  "yaban-domuzu": {
+   "src": "img/hayvanlar/yaban-domuzu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wildschwein,_N%C3%A4he_Pulverstampftor_(cropped).jpg",
+   "author": "Valentin Panzirsch",
+   "license": "CC BY-SA 3.0 at"
+  },
+  "dag-kecisi": {
+   "src": "img/hayvanlar/dag-kecisi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:003_Wild_Alpine_Ibex_Sunset_Creux_du_Van_Mont_Racine_Photo_by_Giles_Laurent.jpg",
+   "author": "Giles Laurent",
+   "license": "CC BY-SA 4.0"
+  },
+  "ceylan": {
+   "src": "img/hayvanlar/ceylan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gacela_de_Thomson_(Eudorcas_thomsonii),_parque_nacional_de_Amboseli,_Kenia,_2024-05-23,_DD_11.jpg",
+   "author": "Diego Delso",
+   "license": "CC BY-SA 4.0"
+  },
+  "antilop-gnu": {
+   "src": "img/hayvanlar/antilop-gnu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Blue_Wildebeest,_Ngorongoro.jpg",
+   "author": "Muhammad Mahdi Karim",
+   "license": "GFDL 1.2"
+  },
+  "su-aygiri": {
+   "src": "img/hayvanlar/su-aygiri.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Portrait_Hippopotamus_in_the_water.jpg",
+   "author": "Muhammad Mahdi Karim",
+   "license": "CC BY-SA 4.0"
+  },
+  "gergedan": {
+   "src": "img/hayvanlar/gergedan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:109_Male_White_rhinoceros_walking_in_the_Kalahari_Desert_of_Namibia_Photo_by_Giles_Laurent.jpg",
+   "author": "Giles Laurent",
+   "license": "CC BY-SA 4.0"
+  },
+  "ornitorenk": {
+   "src": "img/hayvanlar/ornitorenk.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Duck-billed_platypus_(Ornithorhynchus_anatinus)_Scottsdale.jpg",
+   "author": "Charles J. Sharp",
+   "license": "CC BY-SA 4.0"
+  },
+  "kakadu": {
+   "src": "img/hayvanlar/kakadu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cacatua_galerita_Tas_2.jpg",
+   "author": "JJ Harrison (https://www.jjharrison.com.au/)",
+   "license": "CC BY-SA 3.0"
+  },
+  "yarasa": {
+   "src": "img/hayvanlar/yarasa.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:047_Indian_flying_fox_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg",
+   "author": "Giles Laurent",
+   "license": "CC BY-SA 4.0"
+  },
+  "fare": {
+   "src": "img/hayvanlar/fare.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mouse_white_background.jpg",
+   "author": "Unknown authorUnknown author (original) / Ilmari Karonen (editing)",
+   "license": "Public domain"
+  },
+  "yaban-kedisi": {
+   "src": "img/hayvanlar/yaban-kedisi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:European_Wildcat_Nationalpark_Bayerischer_Wald_03.jpg",
+   "author": "Aconcagua (talk)",
+   "license": "CC BY-SA 3.0"
+  },
+  "ates-bocegi": {
+   "src": "img/hayvanlar/ates-bocegi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Photuris_lucicrescens.jpg",
+   "author": "Bruce Marlin",
+   "license": "CC BY-SA 2.5"
+  }
+ },
+ "kopekler": {
+  "golden-retriever": {
+   "src": "img/kopekler/golden-retriever.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Golden_Retriever_Dukedestiny01_drvd.jpg",
+   "author": "Dukedestiny01.jpg: \"Janneke Vreugdenhil\" derivative work: Anka Friedrich ([[User",
+   "license": "Public domain"
+  },
+  "sibirya-kurdu-husky": {
+   "src": "img/kopekler/sibirya-kurdu-husky.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Husky_L.jpg",
+   "author": "xJaM (talk · contribs)",
+   "license": "CC BY-SA 3.0"
+  },
+  "alman-coban-kopegi": {
+   "src": "img/kopekler/alman-coban-kopegi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:German_Shepherd_-_DSC_0346_(10096362833).jpg",
+   "author": "gomagoti",
+   "license": "CC BY-SA 2.5"
+  },
+  "labrador": {
+   "src": "img/kopekler/labrador.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Labrador_on_Quantock_(2175262184).jpg",
+   "author": "IDS.photos from Tiverton, UK",
+   "license": "CC BY-SA 2.0"
+  },
+  "pomeranian": {
+   "src": "img/kopekler/pomeranian.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pomeranian.JPG",
+   "author": "Blackoranges",
+   "license": "Public domain"
+  },
+  "kangal": {
+   "src": "img/kopekler/kangal.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kangal_front_on.jpg",
+   "author": "Kangalshepherddog",
+   "license": "CC BY-SA 4.0"
+  },
+  "french-bulldog": {
+   "src": "img/kopekler/french-bulldog.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2008-07-28_Dog_at_Frolick_Field.jpg",
+   "author": "Ildar Sagdejev (Specious)",
+   "license": "CC BY-SA 4.0"
+  },
+  "pug": {
+   "src": "img/kopekler/pug.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mops_oct09_cropped2.jpg",
+   "author": "Mops_oct09.jpg: Dagur Brynjólfsson from Hafnarfjordur, Iceland; derivative work:",
+   "license": "CC BY-SA 2.0"
+  },
+  "chihuahua": {
+   "src": "img/kopekler/chihuahua.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chihuahua1_bvdb.jpg",
+   "author": "Bonnie van den Born, http://www.bonfoto.nl. The original uploader was Cwazi at D",
+   "license": "CC BY-SA 3.0"
+  },
+  "beagle": {
+   "src": "img/kopekler/beagle.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Beagle_600.jpg",
+   "author": "Bilinmiyor",
+   "license": "CC BY-SA 3.0"
+  },
+  "poodle": {
+   "src": "img/kopekler/poodle.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Full_attention_(8067543690).jpg",
+   "author": "Tim Wilson from Blaine, MN, USA",
+   "license": "CC BY 2.0"
+  },
+  "rottweiler": {
+   "src": "img/kopekler/rottweiler.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rottweiler_standing_facing_left.jpg",
+   "author": "Dr. Manfred Herrmann Allgemeiner Deutscher Rottweiler-Klub (ADRK) e.V. http://ww",
+   "license": "CC BY-SA 3.0"
+  },
+  "shih-tzu": {
+   "src": "img/kopekler/shih-tzu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Shihtzu_(cropped).jpg",
+   "author": "Canino21",
+   "license": "Public domain"
+  },
+  "doberman": {
+   "src": "img/kopekler/doberman.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dobermann_handling.jpg",
+   "author": "Miroslav Cacik",
+   "license": "Copyrighted free use"
+  },
+  "corgi": {
+   "src": "img/kopekler/corgi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Welsh_Pembroke_Corgi.jpg",
+   "author": "Dog breed facts",
+   "license": "CC BY-SA 4.0"
+  },
+  "shiba-inu": {
+   "src": "img/kopekler/shiba-inu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Taka_Shiba.jpg",
+   "author": "Takashiba at English Wikipedia",
+   "license": "Public domain"
+  },
+  "samoyed": {
+   "src": "img/kopekler/samoyed.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Samojed00.jpg",
+   "author": "No machine-readable author provided. Pleple2000 assumed (based on copyright clai",
+   "license": "CC BY-SA 3.0"
+  },
+  "border-collie": {
+   "src": "img/kopekler/border-collie.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Border_Collie_600.jpg",
+   "author": "Bilinmiyor",
+   "license": "CC BY-SA 3.0"
+  },
+  "dalmacyali": {
+   "src": "img/kopekler/dalmacyali.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sun_Dog_Dalmatian.jpg",
+   "author": "Bradlien",
+   "license": "CC BY-SA 4.0"
+  },
+  "yorkshire-terrier": {
+   "src": "img/kopekler/yorkshire-terrier.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:(2_version)_Grupp_3,_YORKSHIRETERRIER,_NO_UCH_SE_UCH_Oxzar_Amazing_Bel%E2%80%99s_Toffy_(24310212305).jpg",
+   "author": "Svenska Mässan from Sweden",
+   "license": "CC BY-SA 4.0"
+  },
+  "ingiliz-bulldog": {
+   "src": "img/kopekler/ingiliz-bulldog.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Whitebulldog.jpg",
+   "author": "Av3553 at English Wikipedia.",
+   "license": "GFDL"
+  },
+  "maltese": {
+   "src": "img/kopekler/maltese.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Maltese_600.jpg",
+   "author": "Sannse",
+   "license": "CC BY-SA 3.0"
+  },
+  "akita": {
+   "src": "img/kopekler/akita.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Akita_Collage.png",
+   "author": "Peter Theakston; Keetanii; Melodorakitas; Sevenfatdogs",
+   "license": "CC BY 3.0"
+  },
+  "chow-chow": {
+   "src": "img/kopekler/chow-chow.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chow-chow_in_Tallinn.JPG",
+   "author": "Томасина",
+   "license": "CC BY-SA 3.0"
+  },
+  "alaska-malamutu": {
+   "src": "img/kopekler/alaska-malamutu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alaskan_Malamute.jpg",
+   "author": "SCMW",
+   "license": "CC BY 3.0"
+  },
+  "saint-bernard": {
+   "src": "img/kopekler/saint-bernard.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hummel_Vedor_vd_Robandahoeve.jpg",
+   "author": "Blanky",
+   "license": "CC BY-SA 3.0"
+  },
+  "bernese-dag-kopegi": {
+   "src": "img/kopekler/bernese-dag-kopegi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:3-BerneseMountainDogInGrass.jpg",
+   "author": "FriendlyToaster",
+   "license": "CC BY 4.0"
+  },
+  "danua": {
+   "src": "img/kopekler/danua.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dog_niemiecki_%C5%BC%C3%B3%C5%82ty_LM980.jpg",
+   "author": "Lilly M",
+   "license": "CC BY-SA 2.5"
+  },
+  "boxer": {
+   "src": "img/kopekler/boxer.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Male_fawn_Boxer_undocked.jpg",
+   "author": "Mood210",
+   "license": "CC BY-SA 3.0"
+  },
+  "cavalier-king-charles": {
+   "src": "img/kopekler/cavalier-king-charles.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:CarterBIS.Tiki.13.6.09.jpg",
+   "author": "Andreweatock",
+   "license": "CC BY-SA 3.0"
+  },
+  "cocker-spaniel": {
+   "src": "img/kopekler/cocker-spaniel.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%22Bill%22_-_Cocker_spaniel_anglais_2.JPG",
+   "author": "Jean-Pol GRANDMONT",
+   "license": "CC BY 4.0"
+  },
+  "bichon-frise": {
+   "src": "img/kopekler/bichon-frise.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bichon_Fris%C3%A9_-_studdogbichon.jpg",
+   "author": "Heike Andres",
+   "license": "CC BY-SA 3.0 de"
+  },
+  "sosis-kopegi-dachshund": {
+   "src": "img/kopekler/sosis-kopegi-dachshund.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%EB%8B%A5%EC%8A%A4%ED%9B%88%ED%8A%B8(%EB%8B%A8%EB%AA%A8%EC%A2%85)_(Dachshund_(Short)).jpg",
+   "author": "Katemil94",
+   "license": "CC BY-SA 4.0"
+  },
+  "jack-russell-terrier": {
+   "src": "img/kopekler/jack-russell-terrier.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jack_Russell_Terrier_1.jpg",
+   "author": "Plank",
+   "license": "CC BY 3.0"
+  },
+  "bull-terrier": {
+   "src": "img/kopekler/bull-terrier.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bullterrier-3453301920.jpg",
+   "author": "Pixabay User TC-TORRES",
+   "license": "CC0"
+  },
+  "pitbull": {
+   "src": "img/kopekler/pitbull.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:001_American_Pit_Bull_Terrier.jpg",
+   "author": "https://www.flickr.com/people/geoggirl/",
+   "license": "CC BY 2.0"
+  },
+  "cane-corso": {
+   "src": "img/kopekler/cane-corso.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Cane_corso_temi_1_1024x768x24_(cropped).png",
+   "author": "Claudio Domiziani",
+   "license": "CC BY-SA 2.5"
+  },
+  "mastiff": {
+   "src": "img/kopekler/mastiff.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Westgort_Anticipation_17_months.JPG",
+   "author": "Radovan Rohovsky",
+   "license": "CC BY-SA 3.0"
+  },
+  "newfoundland": {
+   "src": "img/kopekler/newfoundland.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Newfoundland_dog_Smoky.jpg",
+   "author": "Flickr user DanDee Shots",
+   "license": "CC BY 2.0"
+  },
+  "avustralya-coban-kopegi": {
+   "src": "img/kopekler/avustralya-coban-kopegi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Australian_Shepherd_Blue_Merle.jpg",
+   "author": "Martin Voss",
+   "license": "CC BY-SA 3.0"
+  },
+  "shetland-coban-kopegi": {
+   "src": "img/kopekler/shetland-coban-kopegi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Shetland_Sheepdog_sable.jpg",
+   "author": "Flickr user nickobec (Nick Cowie)",
+   "license": "CC BY-SA 2.0"
+  },
+  "collie": {
+   "src": "img/kopekler/collie.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rough-Collie-japan08_(cropped).jpg",
+   "author": "Yasu w",
+   "license": "CC BY-SA 4.0"
+  },
+  "belcika-malinois": {
+   "src": "img/kopekler/belcika-malinois.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:04_-_Belgian_shepherd_dog_varieties_-_Groenendael,Tervuren,_Malinois,_Laekenois.jpg",
+   "author": "Various, see description. Compiled by User:Adventurous36",
+   "license": "CC BY-SA 4.0"
+  },
+  "weimaraner": {
+   "src": "img/kopekler/weimaraner.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Weimaraner_Freika-2.jpg",
+   "author": "Rufus46",
+   "license": "CC BY-SA 3.0"
+  },
+  "vizsla": {
+   "src": "img/kopekler/vizsla.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wy%C5%BCe%C5%82_w%C4%99gierski_g%C5%82adkow%C5%82osy_500.jpg",
+   "author": "Pleple2000",
+   "license": "CC BY-SA 3.0"
+  },
+  "greyhound": {
+   "src": "img/kopekler/greyhound.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:GraceTheGreyhound.jpg",
+   "author": "Neurodoc",
+   "license": "CC BY-SA 3.0"
+  },
+  "whippet": {
+   "src": "img/kopekler/whippet.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Whippet_2018_6.jpg",
+   "author": "Canarian",
+   "license": "CC BY-SA 4.0"
+  },
+  "afgan-tazisi": {
+   "src": "img/kopekler/afgan-tazisi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Afghan_dog_-_cropped.jpg",
+   "author": "Weaveravel",
+   "license": "CC BY-SA 4.0"
+  },
+  "basset-hound": {
+   "src": "img/kopekler/basset-hound.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BassetHound_profil.jpg",
+   "author": "Cali1008",
+   "license": "Public domain"
+  },
+  "bloodhound": {
+   "src": "img/kopekler/bloodhound.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bloodhound_Erland22.jpg",
+   "author": "User:Erland22",
+   "license": "CC BY-SA 4.0"
+  },
+  "papillon": {
+   "src": "img/kopekler/papillon.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Outdoor_Continental_Toy_Spaniel_Papillon.jpeg",
+   "author": "Gvdmoort",
+   "license": "CC BY-SA 3.0"
+  },
+  "pekinez": {
+   "src": "img/kopekler/pekinez.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1AKC_Pekingese_Dog_Show_2011.jpg",
+   "author": "SheltieBoy",
+   "license": "CC BY 2.0"
+  },
+  "lhasa-apso": {
+   "src": "img/kopekler/lhasa-apso.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aishia.jpg",
+   "author": "Elminjas at Dutch Wikipedia",
+   "license": "CC BY-SA 3.0"
+  },
+  "minyatur-schnauzer": {
+   "src": "img/kopekler/minyatur-schnauzer.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Miniature_Schnauzer_salt_%26_pepper_(cropped).jpg",
+   "author": "Canarian",
+   "license": "CC BY-SA 3.0"
+  },
+  "west-highland-terrier": {
+   "src": "img/kopekler/west-highland-terrier.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:West_Highland_White_Terrier_Krakow.jpg",
+   "author": "Christopher Walker from Krakow, Poland",
+   "license": "CC BY 2.0"
+  },
+  "boston-terrier": {
+   "src": "img/kopekler/boston-terrier.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Boston-terrier-carlos-de.JPG",
+   "author": "Andreas Schlaugat",
+   "license": "CC BY 3.0"
+  },
+  "shar-pei": {
+   "src": "img/kopekler/shar-pei.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Adult_sharpei.jpg",
+   "author": "Yan Mis/&amp;Den Rakov",
+   "license": "CC BY-SA 4.0"
+  },
+  "dogo-argentino": {
+   "src": "img/kopekler/dogo-argentino.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Argentine_Dogo_(535032632)_(cropped).jpg",
+   "author": "Ricardo Martins from Gent, Belgium",
+   "license": "CC BY 2.0"
+  },
+  "irlanda-seteri": {
+   "src": "img/kopekler/irlanda-seteri.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Can_Setter_dog_GFDL.jpg",
+   "author": "Luis Miguel Bugallo Sánchez (Lmbuga Commons)(Lmbuga Galipedia) Publicada por/Pub",
+   "license": "CC BY-SA 3.0"
+  },
+  "bordo-dogu": {
+   "src": "img/kopekler/bordo-dogu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:French_Mastiff_female_4.jpg",
+   "author": "Canarian",
+   "license": "CC BY-SA 4.0"
+  },
+  "havanese": {
+   "src": "img/kopekler/havanese.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:A_Havanese_judging.jpg",
+   "author": "audrey_sel",
+   "license": "CC BY-SA 2.0"
+  },
+  "basenji": {
+   "src": "img/kopekler/basenji.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Basenji_Profile_(loosercrop).jpg",
+   "author": "fugzu",
+   "license": "CC BY 2.0"
+  },
+  "leonberger": {
+   "src": "img/kopekler/leonberger.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Leonberger_male.jpg",
+   "author": "Kurre92",
+   "license": "CC BY-SA 4.0"
+  },
+  "eski-ingiliz-coban-kopegi": {
+   "src": "img/kopekler/eski-ingiliz-coban-kopegi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Old_English_Sheepdog_(side).jpg",
+   "author": "AKS.9955",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "meyveler": {
+  "cilek": {
+   "src": "img/meyveler/cilek.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Garden_strawberry_(Fragaria_%C3%97_ananassa)_single2.jpg",
+   "author": "Ivar Leidus",
+   "license": "CC BY-SA 4.0"
+  },
+  "karpuz": {
+   "src": "img/meyveler/karpuz.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Taiwan_2009_Tainan_City_Organic_Farm_Watermelon_FRD_7962.jpg",
+   "author": "Fred Hsu (Wikipedia:User:Fred Hsu on en.wikipedia)",
+   "license": "CC BY-SA 3.0"
+  },
+  "muz": {
+   "src": "img/meyveler/muz.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bananavarieties.jpg",
+   "author": "TimothyPilgrim",
+   "license": "CC BY-SA 3.0"
+  },
+  "kiraz": {
+   "src": "img/meyveler/kiraz.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cherry_season_(48216568227).jpg",
+   "author": "spurekar",
+   "license": "CC BY 2.0"
+  },
+  "mango": {
+   "src": "img/meyveler/mango.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mangos_-_single_and_halved.jpg",
+   "author": "Ivar Leidus",
+   "license": "CC BY-SA 4.0"
+  },
+  "elma": {
+   "src": "img/meyveler/elma.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pink_lady_and_cross_section.jpg",
+   "author": "fir0002 flagstaffotos [at] gmail.com Canon 20D + Sigma 150mm f/2.8",
+   "license": "GFDL 1.2"
+  },
+  "uzum": {
+   "src": "img/meyveler/uzum.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Grapes,_Rostov-on-Don,_Russia.jpg",
+   "author": "Vyacheslav Argenberg",
+   "license": "CC BY 4.0"
+  },
+  "seftali": {
+   "src": "img/meyveler/seftali.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Illustration_Prunus_persica_clean_no_descr.jpg",
+   "author": "File:Illustration Prunus persica0.jpg: PLEASE COMPLETE AUTHOR INFORMATION deriva",
+   "license": "Public domain"
+  },
+  "portakal": {
+   "src": "img/meyveler/portakal.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oranges_-_whole-halved-segment.jpg",
+   "author": "Ivar Leidus",
+   "license": "CC BY-SA 4.0"
+  },
+  "ananas": {
+   "src": "img/meyveler/ananas.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%E0%B4%95%E0%B5%88%E0%B4%A4%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%95%E0%B5%8D%E0%B4%95.jpg",
+   "author": "Suniltg at Malayalam Wikipedia",
+   "license": "CC BY 3.0"
+  },
+  "kavun": {
+   "src": "img/meyveler/kavun.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Meloen_vrucht_met_bloem.jpg",
+   "author": "Rasbak at Dutch Wikipedia",
+   "license": "CC BY-SA 3.0"
+  },
+  "mandalina": {
+   "src": "img/meyveler/mandalina.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Citrus_reticulata_April_2013_Nordbaden.JPG",
+   "author": "4028mdk09",
+   "license": "CC BY-SA 3.0"
+  },
+  "incir": {
+   "src": "img/meyveler/incir.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ficus_carica_L,_1771.jpg",
+   "author": "Trew, C.J",
+   "license": "Public domain"
+  },
+  "nar": {
+   "src": "img/meyveler/nar.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pomegranate_Juice_(2019).jpg",
+   "author": "Augustus Binu : flickr",
+   "license": "CC BY-SA 3.0"
+  },
+  "kayisi": {
+   "src": "img/meyveler/kayisi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Apricot_and_cross_section.jpg",
+   "author": "Fir0002",
+   "license": "GFDL 1.2"
+  },
+  "armut": {
+   "src": "img/meyveler/armut.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pears.jpg",
+   "author": "Keith Weller",
+   "license": "Public domain"
+  },
+  "kivi": {
+   "src": "img/meyveler/kivi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Actinidia_fruits.jpg",
+   "author": "Crowhurst et al.",
+   "license": "CC BY-SA 3.0"
+  },
+  "erik": {
+   "src": "img/meyveler/erik.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Plums_African_Rose_-_whole,_halved_and_slice.jpg",
+   "author": "Ivar Leidus",
+   "license": "CC BY-SA 4.0"
+  },
+  "bogurtlen": {
+   "src": "img/meyveler/bogurtlen.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ripe,_ripening,_and_green_blackberries.jpg",
+   "author": "Ragesoss",
+   "license": "CC BY-SA 3.0"
+  },
+  "ahududu": {
+   "src": "img/meyveler/ahududu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Raspberries_(Rubus_idaeus).jpg",
+   "author": "Ivar Leidus",
+   "license": "CC BY-SA 4.0"
+  },
+  "yaban-mersini": {
+   "src": "img/meyveler/yaban-mersini.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Blueberries.jpg",
+   "author": "The original Uploader was Oven Fresh at English Wikipedia",
+   "license": "Public domain"
+  },
+  "visne": {
+   "src": "img/meyveler/visne.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Prunus_cerasus_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-113.jpg",
+   "author": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
+   "license": "Public domain"
+  },
+  "dut": {
+   "src": "img/meyveler/dut.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mulberries_on_tree_1.jpg",
+   "author": "malenki",
+   "license": "CC BY 3.0"
+  },
+  "avokado": {
+   "src": "img/meyveler/avokado.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Persea_americana_fruit_2.JPG",
+   "author": "B.navez",
+   "license": "CC BY-SA 3.0"
+  },
+  "hindistan-cevizi": {
+   "src": "img/meyveler/hindistan-cevizi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cocos_nucifera_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-187.jpg",
+   "author": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
+   "license": "Public domain"
+  },
+  "limon": {
+   "src": "img/meyveler/limon.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P1030323.JPG",
+   "author": "Elena Chochkova",
+   "license": "CC BY-SA 4.0"
+  },
+  "greyfurt": {
+   "src": "img/meyveler/greyfurt.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Grapefruits_-_whole-halved-segments.jpg",
+   "author": "Ivar Leidus",
+   "license": "CC BY-SA 4.0"
+  },
+  "ayva": {
+   "src": "img/meyveler/ayva.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pancrace_Bessa00.jpg",
+   "author": "Pancrace Bessa",
+   "license": "Public domain"
+  },
+  "hurma": {
+   "src": "img/meyveler/hurma.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dates005.jpg",
+   "author": "Nepenthes",
+   "license": "CC BY-SA 3.0"
+  },
+  "trabzon-hurmasi": {
+   "src": "img/meyveler/trabzon-hurmasi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kaki_20041002.jpg",
+   "author": "Sphl",
+   "license": "CC BY-SA 3.0"
+  },
+  "ejder-meyvesi": {
+   "src": "img/meyveler/ejder-meyvesi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pitaya_cross_section_ed2.jpg",
+   "author": "SMasters",
+   "license": "CC BY-SA 3.0"
+  },
+  "lici": {
+   "src": "img/meyveler/lici.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Litchi_chinensis_fruits.JPG",
+   "author": "B.navez",
+   "license": "CC BY-SA 3.0"
+  },
+  "carkifelek": {
+   "src": "img/meyveler/carkifelek.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Passiflora_edulis_forma_flavicarpa.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain"
+  },
+  "papaya": {
+   "src": "img/meyveler/papaya.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Carica_papaya_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-029.jpg",
+   "author": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
+   "license": "Public domain"
+  },
+  "guava": {
+   "src": "img/meyveler/guava.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Guava_pink_fruit.jpg",
+   "author": "Ivar Leidus",
+   "license": "CC BY-SA 4.0"
+  },
+  "nektarin": {
+   "src": "img/meyveler/nektarin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Illustration_Prunus_persica_clean_no_descr.jpg",
+   "author": "File:Illustration Prunus persica0.jpg: PLEASE COMPLETE AUTHOR INFORMATION deriva",
+   "license": "Public domain"
+  },
+  "musmula": {
+   "src": "img/meyveler/musmula.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Medlar_pomes_and_leaves.jpg",
+   "author": "Bilinmiyor",
+   "license": "CC BY-SA 2.0"
+  },
+  "yenidunya": {
+   "src": "img/meyveler/yenidunya.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Loquat-0.jpg",
+   "author": "Aftabbanoori",
+   "license": "CC BY-SA 3.0"
+  },
+  "kizilcik": {
+   "src": "img/meyveler/kizilcik.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:CornusMas_Fruits_01.jpg",
+   "author": "B.navez",
+   "license": "CC BY-SA 3.0"
+  },
+  "frenk-uzumu": {
+   "src": "img/meyveler/frenk-uzumu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ribes_rubrum_1.jpg",
+   "author": "Bilinmiyor",
+   "license": "Public domain"
+  },
+  "bektasi-uzumu": {
+   "src": "img/meyveler/bektasi-uzumu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stachelbeeren.jpg",
+   "author": "Bilinmiyor",
+   "license": "CC BY-SA 3.0"
+  },
+  "kumkuat": {
+   "src": "img/meyveler/kumkuat.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kumquat_from_Spain.jpg",
+   "author": "Ivar Leidus",
+   "license": "CC BY-SA 4.0"
+  },
+  "misket-limonu": {
+   "src": "img/meyveler/misket-limonu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Citrus_%C3%97_aurantiifolia_(Christm.)_Swingle_(51906868474).jpg",
+   "author": "Dinesh Valke from Thane, India",
+   "license": "CC BY-SA 2.0"
+  },
+  "kan-portakali": {
+   "src": "img/meyveler/kan-portakali.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BloodOrange.jpg",
+   "author": "Silentcynic",
+   "license": "CC BY 3.0"
+  },
+  "yildiz-meyvesi": {
+   "src": "img/meyveler/yildiz-meyvesi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Averrhoa_carambola_ARS_k5735-7.jpg",
+   "author": "Bilinmiyor",
+   "license": "Public domain"
+  },
+  "rambutan": {
+   "src": "img/meyveler/rambutan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rambutan_white_background_alt.jpg",
+   "author": "Muhammad Mahdi Karim",
+   "license": "GFDL 1.2"
+  },
+  "durian": {
+   "src": "img/meyveler/durian.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Durian_in_black.jpg",
+   "author": "مانفی",
+   "license": "CC BY-SA 4.0"
+  },
+  "mangostin": {
+   "src": "img/meyveler/mangostin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Berthe_Hoola_van_Nooten48.jpg",
+   "author": "Berthe Hoola van Nooten (1817-1892), Pieter De Pannemaeker (lithographer)",
+   "license": "Public domain"
+  },
+  "jackfruit": {
+   "src": "img/meyveler/jackfruit.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_jackfruit_is_holding_on_to_the_tree.jpg",
+   "author": "This work was made by Tushar Hossain and released under the license(s) stated be",
+   "license": "CC BY-SA 4.0"
+  },
+  "hunnap": {
+   "src": "img/meyveler/hunnap.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ziziphus_jujuba.jpg",
+   "author": "Tokyo Watcher at English Wikipedia",
+   "license": "CC BY-SA 3.0"
+  },
+  "alic": {
+   "src": "img/meyveler/alic.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hawthorn_fruit.JPG",
+   "author": "Elstro",
+   "license": "CC BY 3.0"
+  },
+  "kusburnu": {
+   "src": "img/meyveler/kusburnu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rose_hips.jpg",
+   "author": "Morn the Gorn",
+   "license": "CC BY-SA 3.0"
+  },
+  "keciboynuzu": {
+   "src": "img/meyveler/keciboynuzu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ceratonia_siliqua_Keciboynuzu_1370984_Nevit.jpg",
+   "author": "Nevit Dilmen (talk)",
+   "license": "CC BY-SA 3.0"
+  },
+  "altin-cilek": {
+   "src": "img/meyveler/altin-cilek.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Uchuva_2005.jpg",
+   "author": "No machine-readable author provided. JuanseG~commonswiki assumed (based on copyr",
+   "license": "Public domain"
+  },
+  "feijoa": {
+   "src": "img/meyveler/feijoa.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Goiaba-serrana,_ou_guarobi_(do_guarani_%27fruto_verde%27),_Feijoa_sellowiana,_em_Bag%C3%A9,_RS,_Brasil_-_55238473195.jpg",
+   "author": "Gabriel Collares",
+   "license": "CC BY 4.0"
+  },
+  "longan": {
+   "src": "img/meyveler/longan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Longan_tree_at_Pine_Island_Nursery.jpg",
+   "author": "Pouletic",
+   "license": "CC BY-SA 3.0"
+  },
+  "yilan-meyvesi": {
+   "src": "img/meyveler/yilan-meyvesi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Salak_(Salacca_zalacca),_2015-05-17.jpg",
+   "author": "Crisco 1492",
+   "license": "CC BY-SA 4.0"
+  },
+  "kirimoya": {
+   "src": "img/meyveler/kirimoya.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cherimoya_tree_hg.jpg",
+   "author": "Hannes Grobe 21:31, 5 November 2006 (UTC)",
+   "license": "CC BY-SA 2.5"
+  },
+  "boynuzlu-kavun": {
+   "src": "img/meyveler/boynuzlu-kavun.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cucumis_metuliferus_fruit_-_whole_and_cross_section.jpg",
+   "author": "Ivar Leidus",
+   "license": "CC BY-SA 4.0"
+  },
+  "pomelo": {
+   "src": "img/meyveler/pomelo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pomelo_fruit.jpg",
+   "author": "Ivar Leidus",
+   "license": "CC BY-SA 4.0"
+  },
+  "zeytin": {
+   "src": "img/meyveler/zeytin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Olivesfromjordan.jpg",
+   "author": "en:User:Nickfraser",
+   "license": "CC BY-SA 3.0"
+  },
+  "yabani-cilek": {
+   "src": "img/meyveler/yabani-cilek.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Illustration_Fragaria_vesca0.jpg",
+   "author": "Bilinmiyor",
+   "license": "Public domain"
+  },
+  "siyah-uzum": {
+   "src": "img/meyveler/siyah-uzum.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ConcordGrapes.jpg",
+   "author": "UnknownUnknown ; cropped, cleaned up, and levels adjustment by Howcheng",
+   "license": "Public domain"
+  },
+  "bergamot": {
+   "src": "img/meyveler/bergamot.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bergamot_orange_-_whole_and_slice.jpg",
+   "author": "Ivar Leidus",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "cicekler": {
+  "gul": {
+   "src": "img/cicekler/gul.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rosa_rubiginosa_1.jpg",
+   "author": "Stan Shebs",
+   "license": "CC BY-SA 3.0"
+  },
+  "lale": {
+   "src": "img/cicekler/lale.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D7%A6%D7%91%D7%A2%D7%95%D7%A0%D7%99%D7%9D.JPG",
+   "author": "Dina L",
+   "license": "CC0"
+  },
+  "papatya": {
+   "src": "img/cicekler/papatya.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Leucanthemum_vulgare_%27Filigran%27_Flower_2200px.jpg",
+   "author": "Photo by and (c)2008 Derek Ramsey (Ram-Man). Co-attribution must be given to the",
+   "license": "CC BY-SA 3.0"
+  },
+  "aycicegi": {
+   "src": "img/cicekler/aycicegi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sunflower_sky_backdrop.jpg",
+   "author": "Fir0002",
+   "license": "GFDL 1.2"
+  },
+  "orkide": {
+   "src": "img/cicekler/orkide.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Phalaenopsis_philippinensis_NationalOrchidGarden-Singapore.jpg",
+   "author": "Bilinmiyor",
+   "license": "CC BY-SA 3.0"
+  },
+  "lavanta": {
+   "src": "img/cicekler/lavanta.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lavandula_angustifolia_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-087.jpg",
+   "author": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
+   "license": "Public domain"
+  },
+  "zambak": {
+   "src": "img/cicekler/zambak.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ShoshanTzachor-2-wiki-Zachi-Evenor.jpg",
+   "author": "Zachi Evenor",
+   "license": "CC BY 2.0"
+  },
+  "karanfil": {
+   "src": "img/cicekler/karanfil.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:W_carnation4051.jpg",
+   "author": "草花写真館",
+   "license": "CC BY-SA 3.0"
+  },
+  "menekse": {
+   "src": "img/cicekler/menekse.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Viola_odorata_fg01.JPG",
+   "author": "Fritz Geller-Grimm",
+   "license": "CC BY-SA 2.5"
+  },
+  "sumbul": {
+   "src": "img/cicekler/sumbul.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hyacinth_flower.jpg",
+   "author": "Plantman",
+   "license": "CC BY-SA 4.0"
+  },
+  "nergis": {
+   "src": "img/cicekler/nergis.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Narcissus_poeticus_subsp._radiiflorus.1658.jpg",
+   "author": "Bilinmiyor",
+   "license": "CC BY-SA 3.0"
+  },
+  "kardelen": {
+   "src": "img/cicekler/kardelen.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Galanthus_nivalis.jpg",
+   "author": "Bilinmiyor",
+   "license": "CC BY-SA 3.0"
+  },
+  "manolya": {
+   "src": "img/cicekler/manolya.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Magnolia_sieboldii_flower_1.jpg",
+   "author": "William (Ned) Friedman",
+   "license": "CC BY-SA 4.0"
+  },
+  "yasemin": {
+   "src": "img/cicekler/yasemin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jasminum_officinale_-_Bot._Mag._31,_1787.jpg",
+   "author": "Botanical Magazine",
+   "license": "Public domain"
+  },
+  "kasimpati": {
+   "src": "img/cicekler/kasimpati.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chrysanthemumclose.jpg",
+   "author": "WXchaser",
+   "license": "CC BY-SA 4.0"
+  },
+  "ortanca": {
+   "src": "img/cicekler/ortanca.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:(Natural)_Hydrangea_macrophylla,_Iwafune,_Isumi,_Chiba,_Japan_2.jpg",
+   "author": "belvedere04",
+   "license": "CC BY 4.0"
+  },
+  "sakayik": {
+   "src": "img/cicekler/sakayik.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:PaeoniaSuffruticosa7.jpg",
+   "author": "Taken by Fanghong",
+   "license": "CC BY 2.5"
+  },
+  "gelincik": {
+   "src": "img/cicekler/gelincik.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Papaver_rhoeas_Lincolnshire_2026.jpg",
+   "author": "Kieran Roy Powell",
+   "license": "CC BY 4.0"
+  },
+  "sardunya": {
+   "src": "img/cicekler/sardunya.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pelargonium_cucullatum_Contour_Path_Rhodes_Mem.JPG",
+   "author": "Andrew massyn",
+   "license": "CC BY-SA 3.0"
+  },
+  "lotus": {
+   "src": "img/cicekler/lotus.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sacred_lotus_Nelumbo_nucifera.jpg",
+   "author": "T.Voekler",
+   "license": "CC BY-SA 3.0"
+  },
+  "nilufer": {
+   "src": "img/cicekler/nilufer.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2016_Kwiat_grzybieni_bia%C5%82ych_2.jpg",
+   "author": "Jacek Halicki",
+   "license": "CC BY-SA 4.0"
+  },
+  "begonvil": {
+   "src": "img/cicekler/begonvil.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bougainvillea_closeup.jpg",
+   "author": "Clint Budd",
+   "license": "CC BY 2.0"
+  },
+  "leylak": {
+   "src": "img/cicekler/leylak.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lilac_Flower%26Leaves,_SC,_Vic,_13.10.2007.jpg",
+   "author": "Jjron",
+   "license": "CC BY-SA 3.0"
+  },
+  "gardenya": {
+   "src": "img/cicekler/gardenya.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gardenia_jasminoides_flower_Argentina.jpg",
+   "author": "Adriel anv00",
+   "license": "CC BY-SA 4.0"
+  },
+  "frezya": {
+   "src": "img/cicekler/frezya.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Freesia.jpg",
+   "author": "The original uploader was Jeantosti at English Wikipedia.",
+   "license": "CC BY-SA 3.0"
+  },
+  "glayol": {
+   "src": "img/cicekler/glayol.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:0_Gladiolus_italicus_-_Samo%C3%ABns_(1).JPG",
+   "author": "Jean-Pol GRANDMONT",
+   "license": "CC BY-SA 3.0"
+  },
+  "kamelya": {
+   "src": "img/cicekler/kamelya.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Camellia_japonica_%27Pink_Perfection%27.jpg",
+   "author": "No machine-readable author provided. User:Fir0002 assumed (based on copyright cl",
+   "license": "CC BY-SA 3.0"
+  },
+  "petunya": {
+   "src": "img/cicekler/petunya.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pet%C3%BAnia_(do_tupi_petyma,_%27tabaco%27).jpg",
+   "author": "Gabriel Collares",
+   "license": "CC BY 4.0"
+  },
+  "acelya": {
+   "src": "img/cicekler/acelya.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Azelea.JPG",
+   "author": "F.Adler",
+   "license": "Public domain"
+  },
+  "gerbera": {
+   "src": "img/cicekler/gerbera.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Unidentified_Gerbera.jpg",
+   "author": "Dmitry Makeev",
+   "license": "CC BY-SA 4.0"
+  },
+  "yildiz-cicegi": {
+   "src": "img/cicekler/yildiz-cicegi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dahlia_x_hybrida.jpg",
+   "author": "Muhammad Mahdi Karim",
+   "license": "GFDL 1.2"
+  },
+  "hercai-menekse": {
+   "src": "img/cicekler/hercai-menekse.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:PansyScan_(cropped).jpg",
+   "author": "Osnat Ravid Amir",
+   "license": "CC BY-SA 4.0"
+  },
+  "unutma-beni": {
+   "src": "img/cicekler/unutma-beni.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Myosotis_arvensis_ois.JPG",
+   "author": "Sedum Tauno Erik",
+   "license": "CC BY-SA 2.5"
+  },
+  "cuha-cicegi": {
+   "src": "img/cicekler/cuha-cicegi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Prole%C4%87no_cve%C4%87e_3.JPG",
+   "author": "No machine-readable author provided. Pokrajac assumed (based on copyright claims",
+   "license": "CC BY-SA 3.0"
+  },
+  "kiraz-cicegi": {
+   "src": "img/cicekler/kiraz-cicegi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sakura_and_Moss_Pink_-_%E6%A1%9C(%E3%81%95%E3%81%8F%E3%82%89)%E3%81%A8%E8%8A%9D%E6%A1%9C(%E3%81%97%E3%81%B0%E3%81%96%E3%81%8F%E3%82%89).jpg",
+   "author": "TANAKA Juuyoh (田中十洋)",
+   "license": "CC BY 2.0"
+  },
+  "hibiskus": {
+   "src": "img/cicekler/hibiskus.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hibiscus_Brilliant.jpg",
+   "author": "Andy / Andrew Fogg from near Cambridge, UK",
+   "license": "CC BY 2.0"
+  },
+  "anemon": {
+   "src": "img/cicekler/anemon.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Anemone-coronaria-2016-Zachi-Evenor.jpg",
+   "author": "Zachi Evenor",
+   "license": "CC BY 2.0"
+  },
+  "dugun-cicegi": {
+   "src": "img/cicekler/dugun-cicegi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Persian_Buttercup_01.jpg",
+   "author": "SuperJew",
+   "license": "CC BY-SA 3.0"
+  },
+  "mimoza": {
+   "src": "img/cicekler/mimoza.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Acacia_dealbata-1.jpg",
+   "author": "Eugene Zelenko (talk · contribs)",
+   "license": "CC BY-SA 4.0"
+  },
+  "susen": {
+   "src": "img/cicekler/susen.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iris_Germanica_2012-2.jpg",
+   "author": "User:GinoMM",
+   "license": "CC BY-SA 3.0"
+  },
+  "mor-salkim": {
+   "src": "img/cicekler/mor-salkim.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chinese_Wisteria_Bl%C3%BCtentrauben.JPG",
+   "author": "3268zauber",
+   "license": "CC BY-SA 3.0"
+  },
+  "ataturk-cicegi": {
+   "src": "img/cicekler/ataturk-cicegi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Weihnachtsstern_-_gro%C3%9F.jpg",
+   "author": "André Karwath aka Aka",
+   "license": "CC BY-SA 2.5"
+  },
+  "kadife-cicegi": {
+   "src": "img/cicekler/kadife-cicegi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tagetes_x_erecta1.jpg",
+   "author": "Bilinmiyor",
+   "license": "CC BY-SA 3.0"
+  },
+  "aslanagzi": {
+   "src": "img/cicekler/aslanagzi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Antirrhinum_majus_BCBG_(02).jpg",
+   "author": "Craig Franklin",
+   "license": "CC BY-SA 3.0 au"
+  },
+  "sebboy": {
+   "src": "img/cicekler/sebboy.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Erysimum_cheiri3.jpg",
+   "author": "No machine-readable author provided. Hans B.~commonswiki assumed (based on copyr",
+   "license": "Public domain"
+  },
+  "gunduzsefasi": {
+   "src": "img/cicekler/gunduzsefasi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ipomoea_purpurea,_2021-08-31,_Beechview,_05.jpg",
+   "author": "Cbaile19",
+   "license": "CC0"
+  },
+  "begonya": {
+   "src": "img/cicekler/begonya.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Begonia_obliqua00.jpg",
+   "author": "Robert John Thornton (1768-1837)",
+   "license": "Public domain"
+  },
+  "kala-zambagi": {
+   "src": "img/cicekler/kala-zambagi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zantedeschia_aethiopica_-1.jpg",
+   "author": "Eric Hunt",
+   "license": "CC BY-SA 2.5"
+  },
+  "lilyum": {
+   "src": "img/cicekler/lilyum.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lilium_candidum_1.jpg",
+   "author": "Stan Shebs",
+   "license": "CC BY-SA 3.0"
+  },
+  "zinya": {
+   "src": "img/cicekler/zinya.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zinnia_single_layer_and_12_Petals_2.jpg",
+   "author": "শক্তিশেল",
+   "license": "CC BY-SA 4.0"
+  },
+  "kozmos": {
+   "src": "img/cicekler/kozmos.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cosmos_bipinnatus_pink,_Burdwan,_West_Bengal,_India_10_01_2013.jpg",
+   "author": "Joydeep",
+   "license": "CC BY-SA 3.0"
+  },
+  "fulya": {
+   "src": "img/cicekler/fulya.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Narcissus_jonquilla_3.jpg",
+   "author": "Cillas",
+   "license": "CC BY-SA 4.0"
+  },
+  "mine-cicegi": {
+   "src": "img/cicekler/mine-cicegi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eisenkraut,_Passau.JPG",
+   "author": "Konrad Lackerbeck",
+   "license": "CC BY-SA 2.5"
+  },
+  "peygamber-cicegi": {
+   "src": "img/cicekler/peygamber-cicegi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Centaurea_cyanus_flower_001.jpg",
+   "author": "Orikrin1998",
+   "license": "CC BY 3.0"
+  },
+  "edelweiss": {
+   "src": "img/cicekler/edelweiss.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alpen_Edelwei%C3%9F,_Leontopodium_alpinum_2.JPG",
+   "author": "Böhringer Friedrich",
+   "license": "CC BY-SA 2.5"
+  },
+  "akasya": {
+   "src": "img/cicekler/akasya.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Robina9146.JPG",
+   "author": "Pollinator at English Wikipedia",
+   "license": "CC BY-SA 3.0"
+  },
+  "oleander-zakkum": {
+   "src": "img/cicekler/oleander-zakkum.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nerium_oleander_flowers_leaves.jpg",
+   "author": "Alvesgaspar",
+   "license": "CC BY 2.5"
+  },
+  "plumeria": {
+   "src": "img/cicekler/plumeria.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Plumeria_rubra-4.JPG",
+   "author": "Varun Pabrai",
+   "license": "CC BY-SA 4.0"
+  },
+  "cennet-kusu-cicegi": {
+   "src": "img/cicekler/cennet-kusu-cicegi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ave-do-para%C3%ADso,_Strelitzia_reginae,_em_Bag%C3%A9,_Rio_Grande_do_Sul,_Brasil_-_55211233712.jpg",
+   "author": "Gabriel Collares",
+   "license": "CC BY 4.0"
+  },
+  "protea": {
+   "src": "img/cicekler/protea.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Peninsula_Sandstone_Fynbos_-_KingProtea_-_Table_Mountain.JPG",
+   "author": "S Molteno",
+   "license": "Public domain"
+  },
+  "siklamen": {
+   "src": "img/cicekler/siklamen.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yagur_%E2%80%93_Nesher,_the_Green_Path_%E2%80%93_Mount_Carmel_016.JPG",
+   "author": "Hanay",
+   "license": "CC BY-SA 3.0"
+  },
+  "yildiz-lalesi-amarilis": {
+   "src": "img/cicekler/yildiz-lalesi-amarilis.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hippeastrum_reginae.jpg",
+   "author": "Drew Avery",
+   "license": "CC BY 2.0"
+  },
+  "lobelya": {
+   "src": "img/cicekler/lobelya.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lobelia_close-up_(aka).jpg",
+   "author": "André Karwath aka Aka",
+   "license": "CC BY-SA 2.5"
+  },
+  "kantaron": {
+   "src": "img/cicekler/kantaron.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:(MHNT)_Hypericum_perforatum_flower_and_buttons.jpg",
+   "author": "Didier Descouens",
+   "license": "CC BY-SA 4.0"
+  }
  }
 };
