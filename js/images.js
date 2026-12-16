@@ -1527,5 +1527,775 @@ window.IMAGES = {
    "author": "Saintfevrier",
    "license": "CC BY-SA 3.0"
   }
+ },
+ "oyuncular": {
+  "kivanc-tatlitug": {
+   "src": "img/oyuncular/kivanc-tatlitug.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kivanc-viki,.jpg",
+   "author": "Mavi jeans",
+   "license": "CC BY-SA 4.0"
+  },
+  "leonardo-dicaprio": {
+   "src": "img/oyuncular/leonardo-dicaprio.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:LeoPTABFI191125-28_(cropped).jpg",
+   "author": "Raph_PH",
+   "license": "CC BY 4.0"
+  },
+  "cem-yilmaz": {
+   "src": "img/oyuncular/cem-yilmaz.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Cem_Y%C4%B1lmaz_2019_03.png",
+   "author": "Magazin Burada",
+   "license": "CC BY 3.0"
+  },
+  "brad-pitt": {
+   "src": "img/oyuncular/brad-pitt.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Brad_Pitt-69858.jpg",
+   "author": "Harald Krichel",
+   "license": "CC BY-SA 4.0"
+  },
+  "johnny-depp": {
+   "src": "img/oyuncular/johnny-depp.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Johnny_Depp_2020.jpg",
+   "author": "Harald Krichel",
+   "license": "CC BY-SA 3.0"
+  },
+  "sener-sen": {
+   "src": "img/oyuncular/sener-sen.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C5%9Eener_%C5%9Een.jpg",
+   "author": "Serkan Yakın",
+   "license": "CC BY-SA 3.0"
+  },
+  "tom-cruise": {
+   "src": "img/oyuncular/tom-cruise.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom_Cruise_at_53rd_Saturn_Awards_2026-01.jpg",
+   "author": "Kevin Paul",
+   "license": "CC BY 4.0"
+  },
+  "burak-ozcivit": {
+   "src": "img/oyuncular/burak-ozcivit.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Burak_%C3%96z%C3%A7ivit_2023.jpg",
+   "author": "Wikilife77",
+   "license": "CC0"
+  },
+  "angelina-jolie": {
+   "src": "img/oyuncular/angelina-jolie.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Angelina_Jolie-643531_(cropped).jpg",
+   "author": "Harald Krichel",
+   "license": "CC BY-SA 4.0"
+  },
+  "kenan-imirzalioglu": {
+   "src": "img/oyuncular/kenan-imirzalioglu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kenan_%C4%B0mirzal%C4%B1o%C4%9Flu.jpg",
+   "author": "This photo is available from Serkan Yakın and https://www.sekoloji.com/detay/. T",
+   "license": "CC BY 3.0"
+  },
+  "will-smith": {
+   "src": "img/oyuncular/will-smith.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:TechCrunch_Disrupt_San_Francisco_2019_-_Day_1_(48834070763)_(cropped).jpg",
+   "author": "TechCrunch",
+   "license": "CC BY 2.0"
+  },
+  "turkan-soray": {
+   "src": "img/oyuncular/turkan-soray.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Turkan_Soray_1310395.jpg",
+   "author": "Nevit Dilmen (talk)",
+   "license": "CC BY-SA 3.0"
+  },
+  "keanu-reeves": {
+   "src": "img/oyuncular/keanu-reeves.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Keanu_Reeves_at_TIFF_2025_02_(Cropped).jpg",
+   "author": "Gabriel Hutchinson",
+   "license": "CC BY-SA 4.0"
+  },
+  "beren-saat": {
+   "src": "img/oyuncular/beren-saat.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Beren_Saat_2024_02_(cropped).png",
+   "author": "Magazin Burada",
+   "license": "CC BY 3.0"
+  },
+  "al-pacino": {
+   "src": "img/oyuncular/al-pacino.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Al_Pacino_-_Killing_Castro_-_Q%26A_-_Tribeca_2026_-_by_@JJxFile-23_(cropped).jpg",
+   "author": "Jorge Jaramillo",
+   "license": "CC BY-SA 4.0"
+  },
+  "tarik-akan": {
+   "src": "img/oyuncular/tarik-akan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tar%C4%B1k_Akan.jpg",
+   "author": "Ozgur Poyrazoglu",
+   "license": "CC BY-SA 2.0"
+  },
+  "robert-de-niro": {
+   "src": "img/oyuncular/robert-de-niro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Robert_de_Niro_Cannes_Film_Festival_(3x4_cropped).jpg",
+   "author": "Harald Krichel",
+   "license": "CC BY-SA 4.0"
+  },
+  "halit-ergenc": {
+   "src": "img/oyuncular/halit-ergenc.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Halit_Ergen%C3%A7.jpg",
+   "author": "Halit_Ergenç_024.jpg: http://picasaweb.google.com/yakarspor derivative work: Mat",
+   "license": "CC BY-SA 3.0"
+  },
+  "morgan-freeman": {
+   "src": "img/oyuncular/morgan-freeman.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Morgan_Freeman_at_The_Pentagon_on_2_August_2023_-_230802-D-PM193-3363_(cropped).jpg",
+   "author": "U.S. Secretary of Defense",
+   "license": "Public domain"
+  },
+  "meryem-uzerli": {
+   "src": "img/oyuncular/meryem-uzerli.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Meryem_Sarah_Uzerli.jpg",
+   "author": "A.stwlt",
+   "license": "CC0"
+  },
+  "tom-hanks": {
+   "src": "img/oyuncular/tom-hanks.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:TomHanksPrincEdw031223_(11_of_41)_(cropped).jpg",
+   "author": "Raph_PH",
+   "license": "CC BY 2.0"
+  },
+  "haluk-bilginer": {
+   "src": "img/oyuncular/haluk-bilginer.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Haluk_Bilginer2022.jpg",
+   "author": "Serkan Yakın",
+   "license": "CC BY-SA 3.0"
+  },
+  "jackie-chan": {
+   "src": "img/oyuncular/jackie-chan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jackie_Chan_(3x4_cropped).jpg",
+   "author": "Segolene Liger",
+   "license": "CC BY-SA 4.0"
+  },
+  "hande-ercel": {
+   "src": "img/oyuncular/hande-ercel.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hande_Er%C3%A7el.jpg",
+   "author": "Magazin Burada",
+   "license": "CC BY 3.0"
+  },
+  "scarlett-johansson": {
+   "src": "img/oyuncular/scarlett-johansson.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Scarlett_Johansson-8588.jpg",
+   "author": "Harald Krichel",
+   "license": "CC BY-SA 4.0"
+  },
+  "kerem-bursin": {
+   "src": "img/oyuncular/kerem-bursin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Festival_de_M%C3%A1laga_2024_-_Kerem_B%C3%BCrsin_(cropped).jpg",
+   "author": "Pedro J Pacheco",
+   "license": "CC BY-SA 4.0"
+  },
+  "robert-downey-jr": {
+   "src": "img/oyuncular/robert-downey-jr.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:RobertDowneyJr-byPhilipRomano7_(cropped).jpg",
+   "author": "PhilipRomano",
+   "license": "CC BY-SA 4.0"
+  },
+  "cagatay-ulusoy": {
+   "src": "img/oyuncular/cagatay-ulusoy.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cagatay_ulusoy.jpg",
+   "author": "LospollosRomania",
+   "license": "CC BY-SA 2.0"
+  },
+  "dwayne-johnson": {
+   "src": "img/oyuncular/dwayne-johnson.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dwayne_Johnson-1764_(4x5_cropped_with_moderate_headroom).jpg",
+   "author": "Harald Krichel",
+   "license": "CC BY-SA 4.0"
+  },
+  "jason-statham": {
+   "src": "img/oyuncular/jason-statham.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jason_Statham_2018.jpg",
+   "author": "MTV International",
+   "license": "CC BY 3.0"
+  },
+  "tuba-buyukustun": {
+   "src": "img/oyuncular/tuba-buyukustun.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tuba_B%C3%BCy%C3%BCk%C3%BCst%C3%BCn.jpg",
+   "author": "http://www.yaseminozbudun.com",
+   "license": "GFDL"
+  },
+  "vin-diesel": {
+   "src": "img/oyuncular/vin-diesel.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vin_Diesel_by_Gage_Skidmore_2.jpg",
+   "author": "Gage Skidmore",
+   "license": "CC BY-SA 3.0"
+  },
+  "can-yaman": {
+   "src": "img/oyuncular/can-yaman.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Can_Yaman_Margherita_di_Savoia_2023-04-27_(1).jpg",
+   "author": "Istituto Comprensivo Statale \"Giovanni XXIII - Pascoli\", Margherita di Savoia",
+   "license": "CC BY 3.0 it"
+  },
+  "jennifer-aniston": {
+   "src": "img/oyuncular/jennifer-aniston.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:JenniferAnistonHWoFFeb2012.jpg",
+   "author": "Angela George",
+   "license": "CC BY-SA 3.0"
+  },
+  "serenay-sarikaya": {
+   "src": "img/oyuncular/serenay-sarikaya.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Serenay_Sar%C4%B1kaya_2019.png",
+   "author": "Magazin Burada",
+   "license": "CC BY 3.0"
+  },
+  "julia-roberts": {
+   "src": "img/oyuncular/julia-roberts.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Julia_Roberts_2025.jpg",
+   "author": "Colleen Sturtevant",
+   "license": "CC BY-SA 4.0"
+  },
+  "demet-ozdemir": {
+   "src": "img/oyuncular/demet-ozdemir.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Demet_%C3%96zdemir_on_Tolgshow.jpg",
+   "author": "Tolga Çevik",
+   "license": "CC BY 3.0"
+  },
+  "emma-watson": {
+   "src": "img/oyuncular/emma-watson.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emma_Watson_2013.jpg",
+   "author": "Georges Biard",
+   "license": "CC BY-SA 3.0"
+  },
+  "daniel-radcliffe": {
+   "src": "img/oyuncular/daniel-radcliffe.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:DanielRadcliffe-byPhilipRomano.jpg",
+   "author": "PhilipRomano",
+   "license": "CC BY-SA 4.0"
+  },
+  "kadir-inanir": {
+   "src": "img/oyuncular/kadir-inanir.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kadir_%C4%B0nan%C4%B1r.jpg",
+   "author": "Sabri76",
+   "license": "CC BY-SA 3.0"
+  },
+  "bryan-cranston": {
+   "src": "img/oyuncular/bryan-cranston.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BryanCranston-byPhilipRomano_(cropped).jpg",
+   "author": "PhilipRomano",
+   "license": "CC BY-SA 4.0"
+  },
+  "hulya-kocyigit": {
+   "src": "img/oyuncular/hulya-kocyigit.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:H%C3%BClya_Ko%C3%A7yi%C4%9Fit_1964.jpg",
+   "author": "Broers, F.N. / Anefo",
+   "license": "CC BY-SA 3.0 nl"
+  },
+  "ursula-corbero": {
+   "src": "img/oyuncular/ursula-corbero.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C3%9Arsula_Corber%C3%B3-65339.jpg",
+   "author": "Harald Krichel",
+   "license": "CC BY-SA 4.0"
+  },
+  "filiz-akin": {
+   "src": "img/oyuncular/filiz-akin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Filiz_Ak%C4%B1n_(3x4_cropped).JPG",
+   "author": "VikiPicture",
+   "license": "CC BY-SA 4.0"
+  },
+  "alvaro-morte": {
+   "src": "img/oyuncular/alvaro-morte.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C3%81lvaro_Morte,_2020_(cropped).jpg",
+   "author": "Pedro J Pacheco",
+   "license": "CC BY-SA 4.0"
+  },
+  "adile-nasit": {
+   "src": "img/oyuncular/adile-nasit.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:AdileNasit.jpg",
+   "author": "Grizlyy",
+   "license": "CC BY-SA 4.0"
+  },
+  "wentworth-miller": {
+   "src": "img/oyuncular/wentworth-miller.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wentworth_Miller_by_Gage_Skidmore.jpg",
+   "author": "Gage Skidmore",
+   "license": "CC BY-SA 3.0"
+  },
+  "emilia-clarke": {
+   "src": "img/oyuncular/emilia-clarke.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emilia_Clarke_at_the_2023_Harper%27s_Bazaar_Women_of_the_Year_Awards.jpg",
+   "author": "Vengerb3rg",
+   "license": "CC0"
+  },
+  "ata-demirer": {
+   "src": "img/oyuncular/ata-demirer.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ata_Demirer_01.jpg",
+   "author": "Lycentiex",
+   "license": "Public domain"
+  },
+  "kit-harington": {
+   "src": "img/oyuncular/kit-harington.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kit_harrington_by_sachyn_mital_(cropped_2).jpg",
+   "author": "Sachyn",
+   "license": "CC BY-SA 3.0"
+  },
+  "sahan-gokbakar": {
+   "src": "img/oyuncular/sahan-gokbakar.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sahantogangokbakar_(3x4).jpg",
+   "author": "Neverxisted",
+   "license": "CC BY-SA 4.0"
+  },
+  "cillian-murphy": {
+   "src": "img/oyuncular/cillian-murphy.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cillian_Murphy_at_the_London_premier_of_Steve_in_September_2025_(cropped).jpg",
+   "author": "Netflix",
+   "license": "CC BY-SA 4.0"
+  },
+  "engin-altan-duzyatan": {
+   "src": "img/oyuncular/engin-altan-duzyatan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Engin_Altan_D%C3%BCzyatan_%C4%B0zmir_01_(cropped).jpg",
+   "author": "Lubunya",
+   "license": "CC BY-SA 3.0"
+  },
+  "pedro-pascal": {
+   "src": "img/oyuncular/pedro-pascal.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pedro_Pascal_at_the_2026_New_York_Film_Festival-042.jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0"
+  },
+  "berguzar-korel": {
+   "src": "img/oyuncular/berguzar-korel.webp",
+   "page": "https://commons.wikimedia.org/wiki/File:94mq389luGnWLjcMIzWeJsLPGto.webp",
+   "author": "Cankee123123123",
+   "license": "CC0"
+  },
+  "margot-robbie": {
+   "src": "img/oyuncular/margot-robbie.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Margot_Robbie_Wuthering_Heights_premiere_(cropped).jpg",
+   "author": "Ondine Goat",
+   "license": "CC0"
+  },
+  "fahriye-evcen": {
+   "src": "img/oyuncular/fahriye-evcen.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Fahriye_Evcen_2017.png",
+   "author": "Georges Hobeika",
+   "license": "CC BY 3.0"
+  },
+  "ryan-gosling": {
+   "src": "img/oyuncular/ryan-gosling.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:GoslingBFI081223_(10_of_30)_(53389077811)_(cropped).jpg",
+   "author": "Raph_PH",
+   "license": "CC BY 2.0"
+  },
+  "christian-bale": {
+   "src": "img/oyuncular/christian-bale.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Christian_Bale-7837.jpg",
+   "author": "Harald Krichel",
+   "license": "CC BY-SA 4.0"
+  },
+  "aras-bulut-iynemli": {
+   "src": "img/oyuncular/aras-bulut-iynemli.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aras_Bulut_%C4%B0ynemli.jpg",
+   "author": "7. Koğuştaki Mucize",
+   "license": "CC BY 3.0"
+  },
+  "joaquin-phoenix": {
+   "src": "img/oyuncular/joaquin-phoenix.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joaquin_Phoenix-64908_(cropped).jpg",
+   "author": "Harald Krichel",
+   "license": "CC BY-SA 4.0"
+  },
+  "erdal-besikcioglu": {
+   "src": "img/oyuncular/erdal-besikcioglu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Erdal_Be%C5%9Fik%C3%A7io%C4%9Flu_a%C3%A7%C4%B1klama_yaparken_(cropped)_1.jpg",
+   "author": "VOA",
+   "license": "Public domain"
+  },
+  "chris-hemsworth": {
+   "src": "img/oyuncular/chris-hemsworth.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chris_Hemsworth_-_Crime_101.jpg",
+   "author": "Kevin Paul",
+   "license": "CC BY 4.0"
+  },
+  "henry-cavill": {
+   "src": "img/oyuncular/henry-cavill.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Henry_Cavill_(48417913146)_(cropped).jpg",
+   "author": "Gage Skidmore from Peoria, AZ, United States of America",
+   "license": "CC BY-SA 2.0"
+  },
+  "elcin-sangu": {
+   "src": "img/oyuncular/elcin-sangu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:El%C3%A7in_Sangu_2017_October_(6).jpg",
+   "author": "Sakhalinio",
+   "license": "CC BY-SA 4.0"
+  },
+  "hugh-jackman": {
+   "src": "img/oyuncular/hugh-jackman.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hugh_Jackman_Is_This_Thing_On-68_(cropped).jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0"
+  },
+  "ryan-reynolds": {
+   "src": "img/oyuncular/ryan-reynolds.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Deadpool_2_Japan_Premiere_Red_Carpet_Ryan_Reynolds_(cropped).jpg",
+   "author": "Dick Thomas Johnson from Tokyo, Japan",
+   "license": "CC BY 2.0"
+  },
+  "anthony-hopkins": {
+   "src": "img/oyuncular/anthony-hopkins.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Anthony_Hopkins_Red_Sea_Festival_2025_Portrait_(cropped).jpg",
+   "author": "Omar David Sandoval Sida",
+   "license": "CC BY-SA 4.0"
+  },
+  "afra-saracoglu": {
+   "src": "img/oyuncular/afra-saracoglu.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Afra_Sara%C3%A7o%C4%9Flu_in_2019.png",
+   "author": "Magazin Burada",
+   "license": "CC BY 3.0"
+  },
+  "denzel-washington": {
+   "src": "img/oyuncular/denzel-washington.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Denzel_Washington_at_the_2025_Cannes_Film_Festival.jpg",
+   "author": "Gabriel Hutchinson",
+   "license": "CC BY-SA 4.0"
+  },
+  "hazal-kaya": {
+   "src": "img/oyuncular/hazal-kaya.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hazal_Kaya.jpg",
+   "author": "Serkan Yakın",
+   "license": "CC BY-SA 3.0"
+  },
+  "arnold-schwarzenegger": {
+   "src": "img/oyuncular/arnold-schwarzenegger.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Arnold_Schwarzenegger_-_Austrian_World_Summit_2026_BHO-2906.jpg",
+   "author": "Bernhard Holub",
+   "license": "CC BY-SA 4.0"
+  },
+  "yilmaz-erdogan": {
+   "src": "img/oyuncular/yilmaz-erdogan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Y%C4%B1lmaz_Erdo%C4%9Fan.jpg",
+   "author": "25 Film",
+   "license": "CC BY 3.0"
+  },
+  "sylvester-stallone": {
+   "src": "img/oyuncular/sylvester-stallone.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P20251206DT-0472_(3x4_cropped_on_Stallone_with_moderate_headroom).jpg",
+   "author": "The White House",
+   "license": "Public domain"
+  },
+  "demet-akbag": {
+   "src": "img/oyuncular/demet-akbag.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:DEMET_AKBA%C4%9E_(6850020242)_(cropped).jpg",
+   "author": "Küçükçekmece",
+   "license": "CC BY-SA 2.0"
+  },
+  "bruce-willis": {
+   "src": "img/oyuncular/bruce-willis.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bruce_Willis_by_Gage_Skidmore_3.jpg",
+   "author": "Gage Skidmore",
+   "license": "CC BY-SA 3.0"
+  },
+  "pinar-deniz": {
+   "src": "img/oyuncular/pinar-deniz.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P%C4%B1nar_Deniz_2019_04.jpg",
+   "author": "Magazin Burada",
+   "license": "CC BY 3.0"
+  },
+  "jim-carrey": {
+   "src": "img/oyuncular/jim-carrey.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jim_Carrey_2020_cropped.jpg",
+   "author": "SHOWTIME",
+   "license": "CC BY 3.0"
+  },
+  "rowan-atkinson": {
+   "src": "img/oyuncular/rowan-atkinson.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rowan_Atkinson,_2011.jpg",
+   "author": "Eva Rinaldi",
+   "license": "CC BY-SA 2.0"
+  },
+  "songul-oden": {
+   "src": "img/oyuncular/songul-oden.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Song%C3%BCl_%C3%96den.jpg",
+   "author": "daly3d abd",
+   "license": "CC BY 2.0"
+  },
+  "jean-claude-van-damme": {
+   "src": "img/oyuncular/jean-claude-van-damme.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ambassador_Bill_White_with_Jean-Claude_Van_Damme_(cropped).jpg",
+   "author": "U.S. Ambassador to Belgium Bill White",
+   "license": "Public domain"
+  },
+  "natalie-portman": {
+   "src": "img/oyuncular/natalie-portman.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:NataliePortman.jpg",
+   "author": "Colleen Sturtevant",
+   "license": "CC BY 4.0"
+  },
+  "tamer-karadagli": {
+   "src": "img/oyuncular/tamer-karadagli.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tamer_Karada%C4%9Fl%C4%B1.jpg",
+   "author": "Serkan Yakın",
+   "license": "CC BY-SA 3.0"
+  },
+  "anne-hathaway": {
+   "src": "img/oyuncular/anne-hathaway.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:AnneHathaway-byPhilipRomano-Crop.jpg",
+   "author": "PhilipRomano",
+   "license": "CC BY-SA 4.0"
+  },
+  "ahmet-kural": {
+   "src": "img/oyuncular/ahmet-kural.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ahmet_Kural_(cropped).jpg",
+   "author": "Sabri76",
+   "license": "CC0"
+  },
+  "meryl-streep": {
+   "src": "img/oyuncular/meryl-streep.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Meryl_Streep-_Press_conference_for_the_film_%22The_Devil_Wears_Prada_2%22_-_55194765350_(cropped1).jpg",
+   "author": "Ministry of culture, sports and Tourism- Lee Jeong-woo",
+   "license": "CC BY-SA 4.0"
+  },
+  "murat-cemcir": {
+   "src": "img/oyuncular/murat-cemcir.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Murat_Cemcir.jpg",
+   "author": "Sabri76",
+   "license": "CC BY-SA 3.0"
+  },
+  "gal-gadot": {
+   "src": "img/oyuncular/gal-gadot.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gal_Gadot_by_Gage_Skidmore_3.jpg",
+   "author": "Gage Skidmore",
+   "license": "CC BY-SA 3.0"
+  },
+  "ozge-ozpirincci": {
+   "src": "img/oyuncular/ozge-ozpirincci.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C3%96zge-%C3%96zpirin%C3%A7ci_2016.jpg",
+   "author": "BanaBak",
+   "license": "CC BY 3.0"
+  },
+  "zendaya": {
+   "src": "img/oyuncular/zendaya.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zendaya-byPhilipRomano.jpg",
+   "author": "PhilipRomano",
+   "license": "CC BY-SA 4.0"
+  },
+  "birce-akalay": {
+   "src": "img/oyuncular/birce-akalay.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Birce_Akalay,_February_2020_(cropped).jpg",
+   "author": "Vedat Arık",
+   "license": "CC BY-SA 4.0"
+  },
+  "tom-holland": {
+   "src": "img/oyuncular/tom-holland.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:TomHolland-byPhilipRomano.jpg",
+   "author": "PhilipRomano",
+   "license": "CC BY-SA 4.0"
+  },
+  "timothee-chalamet": {
+   "src": "img/oyuncular/timothee-chalamet.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Timoth%C3%A9e_Chalamet-63482_(cropped).jpg",
+   "author": "Harald Krichel",
+   "license": "CC BY-SA 4.0"
+  },
+  "cansu-dere": {
+   "src": "img/oyuncular/cansu-dere.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cansu_Dere-smiling.jpg",
+   "author": "Ali Vatansever",
+   "license": "CC BY-SA 3.0"
+  },
+  "jennifer-lawrence": {
+   "src": "img/oyuncular/jennifer-lawrence.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jennifer_Lawrence,_Cannes_Film_Festival_2025.jpg",
+   "author": "Ciné Zooms 2",
+   "license": "CC BY 3.0"
+  },
+  "kate-winslet": {
+   "src": "img/oyuncular/kate-winslet.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:KateWinslet_(cropped).jpg",
+   "author": "Colleen Sturtevant",
+   "license": "CC BY-SA 4.0"
+  },
+  "keira-knightley": {
+   "src": "img/oyuncular/keira-knightley.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Knightley_Bafta_2015_07.png",
+   "author": "The Standard",
+   "license": "CC BY-SA 3.0"
+  },
+  "ali-atay": {
+   "src": "img/oyuncular/ali-atay.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Aliatay.png",
+   "author": "Semicelik",
+   "license": "CC BY-SA 3.0"
+  },
+  "jenna-ortega": {
+   "src": "img/oyuncular/jenna-ortega.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jenna_Ortega-63799_(cropped).jpg",
+   "author": "Harald Krichel",
+   "license": "CC BY-SA 4.0"
+  },
+  "ersin-korkut": {
+   "src": "img/oyuncular/ersin-korkut.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ersin_Korkut.jpg",
+   "author": "Sabri76",
+   "license": "CC0"
+  },
+  "millie-bobby-brown": {
+   "src": "img/oyuncular/millie-bobby-brown.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Millie_Bobby_Brown_2025_(1).png",
+   "author": "TheWrap",
+   "license": "CC BY 3.0"
+  },
+  "gulse-birsel": {
+   "src": "img/oyuncular/gulse-birsel.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:G%C3%BClse_Birsel_2017.jpg",
+   "author": "BSRF",
+   "license": "CC BY-SA 4.0"
+  },
+  "lee-jung-jae": {
+   "src": "img/oyuncular/lee-jung-jae.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:240305_Lee_Jung-jae_(cropped).jpg",
+   "author": "K-POPIT 케이팝잇",
+   "license": "CC BY 3.0"
+  },
+  "levent-kirca": {
+   "src": "img/oyuncular/levent-kirca.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Levent_K%C4%B1rca.jpg",
+   "author": "Serkan Yakın",
+   "license": "CC BY-SA 3.0"
+  },
+  "benedict-cumberbatch": {
+   "src": "img/oyuncular/benedict-cumberbatch.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Benedict_Cumberbatch-67555.jpg",
+   "author": "Harald Krichel",
+   "license": "CC BY-SA 4.0"
+  },
+  "samuel-l-jackson": {
+   "src": "img/oyuncular/samuel-l-jackson.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:SamuelLJackson.jpg",
+   "author": "Philip Romano",
+   "license": "CC BY-SA 4.0"
+  },
+  "monica-bellucci": {
+   "src": "img/oyuncular/monica-bellucci.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Monica_Bellucci_at_%22Kettic%C3%A8%22_photocall_during_the_79th_Locarno_Film_Festival_2_(cropped).jpg",
+   "author": "Walid Farouk",
+   "license": "CC BY-SA 4.0"
+  },
+  "halil-ergun": {
+   "src": "img/oyuncular/halil-ergun.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Halil_Erg%C3%BCn_cropped_19.12.2023.jpg",
+   "author": "YaprakDökümüLeyla",
+   "license": "CC BY-SA 4.0"
+  },
+  "penelope-cruz": {
+   "src": "img/oyuncular/penelope-cruz.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Penelope_Cruz_Venice_Film_Festival.jpg",
+   "author": "Colleen Sturtevant",
+   "license": "CC BY-SA 4.0"
+  },
+  "shah-rukh-khan": {
+   "src": "img/oyuncular/shah-rukh-khan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Shah_Rukh_Khan_graces_the_launch_of_the_new_Santro_(cropped).jpg",
+   "author": "Bollywood Hungama",
+   "license": "CC BY 3.0"
+  },
+  "zeki-alasya": {
+   "src": "img/oyuncular/zeki-alasya.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zeki_ALASYA.jpg",
+   "author": "Serkan Yakın",
+   "license": "CC BY-SA 3.0"
+  },
+  "tom-hardy": {
+   "src": "img/oyuncular/tom-hardy.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom_Hardy_by_Gage_Skidmore_in_2018.jpg",
+   "author": "Gage Skidmore",
+   "license": "CC BY-SA 3.0"
+  },
+  "nurgul-yesilcay": {
+   "src": "img/oyuncular/nurgul-yesilcay.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nurg%C3%BCl_Ye%C5%9Fil%C3%A7ay.jpg",
+   "author": "Tims Prodüksiyon Film",
+   "license": "CC BY 4.0"
+  },
+  "gerard-butler": {
+   "src": "img/oyuncular/gerard-butler.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gerard_Butler_(29681162176).jpg",
+   "author": "Gordon Correll",
+   "license": "CC BY-SA 2.0"
+  },
+  "tolga-cevik": {
+   "src": "img/oyuncular/tolga-cevik.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tolga_%C3%87evik_2017.jpg",
+   "author": "25 Film",
+   "license": "CC BY 3.0"
+  },
+  "jason-momoa": {
+   "src": "img/oyuncular/jason-momoa.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jason_Momoa_(43055621224)_(cropped).jpg",
+   "author": "Gage Skidmore from Peoria, AZ, United States of America",
+   "license": "CC BY-SA 2.0"
+  },
+  "chris-evans": {
+   "src": "img/oyuncular/chris-evans.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chris_Evans_at_the_2025_Toronto_International_Film_Festival_(cropped).jpg",
+   "author": "Sara Komatsu",
+   "license": "CC BY-SA 4.0"
+  },
+  "hulya-avsar": {
+   "src": "img/oyuncular/hulya-avsar.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:H%C3%BClya_Av%C5%9Far.jpg",
+   "author": "Loyka Productions",
+   "license": "CC BY 3.0"
+  },
+  "uma-thurman": {
+   "src": "img/oyuncular/uma-thurman.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:UmaThurman-byPhilipRomano.jpg",
+   "author": "PhilipRomanoPhoto",
+   "license": "CC BY 4.0"
+  },
+  "serkan-cayoglu": {
+   "src": "img/oyuncular/serkan-cayoglu.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Serkan_%C3%87ayo%C4%9Flu_2019.png",
+   "author": "Magazin Burada",
+   "license": "CC BY 3.0"
+  },
+  "antonio-banderas": {
+   "src": "img/oyuncular/antonio-banderas.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Goyas_2025_-_Antonio_Banderas_(cropped).jpg",
+   "author": "Pedro J Pacheco",
+   "license": "CC BY-SA 4.0"
+  },
+  "mert-ramazan-demir": {
+   "src": "img/oyuncular/mert-ramazan-demir.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Mert_Demir_(2023)_(cropped).png",
+   "author": "DİMES Club",
+   "license": "CC BY 3.0"
+  },
+  "nicole-kidman": {
+   "src": "img/oyuncular/nicole-kidman.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:MKr384262_Nicole_Kidman_(Women_In_Motion,_Cannes_2025).jpg",
+   "author": "Martin Kraft",
+   "license": "CC BY-SA 4.0"
+  },
+  "mehmet-gunsur": {
+   "src": "img/oyuncular/mehmet-gunsur.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mehmet_G%C3%BCns%C3%BCr.jpg",
+   "author": "LAU TV",
+   "license": "CC BY 3.0"
+  },
+  "selma-ergec": {
+   "src": "img/oyuncular/selma-ergec.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Selma_Erge%C3%A7.jpg",
+   "author": "25 Film",
+   "license": "CC BY 3.0"
+  },
+  "nebahat-cehre": {
+   "src": "img/oyuncular/nebahat-cehre.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nebahat_%C3%87ehre.jpg",
+   "author": "Bahar",
+   "license": "CC BY-SA 3.0"
+  },
+  "ugur-yucel": {
+   "src": "img/oyuncular/ugur-yucel.png",
+   "page": "https://commons.wikimedia.org/wiki/File:U%C4%9Fur_Y%C3%BCcel_2026.png",
+   "author": "Morcke",
+   "license": "CC BY-SA 4.0"
+  },
+  "ediz-hun": {
+   "src": "img/oyuncular/ediz-hun.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:EdizHun.jpg",
+   "author": "Serkan Yakın",
+   "license": "CC BY-SA 3.0"
+  }
  }
 };
