@@ -566,3 +566,28 @@ kbd {
   .cat-title { font-size: 22px; }
   .cat-info { padding: 36px 16px 12px; }
 }
+
+/* Afiş kartı (dizi / film kategorileri): adı büyük yazar */
+.photo.is-poster .initials {
+  padding: 28px 22px 90px;
+  font-size: clamp(26px, 4.6vw, 50px);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  text-align: center;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+  text-shadow: 0 4px 24px rgba(0, 0, 0, 0.35);
+}
+.card .photo.is-poster ~ .card-info .card-name { display: none; }
+.champion-photo.is-poster .initials { padding: 20px; font-size: clamp(22px, 5vw, 34px); }
+.photo.is-icon .initials { font-size: 72px; padding-bottom: 50px; }
+
+/* Çok kategori var: telefonda iki sütun, kare kartlar */
+@media (max-width: 600px) {
+  .cat-grid { grid-template-columns: 1fr 1fr; }
+  .cat-card .photo { aspect-ratio: 1 / 1; }
+  .cat-title { font-size: 17px; }
+  .cat-meta { font-size: 12px; }
+  .cat-info { padding: 32px 12px 10px; }
+  .photo.is-icon .initials { font-size: 52px; padding-bottom: 40px; }
+}

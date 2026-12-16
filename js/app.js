@@ -135,11 +135,14 @@
   }
   const photoUrl = (catId, item) => IMAGES[catId]?.[item.id]?.src;
 
+  // Afiş kategorilerinde (dizi/film) fotoğraf yerine adın yazdığı renkli bir kart çıkar
   function setPhoto(box, item, catId = cat.id) {
     const img = $("img", box);
     const url = photoUrl(catId, item);
+    const poster = !!CAT_BY_ID[catId]?.poster;
+    box.classList.toggle("is-poster", poster);
     box.style.setProperty("--h", hue(item.id));
-    $(".initials", box).textContent = initials(item.name);
+    $(".initials", box).textContent = poster ? item.name : initials(item.name);
     img.style.objectPosition = item.pos || "";
     box.classList.remove("has-img");
     img.onload = () => box.classList.add("has-img");
@@ -180,6 +183,10 @@
         </div>`;
       const cover = c.items.find((it) => it.id === c.cover) || c.items[0];
       setPhoto($(".photo", btn), cover, c.id);
+      if (c.poster) {
+        $(".photo", btn).classList.replace("is-poster", "is-icon");
+        $(".initials", btn).textContent = c.icon || "🎬";
+      }
       $(".cat-title", btn).textContent = c.title;
       const resume = savedSummary(c);
       $(".cat-meta", btn).textContent = resume ? `Devam et · ${resume}` : `${c.items.length} ${c.noun}`;

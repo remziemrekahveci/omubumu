@@ -22,7 +22,7 @@ const args = process.argv.slice(2);
 const WRITE = args.includes("--write");
 const FORCE = args.includes("--force");
 const wanted = args.filter((a) => !a.startsWith("--"));
-const selected = CATEGORIES.filter((c) => !wanted.length || wanted.includes(c.id));
+const selected = CATEGORIES.filter((c) => !c.poster && (!wanted.length || wanted.includes(c.id))); // afiş kategorilerinde fotoğraf yok
 if (!selected.length) { console.error("Kategori bulunamadı: " + wanted.join(", ")); process.exit(1); }
 
 const UA = { "User-Agent": "omubumu-artist-check/1.0 (hobby project; local tool)" };

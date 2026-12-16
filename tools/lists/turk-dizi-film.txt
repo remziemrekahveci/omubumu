@@ -1,0 +1,136 @@
+id: turk-dizi-film
+title: Türk Dizi & Filmleri
+noun: Türk dizi ve filmi
+question: Hangisini izlersin?
+intro: Yeşilçam'dan bugüne diziler ve filmler. Her eşleşmede birini ele, favorin kalana kadar devam et.
+poster: true
+icon: 📺
+---
+Aşk-ı Memnu|Dizi
+G.O.R.A.|Film
+Muhteşem Yüzyıl|Dizi
+Hababam Sınıfı|Film
+Ezel|Dizi
+Eşkıya|Film
+Kurtlar Vadisi|Dizi
+Babam ve Oğlum|Film
+Çukur|Dizi
+Vizontele|Film
+Behzat Ç.|Dizi
+Recep İvedik|Film
+Leyla ile Mecnun|Dizi
+Yedinci Koğuştaki Mucize|Film
+Yalı Çapkını|Dizi
+Arif V 216|Film
+Kara Sevda|Dizi
+Organize İşler|Film
+Fatmagül'ün Suçu Ne?|Dizi
+Ayla|Film
+Avrupa Yakası|Dizi
+Müslüm|Film
+Yaprak Dökümü|Dizi
+Yahşi Batı|Film
+Bir Zamanlar Çukurova|Dizi
+Kurtlar Vadisi: Irak|Film
+Diriliş: Ertuğrul|Dizi
+Selvi Boylum Al Yazmalım|Film
+Kuruluş: Osman|Dizi
+Tosun Paşa|Film
+Sen Çal Kapımı|Dizi
+Süt Kardeşler|Film
+Erkenci Kuş|Dizi
+Neşeli Günler|Film
+Kiralık Aşk|Dizi
+Kibar Feyzo|Film
+Medcezir|Dizi
+Hokkabaz|Film
+Kuzey Güney|Dizi
+Düğün Dernek|Film
+Gümüş|Dizi
+Eyyvah Eyvah|Film
+İçerde|Dizi
+Kış Uykusu|Film
+Yargı|Dizi
+Ölümlü Dünya|Film
+Poyraz Karayel|Dizi
+Dünyayı Kurtaran Adam|Film
+Hercai|Dizi
+Fetih 1453|Film
+Sefirin Kızı|Dizi
+Kelebeğin Rüyası|Film
+Kızılcık Şerbeti|Dizi
+Bir Zamanlar Anadolu'da|Film
+Masumlar Apartmanı|Dizi
+Ahlat Ağacı|Film
+Bir Başkadır|Dizi
+Kocan Kadar Konuş|Film
+Şahsiyet|Dizi
+Aile Arasında|Film
+Kardeş Payı|Dizi
+Dedemin İnsanları|Film
+Seksenler|Dizi
+Av Mevsimi|Film
+Bizimkiler|Dizi
+Şabaniye|Film
+Çocuklar Duymasın|Dizi
+Çalgı Çengi|Film
+Yabancı Damat|Dizi
+Mucize|Film
+Sihirli Annem|Dizi
+Gönül Yarası|Film
+Kavak Yelleri|Dizi
+Uzak|Film
+Asi|Dizi
+Yol|Film
+Binbir Gece|Dizi
+Sürü|Film
+Adını Feriha Koydum|Dizi
+Çiçek Abbas|Film
+Öyle Bir Geçer Zaman ki|Dizi
+Bizim Aile|Film
+Karadayı|Dizi
+Hababam Sınıfı Sınıfta Kaldı|Film
+Ramo|Dizi
+Kahpe Bizans|Film
+Söz|Dizi
+Hayat Bilgisi|Dizi
+Ufak Tefek Cinayetler|Dizi
+Kara Para Aşk|Dizi
+Kırgın Çiçekler|Dizi
+Bizim Hikaye|Dizi
+Ihlamurlar Altında|Dizi
+Hatırla Sevgili|Dizi
+Deli Yürek|Dizi
+Arka Sokaklar|Dizi
+Tatlı Hayat|Dizi
+Cennet Mahallesi|Dizi
+Ulan İstanbul|Dizi
+Aşk Laftan Anlamaz|Dizi
+Dolunay|Dizi
+Kuzgun|Dizi
+Eşkıya Dünyaya Hükümdar Olmaz|Dizi
+Aldatmak|Dizi
+Teşkilat|Dizi
+Payitaht Abdülhamid|Dizi
+Camdaki Kız|Dizi
+Hekimoğlu|Dizi
+Sadakatsiz|Dizi
+Gönül Dağı|Dizi
+Yalan Dünya|Dizi
+Atiye|Dizi
+Hakan: Muhafız|Dizi
+Kulüp|Dizi
+Kızım|Dizi
+Mucize Doktor|Dizi
+Siyah Beyaz Aşk|Dizi
+Gibi|Dizi
+Ekip 1|Dizi
+Şefkat Tepe|Dizi
+Elif|Dizi
+Tozkoparan İskender|Dizi
+Bir İstanbul Masalı|Dizi
+Kaybolan Yıllar|Dizi
+Issız Adam|Film
+Kırmızı Oda|Dizi
+Çağrı|Film
+Masum|Dizi
