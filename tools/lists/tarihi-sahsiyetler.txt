@@ -16,7 +16,7 @@ Nikola Tesla|Mucit
 Mevlana|Düşünür|Rumi
 Büyük İskender|Makedon kral|Alexander the Great
 Julius Caesar|Roma lideri
-Cengiz Han|Moğol hükümdar|Genghis Khan
+Cengiz Han|Moğol hükümdar|Genghis Khan|YuanEmperorAlbumGenghisPortrait.jpg
 Mimar Sinan|Mimar|Mimar Sinan
 Yavuz Sultan Selim|Osmanlı padişahı|Selim I
 Kleopatra|Mısır kraliçesi|Cleopatra
@@ -72,11 +72,9 @@ Büyük Petro|Rus çarı|Peter the Great
 II. Katerina|Rus çariçesi|Catherine the Great
 Jan d'Arc|Fransız kahraman|Joan of Arc
 Şarlman|Frank kralı|Charlemagne
-Attila|Hun hükümdarı|Attila
 Hannibal|Kartacalı komutan
 Selahaddin Eyyubi|Sultan|Saladin
 Timur|Hükümdar
-Babür Şah|Babür kurucusu|Babur
 II. Ramses|Firavun|Ramesses II
 Tutankamon|Firavun|Tutankhamun
 Marco Polo|Seyyah
@@ -130,3 +128,8 @@ Cahit Arf|Matematikçi
 Barış Manço|Sanatçı
 Atatürk'ün Annesi Zübeyde Hanım|Anne|Zübeyde Hanım
 Fatma Aliye|Yazar|Fatma Aliye Topuz
+Benjamin Franklin|Devlet adamı, mucit
+Mark Twain|Yazar
+Ernest Hemingway|Yazar
+Jules Verne|Yazar
+Agatha Christie|Yazar

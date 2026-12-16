@@ -30,7 +30,9 @@ for line in body.strip().splitlines():
     if meta.get("poster") != "true":
         wiki = parts[2] if len(parts) > 2 and parts[2] else name
         it["wiki"] = wiki if re.match(r"^(en|tr):", wiki) or lang == "tr" else "en:" + wiki
-        if len(parts) > 3 and parts[3]:
+        if len(parts) > 3 and parts[3] == "-":
+            it["noPhoto"] = True  # uygun fotoğraf yok: baş harfler görünür
+        elif len(parts) > 3 and parts[3]:
             it["photo"] = parts[3]  # Commons dosya adı (sayfadaki fotoğraf uygun değilse)
     items.append(it)
 

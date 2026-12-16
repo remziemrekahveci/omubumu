@@ -29,11 +29,11 @@ Denizli|Ege
 Hatay|Akdeniz
 Kayseri|İç Anadolu
 Samsun|Karadeniz
-Van|Doğu Anadolu
+Van|Doğu Anadolu|Van, Turkey
 Erzurum|Doğu Anadolu
 Kars|Doğu Anadolu
 Artvin|Karadeniz
-Sinop|Karadeniz
+Sinop|Karadeniz|Sinop, Turkey
 Amasya|Karadeniz
 Safranbolu (Karabük)|Karadeniz|Karabük
 Kocaeli|Marmara|İzmit
@@ -69,7 +69,3 @@ Yozgat|İç Anadolu
 Kahramanmaraş|Akdeniz
 Osmaniye|Akdeniz
 Adıyaman|Güneydoğu
-Bitlis|Doğu Anadolu
-Ağrı|Doğu Anadolu
-Siirt|Güneydoğu
-Batman|Güneydoğu

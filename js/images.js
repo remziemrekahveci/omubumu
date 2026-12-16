@@ -8461,5 +8461,4621 @@ window.IMAGES = {
    "author": "Didier Descouens",
    "license": "CC BY-SA 4.0"
   }
+ },
+ "arabalar": {
+  "ferrari-f40": {
+   "src": "img/arabalar/ferrari-f40.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:F40_Ferrari_20090509.jpg",
+   "author": "Will ainsworth",
+   "license": "CC BY-SA 3.0"
+  },
+  "lamborghini-aventador": {
+   "src": "img/arabalar/lamborghini-aventador.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_S_(44554).jpg",
+   "author": "Calreyn88",
+   "license": "CC BY-SA 4.0"
+  },
+  "bugatti-chiron": {
+   "src": "img/arabalar/bugatti-chiron.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bugatti_Chiron_1.jpg",
+   "author": "Calreyn88",
+   "license": "CC BY-SA 4.0"
+  },
+  "porsche-911": {
+   "src": "img/arabalar/porsche-911.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Porsche_911_No_1000000,_70_Years_Porsche_Sports_Car,_Berlin_(1X7A3888).jpg",
+   "author": "Matti Blume",
+   "license": "CC BY-SA 4.0"
+  },
+  "ford-mustang": {
+   "src": "img/arabalar/ford-mustang.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ford_Mustang_VII_GT_Rutesheimer_Autoschau_2025_DSC_9234.jpg",
+   "author": "Alexander Migl",
+   "license": "CC BY-SA 4.0"
+  },
+  "tofas-sahin": {
+   "src": "img/arabalar/tofas-sahin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sahin.jpg",
+   "author": "Sab3aawy at English Wikipedia",
+   "license": "Public domain"
+  },
+  "mercedes-g-serisi": {
+   "src": "img/arabalar/mercedes-g-serisi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W463_G_350_BlueTEC_01_(cropped).jpg",
+   "author": "Julian Herzog (Website)",
+   "license": "CC BY 4.0"
+  },
+  "bmw-m3": {
+   "src": "img/arabalar/bmw-m3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_M3_Competition_(G80)_IMG_4041.jpg",
+   "author": "Alexander Migl",
+   "license": "CC BY-SA 4.0"
+  },
+  "togg-t10x": {
+   "src": "img/arabalar/togg-t10x.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Togg_T10X_Grey.jpg",
+   "author": "Metuboy",
+   "license": "CC BY-SA 4.0"
+  },
+  "tesla-model-s": {
+   "src": "img/arabalar/tesla-model-s.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tesla_Model_S_(Facelift_ab_04-2016)_(cropped).jpg",
+   "author": "Peteratkins",
+   "license": "CC BY-SA 4.0"
+  },
+  "nissan-gt-r": {
+   "src": "img/arabalar/nissan-gt-r.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2009-2010_Nissan_GT-R_(R35)_coupe_01.jpg",
+   "author": "OSX",
+   "license": "Public domain"
+  },
+  "toyota-supra": {
+   "src": "img/arabalar/toyota-supra.png",
+   "page": "https://commons.wikimedia.org/wiki/File:2020_Toyota_GR_Supra_(United_States).png",
+   "author": "Gold Pony",
+   "license": "CC BY 3.0"
+  },
+  "audi-r8": {
+   "src": "img/arabalar/audi-r8.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2018_Audi_R8_Coupe_V10_plus_Front.jpg",
+   "author": "Vauxford",
+   "license": "CC BY-SA 4.0"
+  },
+  "range-rover": {
+   "src": "img/arabalar/range-rover.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2022_Land_Rover_Range_Rover_SE_P440e_AWD_Automatic_3.0_Front.jpg",
+   "author": "Vauxford",
+   "license": "CC BY-SA 4.0"
+  },
+  "rolls-royce-phantom": {
+   "src": "img/arabalar/rolls-royce-phantom.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2019_Rolls-Royce_Phantom_V12_Automatic_6.75.jpg",
+   "author": "Vauxford",
+   "license": "CC BY-SA 4.0"
+  },
+  "chevrolet-camaro": {
+   "src": "img/arabalar/chevrolet-camaro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2019_Chevrolet_Camaro_2SS_6.2L_front_3.16.19.jpg",
+   "author": "Kevauto",
+   "license": "CC BY-SA 4.0"
+  },
+  "dodge-challenger": {
+   "src": "img/arabalar/dodge-challenger.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dodge_Challenger_SRT8_(2015)_Hirschaid-20220709-RM-120221_(cropped).jpg",
+   "author": "Ermell",
+   "license": "CC BY-SA 4.0"
+  },
+  "volkswagen-golf": {
+   "src": "img/arabalar/volkswagen-golf.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2020_Volkswagen_Golf_Style_1.5_Front.jpg",
+   "author": "Vauxford",
+   "license": "CC BY-SA 4.0"
+  },
+  "volkswagen-beetle": {
+   "src": "img/arabalar/volkswagen-beetle.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:VW_K%C3%A4fer_Baujahr_1966.jpg",
+   "author": "Vwexport1300",
+   "license": "CC BY-SA 3.0"
+  },
+  "mini-cooper": {
+   "src": "img/arabalar/mini-cooper.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mini_Munich.jpg",
+   "author": "Munord",
+   "license": "CC BY-SA 4.0"
+  },
+  "fiat-500": {
+   "src": "img/arabalar/fiat-500.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fiat_500_(2007)_02.JPG",
+   "author": "Ad Meskens",
+   "license": "CC BY-SA 3.0"
+  },
+  "murat-131": {
+   "src": "img/arabalar/murat-131.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1976_Fiat_131_S_1600_(13939009329).jpg",
+   "author": "davocano",
+   "license": "CC BY 2.0"
+  },
+  "renault-toros": {
+   "src": "img/arabalar/renault-toros.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:R12TL.JPG",
+   "author": "Snoopy1974",
+   "license": "Public domain"
+  },
+  "anadol": {
+   "src": "img/arabalar/anadol.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Anadol_A1_in_red.jpg",
+   "author": "Mr.choppers",
+   "license": "CC BY-SA 3.0"
+  },
+  "tofas-dogan": {
+   "src": "img/arabalar/tofas-dogan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sahin.jpg",
+   "author": "Sab3aawy at English Wikipedia",
+   "license": "Public domain"
+  },
+  "land-rover-defender": {
+   "src": "img/arabalar/land-rover-defender.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2015_Land_Rover_Defender_(L316_MY15)_90_3-door_wagon_(2015-10-24)_01.jpg",
+   "author": "OSX",
+   "license": "Public domain"
+  },
+  "jeep-wrangler": {
+   "src": "img/arabalar/jeep-wrangler.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2018_Jeep_Wrangler_Sahara_Unlimited_Multijet_2.1_Front.jpg",
+   "author": "Vauxford",
+   "license": "CC BY-SA 4.0"
+  },
+  "toyota-land-cruiser": {
+   "src": "img/arabalar/toyota-land-cruiser.png",
+   "page": "https://commons.wikimedia.org/wiki/File:2021_Toyota_Land_Cruiser_300_3.4_ZX_(Colombia)_front_view_04.png",
+   "author": "Autosdeprimera",
+   "license": "CC BY 3.0"
+  },
+  "mercedes-s-serisi": {
+   "src": "img/arabalar/mercedes-s-serisi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2026_Mercedes-Benz_V223_IMG_7632.jpg",
+   "author": "Alexander Migl",
+   "license": "CC BY-SA 4.0"
+  },
+  "bmw-7-serisi": {
+   "src": "img/arabalar/bmw-7-serisi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_730d_(G11,_Facelift)_%E2%80%93_f_16012021.jpg",
+   "author": "© M 93",
+   "license": "CC BY-SA 3.0 de"
+  },
+  "bentley-continental-gt": {
+   "src": "img/arabalar/bentley-continental-gt.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bentley_Continental_GT_First_Edition_(49919050697)_(cropped)_(cropped).jpg",
+   "author": "Alexandre Prevot from Nancy, France",
+   "license": "CC BY-SA 2.0"
+  },
+  "aston-martin-db5": {
+   "src": "img/arabalar/aston-martin-db5.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aston_Martin_DB5_(Skyfall).jpg",
+   "author": "DeFacto",
+   "license": "CC BY-SA 4.0"
+  },
+  "mclaren-f1": {
+   "src": "img/arabalar/mclaren-f1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1996_McLaren_F1_Chassis_No_63_6.1_Front.jpg",
+   "author": "Chelsea Jay",
+   "license": "CC BY-SA 4.0"
+  },
+  "mclaren-p1": {
+   "src": "img/arabalar/mclaren-p1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:McLaren_P1.jpg",
+   "author": "Axion23 (original) Tony Patt (cropped)",
+   "license": "CC BY 2.0"
+  },
+  "koenigsegg-agera": {
+   "src": "img/arabalar/koenigsegg-agera.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Agera_RST_Koenigsegg.jpg",
+   "author": "MrWalkr",
+   "license": "CC BY-SA 4.0"
+  },
+  "pagani-zonda": {
+   "src": "img/arabalar/pagani-zonda.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pagani_Zonda_C12_%27chassis_001%27_Genf_2019_1Y7A5539.jpg",
+   "author": "Alexander Migl",
+   "license": "CC BY-SA 4.0"
+  },
+  "lamborghini-huracan": {
+   "src": "img/arabalar/lamborghini-huracan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2017_Lamborghini_Huracan_LP610.jpg",
+   "author": "MrWalkr",
+   "license": "CC BY-SA 4.0"
+  },
+  "lamborghini-urus": {
+   "src": "img/arabalar/lamborghini-urus.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lamborghini_Urus_SE_DSC_8524.jpg",
+   "author": "Alexander Migl",
+   "license": "CC BY-SA 4.0"
+  },
+  "lamborghini-countach": {
+   "src": "img/arabalar/lamborghini-countach.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lamborghini_Countach_-_Flickr_-_exfordy_(2)_(cropped-2).jpg",
+   "author": "Brian Snelson from Hockley, Essex, England",
+   "license": "CC BY 2.0"
+  },
+  "laferrari": {
+   "src": "img/arabalar/laferrari.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:LaFerrari_in_Beverly_Hills_(14563979888).jpg",
+   "author": "Axion23",
+   "license": "CC BY 2.0"
+  },
+  "ferrari-testarossa": {
+   "src": "img/arabalar/ferrari-testarossa.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ferrari_Testarossa_IMG_3043.jpg",
+   "author": "Alexander Migl",
+   "license": "CC BY-SA 4.0"
+  },
+  "porsche-cayenne": {
+   "src": "img/arabalar/porsche-cayenne.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Porsche_Cayenne_(III,_Facelift)_%E2%80%93_f_01012025.jpg",
+   "author": "© M 93",
+   "license": "CC BY-SA 3.0 de"
+  },
+  "porsche-taycan": {
+   "src": "img/arabalar/porsche-taycan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2020_Porsche_Taycan_4S_79kWh_Front.jpg",
+   "author": "Vauxford",
+   "license": "CC BY-SA 4.0"
+  },
+  "audi-a4": {
+   "src": "img/arabalar/audi-a4.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Audi_A4_B9_sedans_(FL)_1X7A2441.jpg",
+   "author": "Alexander-93",
+   "license": "CC BY-SA 4.0"
+  },
+  "audi-q7": {
+   "src": "img/arabalar/audi-q7.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Audi_Q7_4M_FL2_3.0_V6_MHEV_quattro_Satellite_Silver_Metallic_01_(cropped).jpg",
+   "author": "Ethan Llamas",
+   "license": "CC BY-SA 4.0"
+  },
+  "bmw-x5": {
+   "src": "img/arabalar/bmw-x5.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2019_BMW_X5_M50d_Automatic_3.0.jpg",
+   "author": "Vauxford",
+   "license": "CC BY-SA 4.0"
+  },
+  "bmw-3-serisi": {
+   "src": "img/arabalar/bmw-3-serisi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_G20_(2022)_IMG_7316_(2).jpg",
+   "author": "Alexander-93",
+   "license": "CC BY-SA 4.0"
+  },
+  "mercedes-c-serisi": {
+   "src": "img/arabalar/mercedes-c-serisi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W206_IMG_6380.jpg",
+   "author": "Alexander Migl",
+   "license": "CC BY-SA 4.0"
+  },
+  "mercedes-e-serisi": {
+   "src": "img/arabalar/mercedes-e-serisi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W214_1X7A1841.jpg",
+   "author": "Alexander-93",
+   "license": "CC BY-SA 4.0"
+  },
+  "mercedes-amg-gt": {
+   "src": "img/arabalar/mercedes-amg-gt.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Festival_automobile_international_2015_-_Mercedes_AMG_GT_-_003.jpg",
+   "author": "Thesupermat",
+   "license": "CC BY-SA 4.0"
+  },
+  "volvo-xc90": {
+   "src": "img/arabalar/volvo-xc90.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Volvo_XC90_T8_AWD_Plug-in_Hybrid_Plus_(II,_2._Facelift)_%E2%80%93_f_03102025.jpg",
+   "author": "© M 93",
+   "license": "CC BY-SA 3.0 de"
+  },
+  "tesla-model-3": {
+   "src": "img/arabalar/tesla-model-3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tesla_Model_3_(2023)_Autofr%C3%BChling_Ulm_IMG_9282.jpg",
+   "author": "Alexander-93",
+   "license": "CC BY-SA 4.0"
+  },
+  "tesla-cybertruck": {
+   "src": "img/arabalar/tesla-cybertruck.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2024_Tesla_Cybertruck_Foundation_Series,_front_left_(Greenwich).jpg",
+   "author": "Mr.choppers",
+   "license": "CC BY-SA 3.0"
+  },
+  "ford-f-150": {
+   "src": "img/arabalar/ford-f-150.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2018_Ford_F-150_XLT_Crew_Cab,_front_11.10.19.jpg",
+   "author": "Kevauto",
+   "license": "CC BY-SA 4.0"
+  },
+  "ford-gt": {
+   "src": "img/arabalar/ford-gt.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ford_GT_2018_and_Ford_GT_1968_at_Legendy_2019_in_Prague_(cropped).jpg",
+   "author": "Jiří Sedláček",
+   "license": "CC BY-SA 4.0"
+  },
+  "chevrolet-corvette": {
+   "src": "img/arabalar/chevrolet-corvette.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021_Chevrolet_Corvette_C8.jpg",
+   "author": "Calreyn88",
+   "license": "CC BY-SA 4.0"
+  },
+  "dodge-viper": {
+   "src": "img/arabalar/dodge-viper.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%22_14_Fiat-Chrysler_SRT_Viper_GTS_(cropped).jpg",
+   "author": "Patrick Corcoran",
+   "license": "CC BY 2.0 it"
+  },
+  "shelby-cobra": {
+   "src": "img/arabalar/shelby-cobra.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Shelby_AC_427_Cobra_vl_blue.jpg",
+   "author": "Stahlkocher",
+   "license": "CC BY-SA 3.0"
+  },
+  "cadillac-escalade": {
+   "src": "img/arabalar/cadillac-escalade.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2026_Cadillac_Escalade_ESV.jpg",
+   "author": "BuickCentury04",
+   "license": "CC BY-SA 4.0"
+  },
+  "hummer-h1": {
+   "src": "img/arabalar/hummer-h1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:94-00_AM_General_Hummer_soft_top.jpg",
+   "author": "MercurySable99",
+   "license": "CC BY-SA 4.0"
+  },
+  "nissan-skyline-gt-r": {
+   "src": "img/arabalar/nissan-skyline-gt-r.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nissan_Skyline_GT-R_R34_V_Spec_II.jpg",
+   "author": "TTTNIS",
+   "license": "CC0"
+  },
+  "mazda-mx-5": {
+   "src": "img/arabalar/mazda-mx-5.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mazda_Roadster_(MX-5)_by_Negawa_Bridge_(cropped).jpg",
+   "author": "根川大橋 (Negawa Ohashi)",
+   "license": "CC BY-SA 4.0"
+  },
+  "mitsubishi-lancer-evo": {
+   "src": "img/arabalar/mitsubishi-lancer-evo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2017-04-02_Mitsubishi_Lancer_Evolution_X_MR_SST_14_(2).jpg",
+   "author": "Klaus Nahr",
+   "license": "CC BY-SA 2.0"
+  },
+  "subaru-impreza-wrx": {
+   "src": "img/arabalar/subaru-impreza-wrx.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2022_Subaru_WRX_Sport-Tech_in_World_Rally_Blue_Pearl,_Front_Left,_06-03-2022.jpg",
+   "author": "Elise240SX",
+   "license": "CC BY-SA 4.0"
+  },
+  "honda-nsx": {
+   "src": "img/arabalar/honda-nsx.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:AcuraNSX-05-cropped.jpg",
+   "author": "Travis Rigel Lukas Hornung",
+   "license": "CC BY 2.0"
+  },
+  "toyota-corolla": {
+   "src": "img/arabalar/toyota-corolla.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Toyota_Corolla_Hybrid_(E210)_IMG_4338.jpg",
+   "author": "Alexander Migl",
+   "license": "CC BY-SA 4.0"
+  },
+  "toyota-prius": {
+   "src": "img/arabalar/toyota-prius.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Toyota_Prius_2.0_HEV_Limited_(V)_%E2%80%93_f_18112022.jpg",
+   "author": "© M 93",
+   "license": "CC BY-SA 3.0 de"
+  },
+  "toyota-rav4": {
+   "src": "img/arabalar/toyota-rav4.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2024_Toyota_RAV4_Prime_XSE_Premium_in_Silver_Sky_with_Midnight_Black_roof,_front_left.jpg",
+   "author": "Mr.choppers",
+   "license": "CC BY-SA 4.0"
+  },
+  "hyundai-tucson": {
+   "src": "img/arabalar/hyundai-tucson.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hyundai_Tucson_1.6_T-GDI_PHEV_Prime_(IV)_%E2%80%93_f_05072025.jpg",
+   "author": "© M 93",
+   "license": "CC BY-SA 3.0 de"
+  },
+  "kia-sportage": {
+   "src": "img/arabalar/kia-sportage.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2025_Kia_Sportage_S_front_only.jpg",
+   "author": "LuvsMG481",
+   "license": "CC BY-SA 4.0"
+  },
+  "renault-clio": {
+   "src": "img/arabalar/renault-clio.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Renault_Clio_(V,_Facelift)_%E2%80%93_f_02092025.jpg",
+   "author": "© M 93",
+   "license": "CC BY-SA 3.0 de"
+  },
+  "renault-megane": {
+   "src": "img/arabalar/renault-megane.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2017_Renault_Megane_Dynamique_S_NAV_DC_1.5_Front.jpg",
+   "author": "Vauxford",
+   "license": "CC BY-SA 4.0"
+  },
+  "peugeot-206": {
+   "src": "img/arabalar/peugeot-206.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2002_Peugeot_206_LX_1.4_Front.jpg",
+   "author": "Vauxford",
+   "license": "CC BY-SA 4.0"
+  },
+  "peugeot-3008": {
+   "src": "img/arabalar/peugeot-3008.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Peugeot_e-3008_Automesse_Ludwigsburg_2024_IMG_1360.jpg",
+   "author": "Alexander-93",
+   "license": "CC BY-SA 4.0"
+  },
+  "citroen-2cv": {
+   "src": "img/arabalar/citroen-2cv.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Citroen_2CV_1X7A7979.jpg",
+   "author": "Alexander Migl",
+   "license": "CC BY-SA 4.0"
+  },
+  "citroen-ds": {
+   "src": "img/arabalar/citroen-ds.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bornholm_Rundt_2012_(2012-07-08),_by_Klugschnacker_modified.jpg",
+   "author": "Klugschnacker",
+   "license": "CC BY-SA 3.0"
+  },
+  "opel-astra": {
+   "src": "img/arabalar/opel-astra.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Opel_Astra_1.2_Turbo_Ultimate_(L)_%E2%80%93_f_13122024.jpg",
+   "author": "© M 93",
+   "license": "CC BY-SA 3.0 de"
+  },
+  "volkswagen-passat": {
+   "src": "img/arabalar/volkswagen-passat.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:VW_Passat_Variant_Elegance_(B9)_%E2%80%93_f_18052025.jpg",
+   "author": "© M 93",
+   "license": "CC BY-SA 3.0 de"
+  },
+  "skoda-octavia": {
+   "src": "img/arabalar/skoda-octavia.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Skoda_Octavia_IV_liftback_(cropped).jpg",
+   "author": "Mike-fiesta",
+   "license": "CC BY-SA 4.0"
+  },
+  "seat-leon": {
+   "src": "img/arabalar/seat-leon.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2020_SEAT_Leon_FR_TSi_Evo_1.5_Front.jpg",
+   "author": "Vauxford",
+   "license": "CC BY-SA 4.0"
+  },
+  "dacia-duster": {
+   "src": "img/arabalar/dacia-duster.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dacia_Duster_TCe_130_Extreme_(III)_%E2%80%93_f_13102024.jpg",
+   "author": "© M 93",
+   "license": "CC BY-SA 3.0 de"
+  },
+  "fiat-egea": {
+   "src": "img/arabalar/fiat-egea.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fiat_Tipo_Sedan_Facelift_Leonberg_2022_1X7A0412.jpg",
+   "author": "Alexander Migl",
+   "license": "CC BY-SA 4.0"
+  },
+  "fiat-linea": {
+   "src": "img/arabalar/fiat-linea.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fiat_Linea_1.4_TJet_Dynamic_2010_(16452173783)_(cropped).jpg",
+   "author": "order_242 from Chile",
+   "license": "CC BY-SA 2.0"
+  },
+  "alfa-romeo-giulia": {
+   "src": "img/arabalar/alfa-romeo-giulia.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alfa_952_26.06.19_JM_(1)_(cropped).jpg",
+   "author": "Johannes Maximilian",
+   "license": "GFDL 1.2"
+  },
+  "maserati-granturismo": {
+   "src": "img/arabalar/maserati-granturismo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Maserati_GranTurismo_Trofeo_1X7A0828.jpg",
+   "author": "Alexander-93",
+   "license": "CC BY-SA 4.0"
+  },
+  "lotus-elise": {
+   "src": "img/arabalar/lotus-elise.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lotus_Elise_Club_Racer_(front_quarter).jpg",
+   "author": "Overlaet",
+   "license": "CC BY-SA 3.0"
+  },
+  "jaguar-e-type": {
+   "src": "img/arabalar/jaguar-e-type.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jaguar_E-Type_Series_1_3.8_Litre_1961.jpg",
+   "author": "DeFacto",
+   "license": "CC BY-SA 4.0"
+  },
+  "jaguar-f-type": {
+   "src": "img/arabalar/jaguar-f-type.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2017_Jaguar_F-Type_V6_R-Dynamic_Automatic_3.0_Front.jpg",
+   "author": "Vauxford",
+   "license": "CC BY-SA 4.0"
+  },
+  "rolls-royce-cullinan": {
+   "src": "img/arabalar/rolls-royce-cullinan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2019_Rolls-Royce_Cullinan_V12_Automatic_6.75_Front.jpg",
+   "author": "Vauxford",
+   "license": "CC BY-SA 4.0"
+  },
+  "bentley-bentayga": {
+   "src": "img/arabalar/bentley-bentayga.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bentley_Bentayga_V8_(FL)_IMG_0005.jpg",
+   "author": "Alexander Migl",
+   "license": "CC BY-SA 4.0"
+  },
+  "mercedes-300-sl": {
+   "src": "img/arabalar/mercedes-300-sl.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fox_Classic_Car_Collection,_2008_(02).JPG",
+   "author": "Bahnfrend",
+   "license": "CC BY-SA 4.0"
+  },
+  "delorean": {
+   "src": "img/arabalar/delorean.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Delorean_DMC-12_side.jpg",
+   "author": "Kevin Abato, www.grenexmedia.com",
+   "license": "CC BY-SA 3.0"
+  },
+  "volkswagen-transporter-t1": {
+   "src": "img/arabalar/volkswagen-transporter-t1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:0385_Porsche_Diesel_Bus_blau.jpg",
+   "author": "Raizy",
+   "license": "CC BY-SA 3.0"
+  },
+  "ford-model-t": {
+   "src": "img/arabalar/ford-model-t.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1925_Ford_Model_T_touring.jpg",
+   "author": "ModelTMitch",
+   "license": "Public domain"
+  },
+  "chevrolet-bel-air": {
+   "src": "img/arabalar/chevrolet-bel-air.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:57_Chevy_BelAir.jpg",
+   "author": "Chevrolet pre-1978",
+   "license": "Public domain"
+  },
+  "pontiac-firebird": {
+   "src": "img/arabalar/pontiac-firebird.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:TransAm1970.jpg",
+   "author": "americancar",
+   "license": "Public domain"
+  },
+  "ford-focus": {
+   "src": "img/arabalar/ford-focus.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2018_Ford_Focus_ST-Line_X_1.0.jpg",
+   "author": "Vauxford",
+   "license": "CC BY-SA 4.0"
+  },
+  "ford-fiesta": {
+   "src": "img/arabalar/ford-fiesta.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ford_Fiesta_ST-Line_(VII,_Facelift)_%E2%80%93_f_30012023.jpg",
+   "author": "© M 93",
+   "license": "CC BY-SA 3.0 de"
+  },
+  "toyota-hilux": {
+   "src": "img/arabalar/toyota-hilux.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2016_Toyota_HiLux_Invincible_D-4D_4WD_2.4_Front.jpg",
+   "author": "Vauxford",
+   "license": "CC BY-SA 4.0"
+  },
+  "nissan-qashqai": {
+   "src": "img/arabalar/nissan-qashqai.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2024_Nissan_Qashqai_e-Power_IMG_2187.jpg",
+   "author": "Alexander-93",
+   "license": "CC BY-SA 4.0"
+  },
+  "lexus-lfa": {
+   "src": "img/arabalar/lexus-lfa.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lexus_LFA_001.JPG",
+   "author": "Tennen-Gas",
+   "license": "CC BY-SA 3.0"
+  },
+  "rimac-nevera": {
+   "src": "img/arabalar/rimac-nevera.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rimac_Nevera.jpg",
+   "author": "MrWalkr",
+   "license": "CC BY-SA 4.0"
+  },
+  "bugatti-veyron": {
+   "src": "img/arabalar/bugatti-veyron.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bugatti_Veyron_16.4_%E2%80%93_Frontansicht_(1),_5._April_2012,_D%C3%BCsseldorf.jpg",
+   "author": "M 93",
+   "license": "CC BY-SA 3.0 de"
+  },
+  "ferrari-enzo": {
+   "src": "img/arabalar/ferrari-enzo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Orange_Enzo_Ferrari_(7191948164).jpg",
+   "author": "Axion23",
+   "license": "CC BY 2.0"
+  },
+  "lamborghini-diablo": {
+   "src": "img/arabalar/lamborghini-diablo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1995_Lamborghini_Diablo_SE_30.jpg",
+   "author": "MrWalkr",
+   "license": "CC BY-SA 4.0"
+  },
+  "lamborghini-miura": {
+   "src": "img/arabalar/lamborghini-miura.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1971_Lamborghini_Miura_P400_SV.jpg",
+   "author": "Chelsea Jay",
+   "license": "CC BY-SA 4.0"
+  },
+  "porsche-918-spyder": {
+   "src": "img/arabalar/porsche-918-spyder.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2015_Porsche_918_Spyder_Platinum_Silver_Metallic_SCD_24.jpg",
+   "author": "MrWalkr",
+   "license": "CC BY-SA 4.0"
+  },
+  "porsche-carrera-gt": {
+   "src": "img/arabalar/porsche-carrera-gt.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Porsche_Carrera_GT_-_Goodwood_Breakfast_Club_(July_2008).jpg",
+   "author": "Brian Snelson from Hockley, Essex, England",
+   "license": "CC BY 2.0"
+  },
+  "mercedes-190e": {
+   "src": "img/arabalar/mercedes-190e.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1993_190E_2.3.jpg",
+   "author": "Bretbmorgan",
+   "license": "CC BY-SA 4.0"
+  },
+  "bmw-i8": {
+   "src": "img/arabalar/bmw-i8.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2016_BMW_i8.jpg",
+   "author": "Vauxford",
+   "license": "CC BY-SA 4.0"
+  },
+  "audi-tt": {
+   "src": "img/arabalar/audi-tt.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2019_Audi_TT_Sport_40_TFSi_S-A_2.0_Front.jpg",
+   "author": "Vauxford",
+   "license": "CC BY-SA 4.0"
+  },
+  "audi-quattro": {
+   "src": "img/arabalar/audi-quattro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1985_Audi_Quattro.jpg",
+   "author": "Calreyn88",
+   "license": "CC0"
+  },
+  "lancia-stratos": {
+   "src": "img/arabalar/lancia-stratos.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1974_Lancia_Stratos_Stradale_at_Greenwich_2021,_front_left.jpg",
+   "author": "Mr.choppers",
+   "license": "CC BY-SA 3.0"
+  },
+  "lancia-delta-integrale": {
+   "src": "img/arabalar/lancia-delta-integrale.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lancia_Delta_LX_2012_02.jpg",
+   "author": "Tony Harrison from Farnborough, UK",
+   "license": "CC BY-SA 2.0"
+  },
+  "toyota-ae86": {
+   "src": "img/arabalar/toyota-ae86.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1983_Toyota_Corolla_Levin.jpg",
+   "author": "TTTNIS",
+   "license": "Public domain"
+  },
+  "mazda-rx-7": {
+   "src": "img/arabalar/mazda-rx-7.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1994_Mazda_RX-7_R2_in_Vintage_Red,_front_left_(Lime_Rock).jpg",
+   "author": "Mr.choppers",
+   "license": "CC BY-SA 3.0"
+  },
+  "nissan-350z": {
+   "src": "img/arabalar/nissan-350z.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2004_Nissan_350Z_3.5_Front.jpg",
+   "author": "Vauxford",
+   "license": "CC BY-SA 4.0"
+  },
+  "honda-s2000": {
+   "src": "img/arabalar/honda-s2000.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:HondaS2000-004.jpg",
+   "author": "Rich Niewiroski Jr.",
+   "license": "CC BY 2.5"
+  },
+  "honda-civic-type-r": {
+   "src": "img/arabalar/honda-civic-type-r.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2024_Honda_Civic_Type_R,_front_right,_06-15-2024.jpg",
+   "author": "MercurySable99",
+   "license": "CC BY-SA 4.0"
+  },
+  "ferrari-458": {
+   "src": "img/arabalar/ferrari-458.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ferrari_458_Fort_Worth_June_2016_56_(Ferrari)_(cropped-2).jpg",
+   "author": "Michael Barera",
+   "license": "CC BY-SA 4.0"
+  },
+  "ferrari-sf90": {
+   "src": "img/arabalar/ferrari-sf90.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Red_2019_Ferrari_SF90_Stradale_(48264238897)_(cropped).jpg",
+   "author": "Alexandre Prevot from Nancy, France",
+   "license": "CC BY-SA 2.0"
+  },
+  "mclaren-720s": {
+   "src": "img/arabalar/mclaren-720s.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2018_McLaren_720S_V8_S-A_4.0.jpg",
+   "author": "Vauxford",
+   "license": "CC BY-SA 4.0"
+  },
+  "aston-martin-vantage": {
+   "src": "img/arabalar/aston-martin-vantage.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2019_Aston_Martin_Vantage_V8_Automatic_4.0_(1).jpg",
+   "author": "Vauxford",
+   "license": "CC BY-SA 4.0"
+  },
+  "byd-seal": {
+   "src": "img/arabalar/byd-seal.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2022_BYD_Seal.jpg",
+   "author": "User3204",
+   "license": "CC BY-SA 4.0"
+  },
+  "kia-ev6": {
+   "src": "img/arabalar/kia-ev6.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021_Kia_EV6_GT-Line_S.jpg",
+   "author": "Vauxford",
+   "license": "CC BY-SA 4.0"
+  },
+  "hyundai-ioniq-5": {
+   "src": "img/arabalar/hyundai-ioniq-5.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_5_AWD_Techniq-Paket_%E2%80%93_f_31122024.jpg",
+   "author": "© M 93",
+   "license": "CC BY-SA 3.0 de"
+  },
+  "range-rover-evoque": {
+   "src": "img/arabalar/range-rover-evoque.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2019_Land_Rover_Range_Rover_Evoque_R-Dynamic_2.0.jpg",
+   "author": "Vauxford",
+   "license": "CC BY-SA 4.0"
+  },
+  "volkswagen-scirocco": {
+   "src": "img/arabalar/volkswagen-scirocco.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2015_Volkswagen_Scirocco_GT_BlueMotion_Tech_2.0.jpg",
+   "author": "Vauxford",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "dunya-sehirleri": {
+  "paris": {
+   "src": "img/dunya-sehirleri/paris.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques,_Paris_ao%C3%BBt_2014_(2).jpg",
+   "author": "Yann Caradec from Paris, France",
+   "license": "CC BY-SA 2.0"
+  },
+  "londra": {
+   "src": "img/dunya-sehirleri/londra.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:London_Skyline_(125508655).jpeg",
+   "author": "Ilya Grigorik",
+   "license": "CC BY-SA 3.0"
+  },
+  "new-york": {
+   "src": "img/dunya-sehirleri/new-york.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(cropped).jpg",
+   "author": "Dllu",
+   "license": "CC BY-SA 4.0"
+  },
+  "roma": {
+   "src": "img/dunya-sehirleri/roma.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rom_(IT),_Kolosseum_--_2024_--_0610.jpg",
+   "author": "Anil Öztas",
+   "license": "CC BY 4.0"
+  },
+  "barselona": {
+   "src": "img/dunya-sehirleri/barselona.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Evening_light_over_Barcelona.jpg",
+   "author": "M McBey",
+   "license": "CC BY 2.0"
+  },
+  "dubai": {
+   "src": "img/dunya-sehirleri/dubai.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dubai_Skyline_mit_Burj_Khalifa_(cropped).jpg",
+   "author": "Tim Reckmann from Hamm, Deutschland",
+   "license": "CC BY-SA 3.0"
+  },
+  "tokyo": {
+   "src": "img/dunya-sehirleri/tokyo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Skyscrapers_of_Shinjuku_2009_January.jpg",
+   "author": "Morio",
+   "license": "CC BY-SA 3.0"
+  },
+  "amsterdam": {
+   "src": "img/dunya-sehirleri/amsterdam.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Imagen_de_los_canales_conc%C3%A9ntricos_en_%C3%81msterdam.png",
+   "author": "Andrés Barrios",
+   "license": "CC BY-SA 4.0"
+  },
+  "venedik": {
+   "src": "img/dunya-sehirleri/venedik.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Venezia_aerial_view.jpg",
+   "author": "kallerna",
+   "license": "CC BY-SA 4.0"
+  },
+  "prag": {
+   "src": "img/dunya-sehirleri/prag.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Prague_(6365119737).jpg",
+   "author": "Moyan Brenn from Italy",
+   "license": "CC BY 2.0"
+  },
+  "viyana": {
+   "src": "img/dunya-sehirleri/viyana.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Palais_Schwarzenberg_Wien_Sept_2020_1.jpg",
+   "author": "Kasa Fue",
+   "license": "CC BY-SA 4.0"
+  },
+  "los-angeles": {
+   "src": "img/dunya-sehirleri/los-angeles.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hollywood_sign_(8485145044).jpg",
+   "author": "Gnaphron",
+   "license": "CC BY-SA 2.0"
+  },
+  "las-vegas": {
+   "src": "img/dunya-sehirleri/las-vegas.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Center_Strip_Before_Sunrise.jpg",
+   "author": "Eric Kilby",
+   "license": "CC BY-SA 2.0"
+  },
+  "miami": {
+   "src": "img/dunya-sehirleri/miami.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Little_Havana,_Miami,_Florida_2021_-_Welcome.jpg",
+   "author": "Sharon Hahn Darlin",
+   "license": "CC BY 2.0"
+  },
+  "san-francisco": {
+   "src": "img/dunya-sehirleri/san-francisco.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zeppelin-ride-020100925-195_(5029394846).jpg",
+   "author": "Craig Howell from San Carlos, CA, USA",
+   "license": "CC BY 2.0"
+  },
+  "singapur": {
+   "src": "img/dunya-sehirleri/singapur.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Raffles_Place.jpg",
+   "author": "Ramir Borja.",
+   "license": "CC BY-SA 3.0"
+  },
+  "hong-kong": {
+   "src": "img/dunya-sehirleri/hong-kong.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_from_Victoria_Peak1.jpg",
+   "author": "Mustang Joe",
+   "license": "CC0"
+  },
+  "seul": {
+   "src": "img/dunya-sehirleri/seul.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%EC%A4%91%ED%99%94%EC%A0%84%EC%9D%98_%EB%82%AE.jpg",
+   "author": "Eunmi Park",
+   "license": "CC BY-SA 4.0"
+  },
+  "bangkok": {
+   "src": "img/dunya-sehirleri/bangkok.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:4Y1A1159_Bangkok_(33536795515).jpg",
+   "author": "Ninara from Helsinki, Finland",
+   "license": "CC BY 2.0"
+  },
+  "sidney": {
+   "src": "img/dunya-sehirleri/sidney.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_and_Harbour_Bridge_Dusk_(2)_2019-06-21.jpg",
+   "author": "Benh LIEU SONG (Flickr)",
+   "license": "CC BY-SA 4.0"
+  },
+  "rio-de-janeiro": {
+   "src": "img/dunya-sehirleri/rio-de-janeiro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cidade_Maravilhosa.jpg",
+   "author": "Rafael Rabello de Barros",
+   "license": "CC BY-SA 3.0"
+  },
+  "berlin": {
+   "src": "img/dunya-sehirleri/berlin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Museumsinsel_Berlin_Juli_2021_1_(cropped)_b.jpg",
+   "author": "File:Museumsinsel Berlin Juli 2021 1 (cropped).jpg: Kasa Fue derivative work: Ge",
+   "license": "CC BY-SA 4.0"
+  },
+  "munih": {
+   "src": "img/dunya-sehirleri/munih.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Frauenkirche_and_Neues_Rathaus_Munich_March_2013.JPG",
+   "author": "Martin Falbisoner",
+   "license": "CC BY-SA 3.0"
+  },
+  "madrid": {
+   "src": "img/dunya-sehirleri/madrid.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Madrid_-_Sky_Bar_360%C2%BA_(Hotel_Riu_Plaza_Espa%C3%B1a),_vistas_19.jpg",
+   "author": "Zarateman",
+   "license": "CC0"
+  },
+  "lizbon": {
+   "src": "img/dunya-sehirleri/lizbon.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lisbon_(36831596786)_(cropped).jpg",
+   "author": "Deensel",
+   "license": "CC BY 2.0"
+  },
+  "atina": {
+   "src": "img/dunya-sehirleri/atina.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Athens_Acropolis_at_Daybreak.jpg",
+   "author": "Andrew Parlette",
+   "license": "CC BY 4.0"
+  },
+  "budapeste": {
+   "src": "img/dunya-sehirleri/budapeste.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:View_from_Gell%C3%A9rt_Hill_to_the_Danube,_Hungary_-_Budapest_(28493220635).jpg",
+   "author": "Visions of Domino",
+   "license": "CC BY 2.0"
+  },
+  "floransa": {
+   "src": "img/dunya-sehirleri/floransa.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Firenze_-_Piazzale_Michelangelo,_Firenze,_Italy_-_April_6,_2015_02.jpg",
+   "author": "Giorgio Galeotti",
+   "license": "CC BY 4.0"
+  },
+  "milano": {
+   "src": "img/dunya-sehirleri/milano.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Milan_Cathedral_from_Piazza_del_Duomo.jpg",
+   "author": "Jiuguang Wang",
+   "license": "CC BY-SA 3.0"
+  },
+  "napoli": {
+   "src": "img/dunya-sehirleri/napoli.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Napoli_-_Maschio_Angioino_-_202209302342_3.jpg",
+   "author": "Richard Nevell",
+   "license": "CC BY-SA 4.0"
+  },
+  "kopenhag": {
+   "src": "img/dunya-sehirleri/kopenhag.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2018_-_Christiansborg_from_the_Marble_Bridge.jpg",
+   "author": "Moahim",
+   "license": "CC BY-SA 4.0"
+  },
+  "stockholm": {
+   "src": "img/dunya-sehirleri/stockholm.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Munkbroleden_with_Kornhamstorg_at_Gamla_Stan,_Stockholm,_Sweden_01.jpg",
+   "author": "OleNeitzel",
+   "license": "CC BY 4.0"
+  },
+  "oslo": {
+   "src": "img/dunya-sehirleri/oslo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nationaltheatret_evening.jpg",
+   "author": "Orjanarvola",
+   "license": "CC BY-SA 4.0"
+  },
+  "helsinki": {
+   "src": "img/dunya-sehirleri/helsinki.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Suomenlinna_(cropped).jpg",
+   "author": "Michal Pise, Michal.Pise",
+   "license": "CC BY 2.0"
+  },
+  "moskova": {
+   "src": "img/dunya-sehirleri/moskova.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Saint_Basil%27s_Cathedral_and_the_Red_Square.jpg",
+   "author": "U.S. Department of State",
+   "license": "Public domain"
+  },
+  "st-petersburg": {
+   "src": "img/dunya-sehirleri/st-petersburg.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Spb_06-2017_img20_StMichael_Castle_(cropped).jpg",
+   "author": "A.Savin",
+   "license": "FAL"
+  },
+  "kahire": {
+   "src": "img/dunya-sehirleri/kahire.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cairo_From_Tower_(cropped).jpg",
+   "author": "Wael El Sisi",
+   "license": "CC BY-SA 3.0"
+  },
+  "marakes": {
+   "src": "img/dunya-sehirleri/marakes.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%22Ein_lebendiger_Ort,_der_von_Touristen_und_Einheimischen_gleicherma%C3%9Fen_gesch%C3%A4tzt_wird%22._08.jpg",
+   "author": "Holger Uwe Schmitt",
+   "license": "CC BY-SA 4.0"
+  },
+  "cape-town": {
+   "src": "img/dunya-sehirleri/cape-town.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Camps_bay_(53460319478)_(cropped).jpg",
+   "author": "Der Berzerker from Washington, DC, USA",
+   "license": "CC BY-SA 2.0"
+  },
+  "toronto": {
+   "src": "img/dunya-sehirleri/toronto.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Toronto_Skyline_from_Snake_Island,_September_11_2026_(01).jpg",
+   "author": "Dillan Payne",
+   "license": "CC BY-SA 4.0"
+  },
+  "vancouver": {
+   "src": "img/dunya-sehirleri/vancouver.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Vancouver,_Canada.jpg",
+   "author": "Quintin Soloviev",
+   "license": "CC BY 4.0"
+  },
+  "chicago": {
+   "src": "img/dunya-sehirleri/chicago.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chicago_River_ferry_b.jpg",
+   "author": "File:Chicago River ferry.jpg: John Picken derivative work: Georgfotoart",
+   "license": "CC BY 2.0"
+  },
+  "washington": {
+   "src": "img/dunya-sehirleri/washington.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:12-07-13-washington-by-RalfR-08.jpg",
+   "author": "Ralf Roletschek (talk) - Infos über Fahrräder auf fahrradmonteur.de Wikis in der",
+   "license": "CC BY-SA 3.0"
+  },
+  "boston": {
+   "src": "img/dunya-sehirleri/boston.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Boston_-Massachusetts_State_House_(48718911666).jpg",
+   "author": "Ajay Suresh from New York, NY, USA",
+   "license": "CC BY 2.0"
+  },
+  "meksiko": {
+   "src": "img/dunya-sehirleri/meksiko.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sobrevuelos_CDMX_HJ2A4913_(25514321687)_(cropped).jpg",
+   "author": "Gobierno CDMX",
+   "license": "CC0"
+  },
+  "buenos-aires": {
+   "src": "img/dunya-sehirleri/buenos-aires.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Puerto_Madero,_Buenos_Aires_(40689219792)_(cropped).jpg",
+   "author": "Deensel",
+   "license": "CC BY 2.0"
+  },
+  "havana": {
+   "src": "img/dunya-sehirleri/havana.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:DJI_0197_crp_wiki.jpg",
+   "author": "RenaatPeeters",
+   "license": "CC BY-SA 4.0"
+  },
+  "mumbai": {
+   "src": "img/dunya-sehirleri/mumbai.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mumbai_Bandra-Worli_Sea_Link.jpg",
+   "author": "Rutiknatekar",
+   "license": "CC BY-SA 4.0"
+  },
+  "delhi": {
+   "src": "img/dunya-sehirleri/delhi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jama_Masjid_2011.jpg",
+   "author": "Marcin Białek",
+   "license": "CC BY-SA 4.0"
+  },
+  "pekin": {
+   "src": "img/dunya-sehirleri/pekin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_with_B-5906_approaching_(20211016171955)_(1).jpg",
+   "author": "N509FZ",
+   "license": "CC BY 4.0"
+  },
+  "sanghay": {
+   "src": "img/dunya-sehirleri/sanghay.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Huangpu_Park_20124-Shanghai_(32208802494).jpg",
+   "author": "xiquinhosilva",
+   "license": "CC BY 2.0"
+  },
+  "kyoto": {
+   "src": "img/dunya-sehirleri/kyoto.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kiyomizu-dera,_Kyoto,_November_2016_-02.jpg",
+   "author": "Martin Falbisoner",
+   "license": "CC BY-SA 4.0"
+  },
+  "osaka": {
+   "src": "img/dunya-sehirleri/osaka.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Osaka_Castle_03bs3200.jpg",
+   "author": "663highland",
+   "license": "CC BY 2.5"
+  },
+  "kuala-lumpur": {
+   "src": "img/dunya-sehirleri/kuala-lumpur.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bukit_Bintang_junction_in_2024_2.jpg",
+   "author": "Renek78",
+   "license": "CC0"
+  },
+  "doha": {
+   "src": "img/dunya-sehirleri/doha.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Pearl_Marina_in_Nov_2013.jpg",
+   "author": "Alex Sergeev (www.asergeev.com)",
+   "license": "CC BY-SA 3.0"
+  },
+  "abu-dabi": {
+   "src": "img/dunya-sehirleri/abu-dabi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Abu_dhabi_skylines_2014.jpg",
+   "author": "Wadiia",
+   "license": "CC BY-SA 4.0"
+  },
+  "mekke": {
+   "src": "img/dunya-sehirleri/mekke.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Great_Mosque_of_Mecca1.jpg",
+   "author": "Saudipics.com",
+   "license": "CC BY-SA 4.0"
+  },
+  "medine": {
+   "src": "img/dunya-sehirleri/medine.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Al-Masjid_An-Nabawi_(Bird%27s_Eye_View).jpg",
+   "author": "Konevi",
+   "license": "CC0"
+  },
+  "kudus": {
+   "src": "img/dunya-sehirleri/kudus.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dome_of_the_Rock_seen_from_the_Mount_of_Olives_(12395649153)_(cropped).jpg",
+   "author": "askii",
+   "license": "CC BY-SA 2.0"
+  },
+  "baku": {
+   "src": "img/dunya-sehirleri/baku.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Baku_city_at_night.jpg",
+   "author": "Presidential Press and Information Office",
+   "license": "CC BY 4.0"
+  },
+  "tiflis": {
+   "src": "img/dunya-sehirleri/tiflis.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:View_of_Tbilisi_from_Tabori_Church_2023-10-08-2.jpg",
+   "author": "Alexey Komarov",
+   "license": "CC BY-SA 4.0"
+  },
+  "saraybosna": {
+   "src": "img/dunya-sehirleri/saraybosna.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sarajevo_City_Panorama.JPG",
+   "author": "Julian Nyča",
+   "license": "CC BY-SA 4.0"
+  },
+  "belgrad": {
+   "src": "img/dunya-sehirleri/belgrad.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Panorama_Belgrad.jpg",
+   "author": "ZlatanJovanovic",
+   "license": "CC BY 3.0"
+  },
+  "zagreb": {
+   "src": "img/dunya-sehirleri/zagreb.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zagreb_(29255640143).jpg",
+   "author": "Nick Savchenko from Kiev, Ukraine",
+   "license": "CC BY-SA 2.0"
+  },
+  "dubrovnik": {
+   "src": "img/dunya-sehirleri/dubrovnik.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_walls_of_the_fortress_and_View_of_the_old_city._panorama.jpg",
+   "author": "Zysko serhii",
+   "license": "CC BY-SA 4.0"
+  },
+  "bruksel": {
+   "src": "img/dunya-sehirleri/bruksel.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Grand_Place_Bruselas_2.jpg",
+   "author": "Francisco Conde Sánchez",
+   "license": "CC BY-SA 3.0"
+  },
+  "brugge": {
+   "src": "img/dunya-sehirleri/brugge.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Br%C3%BCgge_Blick_vom_Belfried_4.jpg",
+   "author": "Zairon",
+   "license": "CC BY-SA 4.0"
+  },
+  "zurih": {
+   "src": "img/dunya-sehirleri/zurih.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Altstadt_Z%C3%BCrich_2015.jpg",
+   "author": "Thomas Wolf, www.foto-tw.de",
+   "license": "CC BY-SA 3.0 de"
+  },
+  "cenevre": {
+   "src": "img/dunya-sehirleri/cenevre.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Geneve_2005_001_Ork.ch.jpg",
+   "author": "fr:Utilisateur:Stéphane_Pecorini",
+   "license": "CC BY-SA 2.0 fr"
+  },
+  "edinburgh": {
+   "src": "img/dunya-sehirleri/edinburgh.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Edinburgh.jpg",
+   "author": "Andrew Colin",
+   "license": "CC BY 2.0"
+  },
+  "dublin": {
+   "src": "img/dunya-sehirleri/dublin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dublin_-_aerial_-_2025-07-07_01.jpg",
+   "author": "瑞丽江的河水",
+   "license": "CC BY-SA 4.0"
+  },
+  "manchester": {
+   "src": "img/dunya-sehirleri/manchester.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tower_Blocks_over_Knott_Mill,_geograph_6866152_by_David_Dixon.jpg",
+   "author": "David Dixon",
+   "license": "CC BY-SA 2.0"
+  },
+  "liverpool": {
+   "src": "img/dunya-sehirleri/liverpool.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pier_Head,_Liverpool_-_geograph.org.uk_-_3059094.jpg",
+   "author": "Peter Tarleton",
+   "license": "CC BY-SA 2.0"
+  },
+  "nice": {
+   "src": "img/dunya-sehirleri/nice.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Promenade_des_Anglais_Nice_IMG_1255.jpg",
+   "author": "Alexander Migl",
+   "license": "CC BY-SA 4.0"
+  },
+  "monako": {
+   "src": "img/dunya-sehirleri/monako.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Panorama_von_Monaco-La_Turbie.jpg",
+   "author": "Tobi 87",
+   "license": "CC BY-SA 3.0"
+  },
+  "sevilla": {
+   "src": "img/dunya-sehirleri/sevilla.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sevilla_Cathedral_-_Southeast.jpg",
+   "author": "Ingo Mehling",
+   "license": "CC BY-SA 4.0"
+  },
+  "valencia": {
+   "src": "img/dunya-sehirleri/valencia.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Malvarrosa_Beach,_Valencia,_Spain_(29812271043).jpg",
+   "author": "Boris Dzhingarov",
+   "license": "CC BY 2.0"
+  },
+  "porto": {
+   "src": "img/dunya-sehirleri/porto.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Puente_Don_Luis_I,_Oporto,_Portugal,_2012-05-09,_DD_13.JPG",
+   "author": "Diego Delso",
+   "license": "CC BY-SA 3.0"
+  },
+  "salzburg": {
+   "src": "img/dunya-sehirleri/salzburg.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Salzburg_(48489551981).jpg",
+   "author": "Jorge Franganillo",
+   "license": "CC BY 2.0"
+  },
+  "krakow": {
+   "src": "img/dunya-sehirleri/krakow.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Krakow_Rynek_Glowny_panorama_2.jpg",
+   "author": "Andrzej Otrębski",
+   "license": "CC BY-SA 4.0"
+  },
+  "varsova": {
+   "src": "img/dunya-sehirleri/varsova.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aleja_Niepdleglosci_Warsaw_2022_aerial_(cropped).jpg",
+   "author": "Emptywords",
+   "license": "CC BY-SA 4.0"
+  },
+  "bukres": {
+   "src": "img/dunya-sehirleri/bukres.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bucharest_University_Square_(cropped).jpg",
+   "author": "Madalin Pentelie",
+   "license": "CC0"
+  },
+  "sofya": {
+   "src": "img/dunya-sehirleri/sofya.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Royal_Palace_Sofia.jpg",
+   "author": "MrPanyGoff",
+   "license": "CC BY-SA 3.0"
+  },
+  "kiev": {
+   "src": "img/dunya-sehirleri/kiev.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8,_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
+   "author": "Larmarphoto",
+   "license": "CC BY-SA 4.0"
+  },
+  "riga": {
+   "src": "img/dunya-sehirleri/riga.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Riga_(33844464828).jpg",
+   "author": "Jorge Franganillo from Barcelona, Spain",
+   "license": "CC BY 2.0"
+  },
+  "tallinn": {
+   "src": "img/dunya-sehirleri/tallinn.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Raekoja_plats_at_night.jpg",
+   "author": "Jorge Franganillo",
+   "license": "CC BY 2.0"
+  },
+  "vilnius": {
+   "src": "img/dunya-sehirleri/vilnius.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vilnius_old_town_by_Augustas_Didzgalvis.jpg",
+   "author": "BigHead",
+   "license": "CC BY-SA 4.0"
+  },
+  "reykjavik": {
+   "src": "img/dunya-sehirleri/reykjavik.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Reykjav%C3%ADk,_view_from_Hallgr%C3%ADmskirkja_(2).jpg",
+   "author": "Olga Ernst",
+   "license": "CC BY-SA 4.0"
+  },
+  "marsilya": {
+   "src": "img/dunya-sehirleri/marsilya.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Notre_Dame_de_la_Garde.jpg",
+   "author": "Benh LIEU SONG",
+   "license": "CC BY-SA 3.0"
+  },
+  "lyon": {
+   "src": "img/dunya-sehirleri/lyon.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lyon-part-dieu-2023.jpg",
+   "author": "Aldg692VX",
+   "license": "CC BY-SA 4.0"
+  },
+  "hamburg": {
+   "src": "img/dunya-sehirleri/hamburg.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hamburg,_Landungsbr%C3%BCcken_--_2016_--_3131-7.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0"
+  },
+  "koln": {
+   "src": "img/dunya-sehirleri/koln.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kranh%C3%A4user_Cologne,_April_2018_-01.jpg",
+   "author": "Martin Falbisoner",
+   "license": "CC BY-SA 4.0"
+  },
+  "frankfurt": {
+   "src": "img/dunya-sehirleri/frankfurt.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main,_Central_business_district_(2024).jpg",
+   "author": "Dr. Thomas Liptak",
+   "license": "CC BY-SA 4.0"
+  },
+  "rotterdam": {
+   "src": "img/dunya-sehirleri/rotterdam.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:A_view_of_Rotterdam,_taken_from_the_roof_of_the_Maassilo,_Rotterdam,_The_Netherlands.jpg",
+   "author": "Rob Oo",
+   "license": "CC BY 2.0"
+  },
+  "montreal": {
+   "src": "img/dunya-sehirleri/montreal.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Montreal,_Quebec_skyline.jpg",
+   "author": "Quintin Soloviev",
+   "license": "CC BY 4.0"
+  },
+  "new-orleans": {
+   "src": "img/dunya-sehirleri/new-orleans.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:New_Orleans_from_the_Air_September_2019_-_Central_Business_District_Skyline_(cropped).jpg",
+   "author": "George Bannister",
+   "license": "CC BY 2.0"
+  },
+  "seattle": {
+   "src": "img/dunya-sehirleri/seattle.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Seattle_Center_as_night_falls.jpg",
+   "author": "Jeffery Hayes",
+   "license": "CC BY-SA 3.0"
+  },
+  "honolulu": {
+   "src": "img/dunya-sehirleri/honolulu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2022_Views_from_Diamond_Head_02.jpg",
+   "author": "Farragutful",
+   "license": "CC BY-SA 4.0"
+  },
+  "melbourne": {
+   "src": "img/dunya-sehirleri/melbourne.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Melbourne_skyline_sor.jpg",
+   "author": "Melbpal",
+   "license": "CC BY-SA 4.0"
+  },
+  "auckland": {
+   "src": "img/dunya-sehirleri/auckland.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Auckland_skyline_-_May_2024_(2).jpg",
+   "author": "elpinto007",
+   "license": "CC BY-SA 2.0"
+  },
+  "lima": {
+   "src": "img/dunya-sehirleri/lima.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_Catedral_Metropolitana_de_Lima_(cropped).jpg",
+   "author": "David Felipe Ruiz Hoyos",
+   "license": "CC BY-SA 4.0"
+  },
+  "santiago": {
+   "src": "img/dunya-sehirleri/santiago.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Palacio_de_La_Moneda_-_miguelreflex.jpg",
+   "author": "Miguel hernandez",
+   "license": "CC BY-SA 2.0"
+  },
+  "sao-paulo": {
+   "src": "img/dunya-sehirleri/sao-paulo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vista_a%C3%A9rea_de_la_Avenida_Paulista_de_S%C3%A3o_Paulo_02.jpg",
+   "author": "ProtoplasmaKid",
+   "license": "CC BY-SA 4.0"
+  },
+  "cancun": {
+   "src": "img/dunya-sehirleri/cancun.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cancun_Strand_Luftbild_(22143397586).jpg",
+   "author": "dronepicr",
+   "license": "CC BY 2.0"
+  },
+  "hanoi": {
+   "src": "img/dunya-sehirleri/hanoi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hanoi_skyline_with_Ba_Vi_Mountain.jpg",
+   "author": "Quangnlnhe182394",
+   "license": "CC0"
+  },
+  "ho-chi-minh": {
+   "src": "img/dunya-sehirleri/ho-chi-minh.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City,_City_Hall,_2020-01_CN-03.jpg",
+   "author": "Steffen Schmitz (more photos)",
+   "license": "CC BY-SA 4.0"
+  },
+  "manila": {
+   "src": "img/dunya-sehirleri/manila.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cityscape_of_Manila,_2025_(01).jpg",
+   "author": "Bahnfrend",
+   "license": "CC BY-SA 4.0"
+  },
+  "cakarta": {
+   "src": "img/dunya-sehirleri/cakarta.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bundaran_Hotel_Indonesia_(2025)_(cropped).jpg",
+   "author": "Medelam",
+   "license": "CC BY 4.0"
+  },
+  "taipei": {
+   "src": "img/dunya-sehirleri/taipei.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Taipei_Skyline_2022.06.29.jpg",
+   "author": "毛貓大少爺",
+   "license": "CC BY-SA 2.0"
+  },
+  "makao": {
+   "src": "img/dunya-sehirleri/makao.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Panorama_of_Macau_Peninsula2021.jpg",
+   "author": "Charlie fong",
+   "license": "CC BY-SA 4.0"
+  },
+  "sam": {
+   "src": "img/dunya-sehirleri/sam.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Damascus_Azem_Palace_reception_hall_(qa%27a)_5104.jpg",
+   "author": "Dosseman",
+   "license": "CC BY-SA 4.0"
+  },
+  "beyrut": {
+   "src": "img/dunya-sehirleri/beyrut.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Platinum_Tower_3_-_Beirut_-_Nabil_Gholam_Achitects.jpg",
+   "author": "Richardsaad75",
+   "license": "CC BY-SA 4.0"
+  },
+  "amman": {
+   "src": "img/dunya-sehirleri/amman.png",
+   "page": "https://commons.wikimedia.org/wiki/File:New_Abdali_2024.png",
+   "author": "Ramzik1999",
+   "license": "CC BY-SA 4.0"
+  },
+  "tahran": {
+   "src": "img/dunya-sehirleri/tahran.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:North_of_Tehran_Skyline_view.jpg",
+   "author": "Ninara from Helsinki, Finland",
+   "license": "CC BY-SA 3.0"
+  },
+  "isfahan": {
+   "src": "img/dunya-sehirleri/isfahan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Naghshe_jahan_01.jpg",
+   "author": "Pedram forouzanfar",
+   "license": "CC BY-SA 4.0"
+  },
+  "semerkant": {
+   "src": "img/dunya-sehirleri/semerkant.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:RegistanSquare_Samarkand.jpg",
+   "author": "Registan_-_Gusjer.jpg: Gustavo Jeronimo from Aranjuez, Spain derivative work: Mr",
+   "license": "CC BY 2.0"
+  },
+  "buhara": {
+   "src": "img/dunya-sehirleri/buhara.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kalon-Ensemble_Buchara.jpg",
+   "author": "Euyasik",
+   "license": "CC BY-SA 3.0"
+  },
+  "astana": {
+   "src": "img/dunya-sehirleri/astana.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Astana_Esil_view.jpg",
+   "author": "Dauren Nabijan",
+   "license": "CC0"
+  },
+  "mostar": {
+   "src": "img/dunya-sehirleri/mostar.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stari_Most_viewed_from_North.jpg",
+   "author": "Bernard Gagnon",
+   "license": "CC BY-SA 4.0"
+  },
+  "kotor": {
+   "src": "img/dunya-sehirleri/kotor.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20090719_Crkva_Gospa_od_Zdravlja_Kotor_Bay_Montenegro.jpg",
+   "author": "User:Ggia",
+   "license": "CC BY-SA 3.0"
+  },
+  "valletta": {
+   "src": "img/dunya-sehirleri/valletta.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:St_Sebastian_Curtain_(cropped).jpg",
+   "author": "Mandyy88",
+   "license": "CC BY-SA 4.0"
+  },
+  "luksemburg": {
+   "src": "img/dunya-sehirleri/luksemburg.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Luxembourg_City_Night_Wikimedia_Commons.jpg",
+   "author": "Benh LIEU SONG",
+   "license": "CC BY-SA 3.0"
+  },
+  "granada": {
+   "src": "img/dunya-sehirleri/granada.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Granada_(25987961022).jpg",
+   "author": "Brett Hodnett",
+   "license": "CC BY-SA 2.0"
+  },
+  "bergen": {
+   "src": "img/dunya-sehirleri/bergen.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bergen_panorama_at_night_-_panoramio_(1).jpg",
+   "author": "TomasEE",
+   "license": "CC BY 3.0"
+  },
+  "bali-denpasar": {
+   "src": "img/dunya-sehirleri/bali-denpasar.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Bajra_Sandhi_Monument_Denpasar_Bali_Indonesia.jpg",
+   "author": "trezy humanoiz from Denpasar, indonesia",
+   "license": "CC BY 2.0"
+  },
+  "hirosima": {
+   "src": "img/dunya-sehirleri/hirosima.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Atomic_Bomb_Dome_and_Motoyaso_River,_Hiroshima,_Northwest_view_20190417_1.jpg",
+   "author": "DXR",
+   "license": "CC BY-SA 4.0"
+  },
+  "kathmandu": {
+   "src": "img/dunya-sehirleri/kathmandu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kathmandu-Durbar_Square-06-Mahavishnu-Kuh-Vishnu-Pratapamalla-Jagannath-2007-gje.jpg",
+   "author": "Gerd Eichmann",
+   "license": "CC BY-SA 4.0"
+  },
+  "agra": {
+   "src": "img/dunya-sehirleri/agra.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Taj_Mahal,_Agra,_India.jpg",
+   "author": "Yann (talk)",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "turkiye-sehirleri": {
+  "istanbul": {
+   "src": "img/turkiye-sehirleri/istanbul.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Historical_peninsula_and_modern_skyline_of_Istanbul.jpg",
+   "author": "Hunanuk",
+   "license": "CC0"
+  },
+  "antalya": {
+   "src": "img/turkiye-sehirleri/antalya.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Falezlerden_Antalya_Konyaalt%C4%B1_Plaj%C4%B1na_do%C4%9Fru_bir_g%C3%B6r%C3%BCn%C3%BCm.jpg",
+   "author": "Esginmurat",
+   "license": "CC BY-SA 4.0"
+  },
+  "izmir": {
+   "src": "img/turkiye-sehirleri/izmir.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cumhuriyet_Square.jpg",
+   "author": "Michael ksk",
+   "license": "CC BY-SA 3.0"
+  },
+  "ankara": {
+   "src": "img/turkiye-sehirleri/ankara.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ankara_from_bus_station.jpg",
+   "author": "Boubacar Amadou Cisse",
+   "license": "CC BY-SA 4.0"
+  },
+  "mugla": {
+   "src": "img/turkiye-sehirleri/mugla.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mu%C4%9Fla_fortress_hill_5810.jpg",
+   "author": "Dosseman",
+   "license": "CC BY-SA 4.0"
+  },
+  "bursa": {
+   "src": "img/turkiye-sehirleri/bursa.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bursa_image.jpg",
+   "author": "Metuboy",
+   "license": "CC BY-SA 4.0"
+  },
+  "trabzon": {
+   "src": "img/turkiye-sehirleri/trabzon.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Trebisonda,_ex-chiesa_della_panagia_Chrysokephalos,_oggi_moschea_fatih,_esterno_01.jpg",
+   "author": "Francesco Bini",
+   "license": "CC BY-SA 4.0"
+  },
+  "eskisehir": {
+   "src": "img/turkiye-sehirleri/eskisehir.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sazova_Park_2.jpg",
+   "author": "BSRF",
+   "license": "CC BY-SA 4.0"
+  },
+  "nevsehir": {
+   "src": "img/turkiye-sehirleri/nevsehir.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nevsehirpanorama.jpg",
+   "author": "NuriCanY",
+   "license": "CC BY-SA 4.0"
+  },
+  "mardin": {
+   "src": "img/turkiye-sehirleri/mardin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mardin,_Mardin_Merkez-Mardin,_Turkey_-_panoramio_(1).jpg",
+   "author": "Ben Bender",
+   "license": "CC BY-SA 3.0"
+  },
+  "gaziantep": {
+   "src": "img/turkiye-sehirleri/gaziantep.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:AntepKale2_(cropped).jpg",
+   "author": "Klaus-Peter Simon",
+   "license": "CC BY-SA 3.0"
+  },
+  "rize": {
+   "src": "img/turkiye-sehirleri/rize.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Georgian_Laz_people_monument_in_Rize_(Modern_Day_Turkey).jpg",
+   "author": "Gaga.vaa",
+   "license": "CC BY-SA 4.0"
+  },
+  "canakkale": {
+   "src": "img/turkiye-sehirleri/canakkale.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Havadan_cnk.jpg",
+   "author": "Myamya",
+   "license": "Public domain"
+  },
+  "konya": {
+   "src": "img/turkiye-sehirleri/konya.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Konyaaltincarsi.jpg",
+   "author": "Konya Karatay Belediyesi",
+   "license": "CC BY 4.0"
+  },
+  "aydin": {
+   "src": "img/turkiye-sehirleri/aydin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:MonumentAyd%C4%B1n_(3).JPG",
+   "author": "CeeGee",
+   "license": "CC BY-SA 4.0"
+  },
+  "mersin": {
+   "src": "img/turkiye-sehirleri/mersin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mersin-tekneler.jpg",
+   "author": "Mersin Page",
+   "license": "CC BY-SA 3.0"
+  },
+  "adana": {
+   "src": "img/turkiye-sehirleri/adana.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Adana_Roman_Bridge_(Ta%C5%9Fk%C3%B6pr%C3%BC),_Turkey_(36694356272).jpg",
+   "author": "Carole Raddato from FRANKFURT, Germany",
+   "license": "CC BY-SA 2.0"
+  },
+  "sanliurfa": {
+   "src": "img/turkiye-sehirleri/sanliurfa.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mevlid-i_Halil_Mosque_19.jpg",
+   "author": "Bernard Gagnon",
+   "license": "CC BY-SA 3.0"
+  },
+  "edirne": {
+   "src": "img/turkiye-sehirleri/edirne.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Edirne_at_sunrise_21_52_30_274000.jpeg",
+   "author": "Robot8A",
+   "license": "CC BY-SA 4.0"
+  },
+  "bolu": {
+   "src": "img/turkiye-sehirleri/bolu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:TR_Bolu_asv2021-10_img23_Beyaz%C4%B1t_Mosque.jpg",
+   "author": "A.Savin",
+   "license": "FAL"
+  },
+  "denizli": {
+   "src": "img/turkiye-sehirleri/denizli.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pamukale_Turkey_2013_4.jpg",
+   "author": "Karelj",
+   "license": "CC BY-SA 3.0"
+  },
+  "hatay": {
+   "src": "img/turkiye-sehirleri/hatay.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Payas_Castle,_Hatay,_Turkey.jpg",
+   "author": "Zaviye Film",
+   "license": "CC BY-SA 4.0"
+  },
+  "kayseri": {
+   "src": "img/turkiye-sehirleri/kayseri.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mount_Erciyes_(Argaeus),_Turkey_(31870998063).jpg",
+   "author": "Carole Raddato from FRANKFURT, Germany",
+   "license": "CC BY-SA 2.0"
+  },
+  "samsun": {
+   "src": "img/turkiye-sehirleri/samsun.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Samsun_kolaj_(2018,_2).png",
+   "author": "Cobija",
+   "license": "CC BY-SA 4.0"
+  },
+  "van": {
+   "src": "img/turkiye-sehirleri/van.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ho%C5%9Fap_24_05_2010_Burg.jpg",
+   "author": "Volker Höhfeld",
+   "license": "CC BY-SA 4.0"
+  },
+  "erzurum": {
+   "src": "img/turkiye-sehirleri/erzurum.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Erzurum_Citadel_-_Erzurum_Kalesi_01.jpg",
+   "author": "Zeynel Cebeci",
+   "license": "CC BY-SA 4.0"
+  },
+  "kars": {
+   "src": "img/turkiye-sehirleri/kars.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Holy_Apostles_Church_of_Kars_001.jpg",
+   "author": "Ben Men Lyun",
+   "license": "CC BY-SA 4.0"
+  },
+  "artvin": {
+   "src": "img/turkiye-sehirleri/artvin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:A%C3%87%C3%9C_%C5%9Eehir_Yerle%C5%9Fkesi.jpg",
+   "author": "Cagriaksu25",
+   "license": "CC BY-SA 4.0"
+  },
+  "sinop": {
+   "src": "img/turkiye-sehirleri/sinop.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sinop_Overview_2009.JPG",
+   "author": "Bjørn Christian Tørrissen",
+   "license": "CC BY-SA 3.0"
+  },
+  "amasya": {
+   "src": "img/turkiye-sehirleri/amasya.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ye%C5%9Fil%C4%B1rmak2.jpg",
+   "author": "Ahmtzngn34",
+   "license": "CC BY-SA 4.0"
+  },
+  "safranbolu-karabuk": {
+   "src": "img/turkiye-sehirleri/safranbolu-karabuk.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Karab%C3%BCk_view_8028.jpg",
+   "author": "Dosseman",
+   "license": "CC BY-SA 4.0"
+  },
+  "kocaeli": {
+   "src": "img/turkiye-sehirleri/kocaeli.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Kocaeli_Sign_in_%C4%B0zmit_City_Center_01.06.2025_02.jpg",
+   "author": "Wiki leylek",
+   "license": "CC BY 4.0"
+  },
+  "sakarya": {
+   "src": "img/turkiye-sehirleri/sakarya.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:TR_Sakarya_asv2021-10_img20_Urban_Park.jpg",
+   "author": "A.Savin",
+   "license": "FAL"
+  },
+  "tekirdag": {
+   "src": "img/turkiye-sehirleri/tekirdag.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tekirda%C4%9F_Valilik.JPG",
+   "author": "Ollios",
+   "license": "CC BY-SA 3.0"
+  },
+  "balikesir": {
+   "src": "img/turkiye-sehirleri/balikesir.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bal%C4%B1kesirSaatKulesi.jpg",
+   "author": "Hustle77",
+   "license": "CC BY-SA 4.0"
+  },
+  "manisa": {
+   "src": "img/turkiye-sehirleri/manisa.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Manisa_Muradiye_Camii_Muradiye_Camii_side_to_southwest_6124.jpg",
+   "author": "Dosseman",
+   "license": "CC BY-SA 4.0"
+  },
+  "afyonkarahisar": {
+   "src": "img/turkiye-sehirleri/afyonkarahisar.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Burgberg_Afyonkarahisar_01.jpg",
+   "author": "Ingeborg Simon",
+   "license": "CC BY-SA 3.0"
+  },
+  "usak": {
+   "src": "img/turkiye-sehirleri/usak.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mendepazar%C4%B1.JPG",
+   "author": "The original uploader was Mesi64 at Turkish Wikipedia.",
+   "license": "CC BY-SA 3.0"
+  },
+  "kutahya": {
+   "src": "img/turkiye-sehirleri/kutahya.png",
+   "page": "https://commons.wikimedia.org/wiki/File:K%C3%BCtahya_ulucami.png",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain"
+  },
+  "isparta": {
+   "src": "img/turkiye-sehirleri/isparta.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:DaglardanIsparta.jpg",
+   "author": "Isparta at Turkish Wikipedia",
+   "license": "Public domain"
+  },
+  "burdur": {
+   "src": "img/turkiye-sehirleri/burdur.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Burdur_manzara_-_panoramio.jpg",
+   "author": "Nihat1988",
+   "license": "CC BY 3.0"
+  },
+  "diyarbakir": {
+   "src": "img/turkiye-sehirleri/diyarbakir.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Goletli_Park,_Diyarbakir.jpg",
+   "author": "Cemallamec",
+   "license": "CC BY-SA 4.0"
+  },
+  "malatya": {
+   "src": "img/turkiye-sehirleri/malatya.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Turgut_%C3%96zal_Tabiat_Park%C4%B1_G%C3%B6l.jpg",
+   "author": "L.Versoa",
+   "license": "CC BY-SA 4.0"
+  },
+  "elazig": {
+   "src": "img/turkiye-sehirleri/elazig.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Elaz%C4%B1%C4%9F_City_Center.jpg",
+   "author": "Taha Koçak",
+   "license": "CC BY 2.0"
+  },
+  "erzincan": {
+   "src": "img/turkiye-sehirleri/erzincan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Erzincanmerkezi.jpg",
+   "author": "Erzincann",
+   "license": "CC BY-SA 4.0"
+  },
+  "sivas": {
+   "src": "img/turkiye-sehirleri/sivas.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sivas_Cumhuriyet_Meydan%C4%B1_in_2011_8145.jpg",
+   "author": "Dosseman",
+   "license": "CC BY-SA 4.0"
+  },
+  "tokat": {
+   "src": "img/turkiye-sehirleri/tokat.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tokat_%C5%9Fehir_panoramas%C4%B1_2012.JPG",
+   "author": "Lubunya",
+   "license": "CC BY-SA 4.0"
+  },
+  "ordu": {
+   "src": "img/turkiye-sehirleri/ordu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ordu,_Turkey.JPG",
+   "author": "Ahmet Gürsakal",
+   "license": "CC BY-SA 3.0"
+  },
+  "giresun": {
+   "src": "img/turkiye-sehirleri/giresun.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Giresun_Kalesinden_Giresun-Do%C4%9Fu_Taraf%C4%B1.jpg",
+   "author": "Mkadioglu2020",
+   "license": "CC BY-SA 4.0"
+  },
+  "kastamonu": {
+   "src": "img/turkiye-sehirleri/kastamonu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kastamonu1.jpg",
+   "author": "Bertramz",
+   "license": "CC BY-SA 3.0"
+  },
+  "zonguldak": {
+   "src": "img/turkiye-sehirleri/zonguldak.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zonguldak_58.jpg",
+   "author": "İncelemeelemani",
+   "license": "CC BY-SA 4.0"
+  },
+  "bartin": {
+   "src": "img/turkiye-sehirleri/bartin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Visit_Amasra_Bart%C4%B1n_Turkey.jpg",
+   "author": "Rleneromero",
+   "license": "CC0"
+  },
+  "duzce": {
+   "src": "img/turkiye-sehirleri/duzce.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:645x344-1573480687396.jpg",
+   "author": "sabah gazetesi",
+   "license": "CC BY-SA 4.0"
+  },
+  "yalova": {
+   "src": "img/turkiye-sehirleri/yalova.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Umuttur_Yalova.JPG",
+   "author": "E-92",
+   "license": "CC BY-SA 4.0"
+  },
+  "bilecik": {
+   "src": "img/turkiye-sehirleri/bilecik.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bilecik.jpg",
+   "author": "Samet Berber",
+   "license": "CC BY-SA 4.0"
+  },
+  "kirklareli": {
+   "src": "img/turkiye-sehirleri/kirklareli.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:K%C4%B1rklareli_5195.jpg",
+   "author": "User:Darwinek",
+   "license": "CC BY-SA 3.0"
+  },
+  "aksaray": {
+   "src": "img/turkiye-sehirleri/aksaray.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:AksarayClockTower.jpg",
+   "author": "NuriCanY",
+   "license": "CC BY-SA 4.0"
+  },
+  "nigde": {
+   "src": "img/turkiye-sehirleri/nigde.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nigde_Kale_1228.jpg",
+   "author": "Dosseman",
+   "license": "CC BY-SA 4.0"
+  },
+  "kirsehir": {
+   "src": "img/turkiye-sehirleri/kirsehir.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kentpark_2.jpg",
+   "author": "Tevfik Teker",
+   "license": "CC BY-SA 4.0"
+  },
+  "yozgat": {
+   "src": "img/turkiye-sehirleri/yozgat.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ormanc%C4%B1lar%C4%B1n_Emekleri_Burada_-_panoramio.jpg",
+   "author": "AHMET AKGÜL",
+   "license": "CC BY 3.0"
+  },
+  "corum": {
+   "src": "img/turkiye-sehirleri/corum.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:CorumMuseum1.jpg",
+   "author": "Klaus-Peter Simon",
+   "license": "CC BY-SA 3.0"
+  },
+  "kahramanmaras": {
+   "src": "img/turkiye-sehirleri/kahramanmaras.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kahramanmara%C5%9F_city_center.jpg",
+   "author": "Myrat",
+   "license": "CC BY-SA 4.0"
+  },
+  "osmaniye": {
+   "src": "img/turkiye-sehirleri/osmaniye.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Osmaniye_01.jpg",
+   "author": "Original uploader was Alp911 (ALPASLAN KISAOGLU) at tr.wikipedia",
+   "license": "Public domain"
+  },
+  "adiyaman": {
+   "src": "img/turkiye-sehirleri/adiyaman.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:AdiyamanView.jpg",
+   "author": "Vav",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "tarihi-yerler": {
+  "ayasofya": {
+   "src": "img/tarihi-yerler/ayasofya.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_(228968325).jpeg",
+   "author": "Adli Wahid",
+   "license": "CC BY-SA 3.0"
+  },
+  "eyfel-kulesi": {
+   "src": "img/tarihi-yerler/eyfel-kulesi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons_(cropped).jpg",
+   "author": "Benh LIEU SONG",
+   "license": "Public domain"
+  },
+  "kolezyum": {
+   "src": "img/tarihi-yerler/kolezyum.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg",
+   "author": "FeaturedPics",
+   "license": "CC BY-SA 4.0"
+  },
+  "kapadokya": {
+   "src": "img/tarihi-yerler/kapadokya.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cappadocia_balloon_trip,_Ortahisar_Castle_(11893715185).jpg",
+   "author": "Arian Zwegers from Brussels, Belgium",
+   "license": "CC BY 2.0"
+  },
+  "cin-seddi": {
+   "src": "img/tarihi-yerler/cin-seddi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Great_Wall_of_China_at_Jinshanling-edit.jpg",
+   "author": "Severin.stalder",
+   "license": "CC BY-SA 3.0"
+  },
+  "tac-mahal": {
+   "src": "img/tarihi-yerler/tac-mahal.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_(Edited).jpeg",
+   "author": "Yann; edited by Jim Carter",
+   "license": "CC BY-SA 4.0"
+  },
+  "giza-piramitleri": {
+   "src": "img/tarihi-yerler/giza-piramitleri.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pyramids_of_the_Giza_Necropolis.jpg",
+   "author": "KennyOMG",
+   "license": "CC BY-SA 4.0"
+  },
+  "machu-picchu": {
+   "src": "img/tarihi-yerler/machu-picchu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_2023_(012).jpg",
+   "author": "Draceane",
+   "license": "CC BY-SA 4.0"
+  },
+  "pamukkale": {
+   "src": "img/tarihi-yerler/pamukkale.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pamukkale,_Denizli_2026_68.jpg",
+   "author": "Biologg",
+   "license": "CC BY-SA 4.0"
+  },
+  "petra": {
+   "src": "img/tarihi-yerler/petra.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Al_Deir_Petra.JPG",
+   "author": "Azurfrog",
+   "license": "CC BY-SA 3.0"
+  },
+  "kurtarici-isa-heykeli": {
+   "src": "img/tarihi-yerler/kurtarici-isa-heykeli.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Christ_the_Redeemer_-_Cristo_Redentor.jpg",
+   "author": "Arne Müseler",
+   "license": "CC BY-SA 3.0 de"
+  },
+  "sultanahmet-camii": {
+   "src": "img/tarihi-yerler/sultanahmet-camii.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Istanbul_(34223582516)_(cropped).jpg",
+   "author": "Pedro Szekely from Los Angeles, USA",
+   "license": "CC BY-SA 2.0"
+  },
+  "ozgurluk-heykeli": {
+   "src": "img/tarihi-yerler/ozgurluk-heykeli.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Statue_of_Liberty_7.jpg",
+   "author": "Elcobbola",
+   "license": "Public domain"
+  },
+  "big-ben": {
+   "src": "img/tarihi-yerler/big-ben.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Elizabeth_Tower_and_the_north_front_of_the_Palace_of_Westminster,_London.jpg",
+   "author": "Christian David",
+   "license": "CC BY-SA 4.0"
+  },
+  "efes": {
+   "src": "img/tarihi-yerler/efes.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ephesus_Celsus_Library_Fa%C3%A7ade.jpg",
+   "author": "Benh LIEU SONG",
+   "license": "CC BY-SA 3.0"
+  },
+  "chichen-itza": {
+   "src": "img/tarihi-yerler/chichen-itza.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chichen_Itza_3.jpg",
+   "author": "Daniel Schwen",
+   "license": "CC BY-SA 4.0"
+  },
+  "gobeklitepe": {
+   "src": "img/tarihi-yerler/gobeklitepe.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:G%C3%B6bekli_Tepe,_Urfa.jpg",
+   "author": "Teomancimit",
+   "license": "CC BY-SA 3.0"
+  },
+  "akropolis": {
+   "src": "img/tarihi-yerler/akropolis.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg",
+   "author": "Giles Laurent",
+   "license": "CC BY-SA 4.0"
+  },
+  "sagrada-familia": {
+   "src": "img/tarihi-yerler/sagrada-familia.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fachada_de_la_Sagrada_Familia_-_2026_-_a.jpg",
+   "author": "ProtoplasmaKid",
+   "license": "CC BY 4.0"
+  },
+  "pisa-kulesi": {
+   "src": "img/tarihi-yerler/pisa-kulesi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Italy_-_Pisa_-_Leaning_Tower.jpg",
+   "author": "Arne Müseler",
+   "license": "CC BY-SA 3.0 de"
+  },
+  "topkapi-sarayi": {
+   "src": "img/tarihi-yerler/topkapi-sarayi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Topkap%C4%B1_-_01.jpg",
+   "author": "Carlos Delgado",
+   "license": "CC BY-SA 3.0"
+  },
+  "galata-kulesi": {
+   "src": "img/tarihi-yerler/galata-kulesi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Istanbul_asv2020-02_img48_Galata_Tower.jpg",
+   "author": "A.Savin",
+   "license": "FAL"
+  },
+  "nemrut-dagi": {
+   "src": "img/tarihi-yerler/nemrut-dagi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mount_Nemrut_-_East_Terrace_(4961323529).jpg",
+   "author": "Klearchos Kapoutsis from Santorini, Greece",
+   "license": "CC BY 2.0"
+  },
+  "neuschwanstein-satosu": {
+   "src": "img/tarihi-yerler/neuschwanstein-satosu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Schloss_Neuschwanstein_(45_mm).jpg",
+   "author": "AuHaidhausen",
+   "license": "CC BY 4.0"
+  },
+  "louvre": {
+   "src": "img/tarihi-yerler/louvre.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Louvre_Museum_Wikimedia_Commons.jpg",
+   "author": "Benh LIEU SONG (Flickr)",
+   "license": "CC BY-SA 3.0"
+  },
+  "versay-sarayi": {
+   "src": "img/tarihi-yerler/versay-sarayi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Versailles_Palace_(FRA)_%E2%80%93_Equestrian_Olympic_Venue.jpg",
+   "author": "ToucanWings",
+   "license": "CC BY-SA 3.0"
+  },
+  "burj-khalifa": {
+   "src": "img/tarihi-yerler/burj-khalifa.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Burj_Khalifa_(worlds_tallest_building)_and_the_Dubai_skyline_(25781049892).jpg",
+   "author": "imran shahabuddin",
+   "license": "CC BY 2.0"
+  },
+  "sidney-opera-binasi": {
+   "src": "img/tarihi-yerler/sidney-opera-binasi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sydney_opera_house_side_view.jpg",
+   "author": "Mfield, Matthew Field, http://www.photography.mattfield.com",
+   "license": "CC BY-SA 3.0"
+  },
+  "golden-gate-koprusu": {
+   "src": "img/tarihi-yerler/golden-gate-koprusu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_as_seen_from_Battery_East.jpg",
+   "author": "Frank Schulenburg",
+   "license": "CC BY-SA 4.0"
+  },
+  "stonehenge": {
+   "src": "img/tarihi-yerler/stonehenge.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stonehenge2007_07_30.jpg",
+   "author": "garethwiscombe",
+   "license": "CC BY 2.0"
+  },
+  "angkor-wat": {
+   "src": "img/tarihi-yerler/angkor-wat.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Angkor_Wat.jpg",
+   "author": "Bjørn Christian Tørrissen",
+   "license": "CC BY-SA 4.0"
+  },
+  "kiz-kulesi": {
+   "src": "img/tarihi-yerler/kiz-kulesi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Istanbul_K%C4%B1z_Kulesi_(54511155871)_(cropped).jpg",
+   "author": "Jorge Franganillo",
+   "license": "CC BY 2.0"
+  },
+  "sumela-manastiri": {
+   "src": "img/tarihi-yerler/sumela-manastiri.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sumela_From_Across_Valley.JPG",
+   "author": "Bjørn Christian Tørrissen",
+   "license": "CC BY-SA 3.0"
+  },
+  "ani-harabeleri": {
+   "src": "img/tarihi-yerler/ani-harabeleri.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ani_Harabeleri_2.jpg",
+   "author": "Engin Tavlı",
+   "license": "CC BY-SA 4.0"
+  },
+  "truva": {
+   "src": "img/tarihi-yerler/truva.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Walls_of_Troy_(2).jpg",
+   "author": "CherryX",
+   "license": "CC BY-SA 3.0"
+  },
+  "aspendos": {
+   "src": "img/tarihi-yerler/aspendos.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aspendos_Basilica_4728.jpg",
+   "author": "Dosseman",
+   "license": "CC BY-SA 4.0"
+  },
+  "safranbolu": {
+   "src": "img/tarihi-yerler/safranbolu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20180107_Safranbolu_1945_(39101010504).jpg",
+   "author": "Ray Swi-hymn",
+   "license": "CC BY-SA 2.0"
+  },
+  "dolmabahce-sarayi": {
+   "src": "img/tarihi-yerler/dolmabahce-sarayi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dolmabahce_Istanbul_Turkey.jpg",
+   "author": "flowcomm",
+   "license": "CC BY 2.0"
+  },
+  "suleymaniye-camii": {
+   "src": "img/tarihi-yerler/suleymaniye-camii.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:S%C3%BCleymaniyeMosqueIstanbul_(cropped).jpg",
+   "author": "Hunanuk",
+   "license": "CC0"
+  },
+  "yerebatan-sarnici": {
+   "src": "img/tarihi-yerler/yerebatan-sarnici.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cisterna_Bas%C3%ADlica,_Estambul,_Turqu%C3%ADa,_2024-09-28,_DD_58-60_HDR.jpg",
+   "author": "Diego Delso",
+   "license": "CC BY-SA 4.0"
+  },
+  "anitkabir": {
+   "src": "img/tarihi-yerler/anitkabir.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ataturk%27s_Mausoleum_(6225341313).jpg",
+   "author": "William Neuheisel from DC, US",
+   "license": "CC BY 2.0"
+  },
+  "selimiye-camii": {
+   "src": "img/tarihi-yerler/selimiye-camii.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Selimiye_Mosque_(15051985908)_(cropped).jpg",
+   "author": "rob Stoeltje from loenen, netherlands",
+   "license": "CC BY 2.0"
+  },
+  "bergama": {
+   "src": "img/tarihi-yerler/bergama.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Acropolis_-_Bergama_(Pergamon)_-_Turkey_-_10_(5747249729).jpg",
+   "author": "Adam Jones from Kelowna, BC, Canada",
+   "license": "CC BY-SA 2.0"
+  },
+  "hierapolis": {
+   "src": "img/tarihi-yerler/hierapolis.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hierapolis_01.jpg",
+   "author": "Bernard Gagnon",
+   "license": "CC BY-SA 3.0"
+  },
+  "ishak-pasa-sarayi": {
+   "src": "img/tarihi-yerler/ishak-pasa-sarayi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C4%B0shakpasa_Saray%C4%B1.jpg",
+   "author": "Volcanicaa",
+   "license": "CC BY-SA 4.0"
+  },
+  "mevlana-muzesi": {
+   "src": "img/tarihi-yerler/mevlana-muzesi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Maulana_Jelaledin_Muhammad_Rumi_in_konya.jpg",
+   "author": "Emad Nemati",
+   "license": "CC BY-SA 4.0"
+  },
+  "oludeniz": {
+   "src": "img/tarihi-yerler/oludeniz.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paragliding_view_oludeniz_-_panoramio_(2).jpg",
+   "author": "Andrzej Szkopiński",
+   "license": "CC BY 3.0"
+  },
+  "uzungol": {
+   "src": "img/tarihi-yerler/uzungol.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Uzung%C3%B6l,_Trabzon.jpg",
+   "author": "Ozbakanelwan",
+   "license": "CC BY-SA 4.0"
+  },
+  "agri-dagi": {
+   "src": "img/tarihi-yerler/agri-dagi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mount_Ararat_and_the_Yerevan_skyline_in_spring_(50mm).jpg",
+   "author": "Սէրուժ Ուրիշեան (Serouj Ourishian)",
+   "license": "CC BY 4.0"
+  },
+  "mont-saint-michel": {
+   "src": "img/tarihi-yerler/mont-saint-michel.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mont-Saint-Michel_vu_du_ciel.jpg",
+   "author": "Amaustan",
+   "license": "CC BY-SA 4.0"
+  },
+  "zafer-taki": {
+   "src": "img/tarihi-yerler/zafer-taki.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Arc_de_Triomphe_-_Ao%C3%BBt_2026.jpg",
+   "author": "ZeusUpsistos",
+   "license": "CC BY-SA 4.0"
+  },
+  "notre-dame": {
+   "src": "img/tarihi-yerler/notre-dame.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Paris,_4_October_2017.jpg",
+   "author": "Ali Sabbagh",
+   "license": "CC0"
+  },
+  "tower-koprusu": {
+   "src": "img/tarihi-yerler/tower-koprusu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_at_Dawn.jpg",
+   "author": "Fuzzypiggy",
+   "license": "CC BY-SA 3.0"
+  },
+  "buckingham-sarayi": {
+   "src": "img/tarihi-yerler/buckingham-sarayi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Buckingham_Palace_London_Morning_2020_01_(cropped).jpg",
+   "author": "Julian Herzog (Website)",
+   "license": "CC BY 4.0"
+  },
+  "trevi-cesmesi": {
+   "src": "img/tarihi-yerler/trevi-cesmesi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Trevi_Fountain_-_Roma.jpg",
+   "author": "NikonZ7II",
+   "license": "CC BY-SA 4.0"
+  },
+  "aziz-petrus-bazilikasi": {
+   "src": "img/tarihi-yerler/aziz-petrus-bazilikasi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg",
+   "author": "Alvesgaspar",
+   "license": "CC BY-SA 4.0"
+  },
+  "elhamra-sarayi": {
+   "src": "img/tarihi-yerler/elhamra-sarayi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Granada_-_View_from_Mirador_de_San_Nicol%C3%A1s_-_02.jpg",
+   "author": "Diego Delso",
+   "license": "CC BY-SA 4.0"
+  },
+  "borobudur": {
+   "src": "img/tarihi-yerler/borobudur.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pradaksina.jpg",
+   "author": "Heri nugroho",
+   "license": "CC BY-SA 4.0"
+  },
+  "yasak-sehir": {
+   "src": "img/tarihi-yerler/yasak-sehir.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Forbidden_City_-_View_from_Coal_Hill.jpg",
+   "author": "Pixelflake",
+   "license": "CC BY-SA 3.0"
+  },
+  "terracotta-ordusu": {
+   "src": "img/tarihi-yerler/terracotta-ordusu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:51714-Terracota-Army.jpg",
+   "author": "xiquinhosilva",
+   "license": "CC BY 2.0"
+  },
+  "fuji-dagi": {
+   "src": "img/tarihi-yerler/fuji-dagi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg",
+   "author": "Suicasmo",
+   "license": "CC BY-SA 4.0"
+  },
+  "empire-state-binasi": {
+   "src": "img/tarihi-yerler/empire-state-binasi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Empire_State_Building_(aerial_view).jpg",
+   "author": "Sam Valadi",
+   "license": "Public domain"
+  },
+  "kremlin": {
+   "src": "img/tarihi-yerler/kremlin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Moscow_Kremlin_(8281675670).jpg",
+   "author": "Pavel Kazachkov from Moscow, Russia",
+   "license": "CC BY 2.0"
+  },
+  "aziz-basil-katedrali": {
+   "src": "img/tarihi-yerler/aziz-basil-katedrali.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Saint_Basil%27s_Cathedral_in_Moscow.jpg",
+   "author": "Tsy1980",
+   "license": "CC BY-SA 4.0"
+  },
+  "brandenburg-kapisi": {
+   "src": "img/tarihi-yerler/brandenburg-kapisi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_abends.jpg",
+   "author": "Thomas Wolf, www.foto-tw.de",
+   "license": "CC BY-SA 3.0"
+  },
+  "karl-koprusu": {
+   "src": "img/tarihi-yerler/karl-koprusu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Prague_07-2016_view_from_Lesser_Town_Tower_of_Charles_Bridge_img3.jpg",
+   "author": "A.Savin",
+   "license": "FAL"
+  },
+  "niagara-selalesi": {
+   "src": "img/tarihi-yerler/niagara-selalesi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:3Falls_Niagara.jpg",
+   "author": "Saffron Blaze",
+   "license": "CC BY-SA 3.0"
+  },
+  "buyuk-kanyon": {
+   "src": "img/tarihi-yerler/buyuk-kanyon.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Canyon_River_Tree_(165872763).jpeg",
+   "author": "Lennart Sikkema",
+   "license": "CC BY 3.0"
+  },
+  "victoria-selalesi": {
+   "src": "img/tarihi-yerler/victoria-selalesi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cataratas_Victoria,_Zambia-Zimbabue,_2018-07-27,_DD_04.jpg",
+   "author": "Diego Delso",
+   "license": "CC BY-SA 4.0"
+  },
+  "iguazu-selaleleri": {
+   "src": "img/tarihi-yerler/iguazu-selaleleri.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_Foz_de_Igua%C3%A7u_26_Nov_2005.jpg",
+   "author": "Mariordo (Mario Roberto Durán Ortiz)",
+   "license": "CC BY-SA 4.0"
+  },
+  "ha-long-korfezi": {
+   "src": "img/tarihi-yerler/ha-long-korfezi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ha_Long_Bay_in_2019.jpg",
+   "author": "Taewangkorea",
+   "license": "CC BY-SA 4.0"
+  },
+  "santorini": {
+   "src": "img/tarihi-yerler/santorini.png",
+   "page": "https://commons.wikimedia.org/wiki/File:2011_Dimos_Thiras.png",
+   "author": "Pitichinaccio",
+   "license": "CC BY 3.0"
+  },
+  "bora-bora": {
+   "src": "img/tarihi-yerler/bora-bora.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bora_Bora_ISS006.jpg",
+   "author": "NASA Johnson Space Center",
+   "license": "Public domain"
+  },
+  "everest": {
+   "src": "img/tarihi-yerler/everest.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mt._Everest_from_Gokyo_Ri_November_5,_2012.jpg",
+   "author": "Rdevany",
+   "license": "CC BY-SA 3.0"
+  },
+  "matterhorn": {
+   "src": "img/tarihi-yerler/matterhorn.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Matterhorn_from_Domh%C3%BCtte_-_2.jpg",
+   "author": "Photo: chil, on Camptocamp.org Derivative work:Zacharie Grossen",
+   "license": "CC BY-SA 3.0"
+  },
+  "uluru": {
+   "src": "img/tarihi-yerler/uluru.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ULURU.jpg",
+   "author": "Ek2030372672",
+   "license": "CC BY-SA 4.0"
+  },
+  "buyuk-set-resifi": {
+   "src": "img/tarihi-yerler/buyuk-set-resifi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ISS-45_StoryOfWater,_Great_Barrier_Reef,_Australia.jpg",
+   "author": "NASA/Kjell Lindgren",
+   "license": "Public domain"
+  },
+  "ebu-simbel": {
+   "src": "img/tarihi-yerler/ebu-simbel.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ramsis,_Aswan_Governorate,_Egypt_-_panoramio.jpg",
+   "author": "youssef_alam",
+   "license": "CC BY 3.0"
+  },
+  "karnak-tapinagi": {
+   "src": "img/tarihi-yerler/karnak-tapinagi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Temple_de_Louxor_68.jpg",
+   "author": "René Hourdry",
+   "license": "CC BY-SA 4.0"
+  },
+  "sfenks": {
+   "src": "img/tarihi-yerler/sfenks.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sphinx_with_the_third_pyramid.jpg",
+   "author": "Hesham Ebaid",
+   "license": "CC0"
+  },
+  "pompeii": {
+   "src": "img/tarihi-yerler/pompeii.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Pompeii_and_Mount_Vesuvius_(view_from_the_southeast).jpg",
+   "author": "Carsten Steger",
+   "license": "CC BY-SA 4.0"
+  },
+  "venedik-kanallari": {
+   "src": "img/tarihi-yerler/venedik-kanallari.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:View_of_the_Grand_Canal_from_Rialto_to_Ca%27Foscari.jpg",
+   "author": "Didier Descouens",
+   "license": "CC BY-SA 4.0"
+  },
+  "duomo": {
+   "src": "img/tarihi-yerler/duomo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Milan_Cathedral_from_Piazza_del_Duomo.jpg",
+   "author": "Jiuguang Wang",
+   "license": "CC BY-SA 3.0"
+  },
+  "floransa-katedrali": {
+   "src": "img/tarihi-yerler/floransa-katedrali.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cattedrale_di_Santa_Maria_del_Fiore_%E2%80%93_Il_Duomo_di_Firenze.jpg",
+   "author": "Gary Campbell-Hall",
+   "license": "CC BY 2.0"
+  },
+  "koln-katedrali": {
+   "src": "img/tarihi-yerler/koln-katedrali.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Dom_-_Westfassade_2022_ohne_Ger%C3%BCst-0968_b.jpg",
+   "author": "Raimond Spekking",
+   "license": "CC BY-SA 4.0"
+  },
+  "westminster-abbey": {
+   "src": "img/tarihi-yerler/westminster-abbey.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Westminster_Abbey,_Westminster.jpg",
+   "author": "Antiquary",
+   "license": "CC BY 4.0"
+  },
+  "edinburgh-satosu": {
+   "src": "img/tarihi-yerler/edinburgh-satosu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Edinburgh_Castle_from_Esplanade_20211019.jpg",
+   "author": "Daniel Kraft",
+   "license": "CC BY-SA 3.0"
+  },
+  "meteora": {
+   "src": "img/tarihi-yerler/meteora.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Meteora%27s_monastery_2.jpg",
+   "author": "Stathis floros",
+   "license": "CC BY-SA 4.0"
+  },
+  "dubrovnik-surlari": {
+   "src": "img/tarihi-yerler/dubrovnik-surlari.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dubrovnik_s_24.jpg",
+   "author": "Miroslav.vajdic",
+   "license": "CC BY-SA 4.0"
+  },
+  "plitvice-golleri": {
+   "src": "img/tarihi-yerler/plitvice-golleri.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:View_in_Plitvice_Lakes_National_Park.jpg",
+   "author": "Zysko serhii",
+   "license": "CC BY-SA 4.0"
+  },
+  "hallstatt": {
+   "src": "img/tarihi-yerler/hallstatt.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hallstatt_-_Zentrum_.JPG",
+   "author": "C.Stadler/Bwag",
+   "license": "CC BY-SA 4.0"
+  },
+  "schonbrunn-sarayi": {
+   "src": "img/tarihi-yerler/schonbrunn-sarayi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wien_-_Schloss_Sch%C3%B6nbrunn.JPG",
+   "author": "C.Stadler/Bwag",
+   "license": "CC BY-SA 4.0"
+  },
+  "peterhof": {
+   "src": "img/tarihi-yerler/peterhof.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Peterhof_Palace,_Saint_Petersburg,_Russia_(44408938295).jpg",
+   "author": "Ninara from Helsinki, Finland",
+   "license": "CC BY 2.0"
+  },
+  "kizil-meydan": {
+   "src": "img/tarihi-yerler/kizil-meydan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kremlin_and_Red_Square.1.jpg",
+   "author": "mos.ru",
+   "license": "CC BY 4.0"
+  },
+  "mescid-i-aksa": {
+   "src": "img/tarihi-yerler/mescid-i-aksa.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jerusalem-2013-Temple_Mount-Al-Aqsa_Mosque_(NE_exposure).jpg",
+   "author": "Godot13",
+   "license": "CC BY-SA 4.0"
+  },
+  "kabe": {
+   "src": "img/tarihi-yerler/kabe.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Ka%27ba,_Great_Mosque_of_Mecca,_Saudi_Arabia_(4).jpg",
+   "author": "Richard Mortel",
+   "license": "CC BY 2.0"
+  },
+  "registan": {
+   "src": "img/tarihi-yerler/registan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:RegistanSquare_Samarkand.jpg",
+   "author": "Registan_-_Gusjer.jpg: Gustavo Jeronimo from Aranjuez, Spain derivative work: Mr",
+   "license": "CC BY 2.0"
+  },
+  "persepolis": {
+   "src": "img/tarihi-yerler/persepolis.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2018-09-21_Iran,_Persepolis,_Tachara_(from_the_southeast).jpg",
+   "author": "Laurens R. Krol",
+   "license": "CC BY 4.0"
+  },
+  "naks-i-cihan-meydani": {
+   "src": "img/tarihi-yerler/naks-i-cihan-meydani.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Naqsh-i_Jahan_Square,_Jan._2018.jpg",
+   "author": "احمد جمالی مقدم",
+   "license": "CC BY-SA 4.0"
+  },
+  "altin-tapinak": {
+   "src": "img/tarihi-yerler/altin-tapinak.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Golden_Temple_of_Amrithsar_7.jpg",
+   "author": "Shagil Kannur",
+   "license": "CC BY-SA 4.0"
+  },
+  "potala-sarayi": {
+   "src": "img/tarihi-yerler/potala-sarayi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Potala.jpg",
+   "author": "Ondřej Žváček",
+   "license": "CC BY 2.5"
+  },
+  "kinkaku-ji": {
+   "src": "img/tarihi-yerler/kinkaku-ji.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Golden_Pavilion_Kinkaku-ji_water_mirror_2024.jpg",
+   "author": "Nacaru",
+   "license": "CC BY-SA 4.0"
+  },
+  "fushimi-inari": {
+   "src": "img/tarihi-yerler/fushimi-inari.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine,_Kyoto,_Japan.jpg",
+   "author": "Basile Morin",
+   "license": "CC BY-SA 4.0"
+  },
+  "marina-bay-sands": {
+   "src": "img/tarihi-yerler/marina-bay-sands.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marina_Bay_Sands_(I).jpg",
+   "author": "This Photo was taken by Supanut Arunoprayote. Feel free to use any of my images,",
+   "license": "CC BY 4.0"
+  },
+  "petronas-kuleleri": {
+   "src": "img/tarihi-yerler/petronas-kuleleri.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kuala_Lumpur_-_panoramio_(18).jpg",
+   "author": "AwOiSoAk KaOsIoWa",
+   "license": "CC BY-SA 3.0"
+  },
+  "paskalya-adasi-heykelleri": {
+   "src": "img/tarihi-yerler/paskalya-adasi-heykelleri.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:AhuTongariki.JPG",
+   "author": "Ian Sewell",
+   "license": "CC BY 2.5"
+  },
+  "salar-de-uyuni": {
+   "src": "img/tarihi-yerler/salar-de-uyuni.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Salar_Uyuni_au01.jpg",
+   "author": "Anouchka Unel",
+   "license": "FAL"
+  },
+  "galapagos": {
+   "src": "img/tarihi-yerler/galapagos.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lobo_marino_(Zalophus_californianus_wollebaeki),_Punta_Pitt,_isla_de_San_Crist%C3%B3bal,_islas_Gal%C3%A1pagos,_Ecuador,_2015-07-24,_DD_11.JPG",
+   "author": "Diego Delso",
+   "license": "CC BY-SA 4.0"
+  },
+  "yellowstone": {
+   "src": "img/tarihi-yerler/yellowstone.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_of_the_Yellowstone_Lower_Falls_(95819p).jpg",
+   "author": "Rhododendrites",
+   "license": "CC BY-SA 4.0"
+  },
+  "times-meydani": {
+   "src": "img/tarihi-yerler/times-meydani.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:New_york_times_square-terabass.jpg",
+   "author": "Terabass",
+   "license": "CC BY-SA 3.0"
+  },
+  "hollywood-yazisi": {
+   "src": "img/tarihi-yerler/hollywood-yazisi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hollywood_sign_(8485145044).jpg",
+   "author": "Gnaphron",
+   "license": "CC BY-SA 2.0"
+  },
+  "beyaz-saray": {
+   "src": "img/tarihi-yerler/beyaz-saray.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:White_House_north_and_south_sides.jpg",
+   "author": "(top)Cezary p(bottom)MattWade",
+   "license": "CC BY-SA 4.0"
+  },
+  "kapalicarsi": {
+   "src": "img/tarihi-yerler/kapalicarsi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Istanbul_asv2021-11_img41_Grand_Bazaar.jpg",
+   "author": "A.Savin",
+   "license": "FAL"
+  },
+  "rumeli-hisari": {
+   "src": "img/tarihi-yerler/rumeli-hisari.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Istanbul,_Turkey_-_53686764072.jpg",
+   "author": "flowcomm",
+   "license": "CC BY 2.0"
+  },
+  "kral-kaya-mezarlari": {
+   "src": "img/tarihi-yerler/kral-kaya-mezarlari.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:DALYAN-KAUNOS_-_panoramio.jpg",
+   "author": "HALUK COMERTEL",
+   "license": "CC BY 3.0"
+  },
+  "myra": {
+   "src": "img/tarihi-yerler/myra.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Myra_theatre.jpg",
+   "author": "Ingo Mehling",
+   "license": "CC BY-SA 3.0"
+  },
+  "olimpos": {
+   "src": "img/tarihi-yerler/olimpos.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_View_of_Olympus_(Lycia)_from_the_west.jpg",
+   "author": "Seckinevcim",
+   "license": "CC BY-SA 4.0"
+  },
+  "afrodisias": {
+   "src": "img/tarihi-yerler/afrodisias.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Temple_of_Aphrodite,_built_in_the_Ionic_order_in_stages_during_the_Roman_period_(from_1st_century_BC_to_2nd_century_AD)_and_later_converted_into_a_Christian_basilica,_Aphrodisias,_Caria,_Turkey_(20300922019).jpg",
+   "author": "Carole Raddato from FRANKFURT, Germany",
+   "license": "CC BY-SA 2.0"
+  },
+  "hasankeyf": {
+   "src": "img/tarihi-yerler/hasankeyf.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hasankeyf_Castle.jpg",
+   "author": "Omer Unlu",
+   "license": "CC BY 2.0"
+  },
+  "harran": {
+   "src": "img/tarihi-yerler/harran.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Harran_2015.jpg",
+   "author": "Hamdigumus",
+   "license": "CC0"
+  },
+  "catalhoyuk": {
+   "src": "img/tarihi-yerler/catalhoyuk.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C3%87atalh%C3%B6y%C3%BCk,_7400_BC,_Konya,_Turkey_-_UNESCO_World_Heritage_Site,_08.jpg",
+   "author": "Murat Özsoy 1958",
+   "license": "CC BY-SA 4.0"
+  },
+  "hattusa": {
+   "src": "img/tarihi-yerler/hattusa.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lion_Gate,_Hattusa_13_(cropped).jpg",
+   "author": "Carole Raddato from FRANKFURT, Germany",
+   "license": "CC BY-SA 2.0"
+  },
+  "divrigi-ulu-camii": {
+   "src": "img/tarihi-yerler/divrigi-ulu-camii.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Divrigi_Darussifa.JPG",
+   "author": "Mxcil",
+   "license": "CC BY-SA 3.0"
+  },
+  "ihlara-vadisi": {
+   "src": "img/tarihi-yerler/ihlara-vadisi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ihlara_Valley_-_panoramio_(31).jpg",
+   "author": "Tevfik Teker",
+   "license": "CC BY 3.0"
+  },
+  "salda-golu": {
+   "src": "img/tarihi-yerler/salda-golu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lake_Salda_in_June_2020.jpg",
+   "author": "NASA Earth Observatory",
+   "license": "Public domain"
+  },
+  "akdamar-adasi": {
+   "src": "img/tarihi-yerler/akdamar-adasi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Akdamar_Island_From_Near_Gevas.JPG",
+   "author": "Bjørn Christian Tørrissen",
+   "license": "CC BY-SA 3.0"
+  },
+  "urgup-peribacalari": {
+   "src": "img/tarihi-yerler/urgup-peribacalari.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:USA_10654_Bryce_Canyon_Luca_Galuzzi_2007.jpg",
+   "author": "Luca Galuzzi (Lucag)",
+   "license": "CC BY-SA 2.5"
+  },
+  "mostar-koprusu": {
+   "src": "img/tarihi-yerler/mostar-koprusu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mostar_Old_Town_Panorama_2007.jpg",
+   "author": "Ramirez",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "tarihi-sahsiyetler": {
+  "mustafa-kemal-ataturk": {
+   "src": "img/tarihi-sahsiyetler/mustafa-kemal-ataturk.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ataturk1930s.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain"
+  },
+  "fatih-sultan-mehmet": {
+   "src": "img/tarihi-sahsiyetler/fatih-sultan-mehmet.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bellini,_Gentile_-_Sultan_Mehmet_II.jpg",
+   "author": "Gentile Bellini",
+   "license": "Public domain"
+  },
+  "kanuni-sultan-suleyman": {
+   "src": "img/tarihi-sahsiyetler/kanuni-sultan-suleyman.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:EmperorSuleiman.jpg",
+   "author": "Circle of Titian",
+   "license": "Public domain"
+  },
+  "albert-einstein": {
+   "src": "img/tarihi-sahsiyetler/albert-einstein.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head_cleaned.jpg",
+   "author": "Oren Jack Turner",
+   "license": "Public domain"
+  },
+  "leonardo-da-vinci": {
+   "src": "img/tarihi-sahsiyetler/leonardo-da-vinci.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Francesco_Melzi_-_Portrait_of_Leonardo_(colour_correction).png",
+   "author": "Attributed to Francesco Melzi",
+   "license": "Public domain"
+  },
+  "napolyon": {
+   "src": "img/tarihi-sahsiyetler/napolyon.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg",
+   "author": "Jacques-Louis David",
+   "license": "Public domain"
+  },
+  "isaac-newton": {
+   "src": "img/tarihi-sahsiyetler/isaac-newton.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_Isaac_Newton,_1689_(brightened).jpg",
+   "author": "Godfrey Kneller",
+   "license": "Public domain"
+  },
+  "nikola-tesla": {
+   "src": "img/tarihi-sahsiyetler/nikola-tesla.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tesla_circa_1890.jpeg",
+   "author": "Napoleon Sarony",
+   "license": "Public domain"
+  },
+  "mevlana": {
+   "src": "img/tarihi-sahsiyetler/mevlana.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D9%85%D9%88%D9%84%D8%A7%D9%86%D8%A7_%D8%A7%D8%AB%D8%B1_%D8%AD%D8%B3%DB%8C%D9%86_%D8%A8%D9%87%D8%B2%D8%A7%D8%AF_(cropped).jpg",
+   "author": "Hossein Behzad",
+   "license": "Public domain"
+  },
+  "buyuk-iskender": {
+   "src": "img/tarihi-sahsiyetler/buyuk-iskender.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alexander_Mosaic_detail_of_Alexander_the_Great_(3x4_cropped).jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain"
+  },
+  "julius-caesar": {
+   "src": "img/tarihi-sahsiyetler/julius-caesar.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Retrato_de_Julio_C%C3%A9sar_(26724093101)_(cropped).jpg",
+   "author": "Ángel M. Felicísimo from Mérida, España",
+   "license": "Public domain"
+  },
+  "cengiz-han": {
+   "src": "img/tarihi-sahsiyetler/cengiz-han.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:YuanEmperorAlbumGenghisPortrait.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain"
+  },
+  "mimar-sinan": {
+   "src": "img/tarihi-sahsiyetler/mimar-sinan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mimar_Sinan_b%C3%BCst%C3%BC,_ODT%C3%9C.jpg",
+   "author": "Veritas-tr",
+   "license": "Public domain"
+  },
+  "yavuz-sultan-selim": {
+   "src": "img/tarihi-sahsiyetler/yavuz-sultan-selim.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nakka%C5%9F_Selim.jpg",
+   "author": "Naḳḳāş ʿOs̠mān",
+   "license": "Public domain"
+  },
+  "kleopatra": {
+   "src": "img/tarihi-sahsiyetler/kleopatra.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kleopatra-VII.-Altes-Museum-Berlin1.jpg",
+   "author": "Louis le Grand",
+   "license": "Public domain"
+  },
+  "mozart": {
+   "src": "img/tarihi-sahsiyetler/mozart.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Mozart_Family_-_Wolfgang_Amadeus_Mozart_headshot.jpg",
+   "author": "Johann Nepomuk della Croce",
+   "license": "Public domain"
+  },
+  "beethoven": {
+   "src": "img/tarihi-sahsiyetler/beethoven.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joseph_Karl_Stieler%27s_Beethoven_mit_dem_Manuskript_der_Missa_solemnis.jpg",
+   "author": "Joseph Karl Stieler",
+   "license": "Public domain"
+  },
+  "shakespeare": {
+   "src": "img/tarihi-sahsiyetler/shakespeare.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:William_Shakespeare_by_John_Taylor,_edited.jpg",
+   "author": "Attributed to John Taylor",
+   "license": "Public domain"
+  },
+  "gandhi": {
+   "src": "img/tarihi-sahsiyetler/gandhi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mahatma-Gandhi,_studio,_1931.jpg",
+   "author": "Elliott &amp; Fry",
+   "license": "Public domain"
+  },
+  "martin-luther-king": {
+   "src": "img/tarihi-sahsiyetler/martin-luther-king.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ds_Martin_Luther_King_op_Schiphol,_(kop),_Bestanddeelnr_916-7705_(cropped).jpg",
+   "author": "Hugo van Gelderen / Anefo",
+   "license": "CC0"
+  },
+  "abraham-lincoln": {
+   "src": "img/tarihi-sahsiyetler/abraham-lincoln.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg",
+   "author": "Alexander Gardner",
+   "license": "Public domain"
+  },
+  "thomas-edison": {
+   "src": "img/tarihi-sahsiyetler/thomas-edison.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Thomas_Edison2.jpg",
+   "author": "Louis Bachrach, Bachrach Studios, restored by Michel Vuijlsteke",
+   "license": "Public domain"
+  },
+  "marie-curie": {
+   "src": "img/tarihi-sahsiyetler/marie-curie.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marie_Curie_c._1920s.jpg",
+   "author": "Henri Manuel",
+   "license": "Public domain"
+  },
+  "charles-darwin": {
+   "src": "img/tarihi-sahsiyetler/charles-darwin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Charles_Darwin_seated_crop.jpg",
+   "author": "Charles_Darwin_seated.jpg: Henry Maull (1829–1914) and John Fox (1832–1907) (Mau",
+   "license": "Public domain"
+  },
+  "galileo-galilei": {
+   "src": "img/tarihi-sahsiyetler/galileo-galilei.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Galileo_Galilei_(1564-1642)_RMG_BHC2700.tiff",
+   "author": "Justus Sustermans",
+   "license": "Public domain"
+  },
+  "yunus-emre": {
+   "src": "img/tarihi-sahsiyetler/yunus-emre.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Karaman_Yunus_Emre_monument_4725.jpg",
+   "author": "Dosseman",
+   "license": "CC BY-SA 4.0"
+  },
+  "osman-gazi": {
+   "src": "img/tarihi-sahsiyetler/osman-gazi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:I_Osman.jpg",
+   "author": "Ottoman miniature painting",
+   "license": "Public domain"
+  },
+  "alparslan": {
+   "src": "img/tarihi-sahsiyetler/alparslan.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Alp_Arslan_on_throne_Majma_al-Tawarikh_by_Hafiz_Abru_(cropped).png",
+   "author": "Hafiz-i Abru",
+   "license": "Public domain"
+  },
+  "barbaros-hayreddin-pasa": {
+   "src": "img/tarihi-sahsiyetler/barbaros-hayreddin-pasa.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hayreddin_-_Algeria_Fine_Art_Museum.jpg",
+   "author": "AsiaticLion7",
+   "license": "CC0"
+  },
+  "piri-reis": {
+   "src": "img/tarihi-sahsiyetler/piri-reis.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Piri_reis.jpg",
+   "author": "Karamanli86",
+   "license": "CC BY-SA 4.0"
+  },
+  "ibn-i-sina": {
+   "src": "img/tarihi-sahsiyetler/ibn-i-sina.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Avicenna_Bust,_left_profile_(cropped).jpg",
+   "author": "National Library of Medicine",
+   "license": "No restrictions"
+  },
+  "farabi": {
+   "src": "img/tarihi-sahsiyetler/farabi.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Alpharabius_in_Liber_Chronicarum_1493_AD.png",
+   "author": "Mr.Nostalgic",
+   "license": "Public domain"
+  },
+  "harezmi": {
+   "src": "img/tarihi-sahsiyetler/harezmi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Madrid_-_Ciudad_Universitaria,_Monumento_a_Muhammad_al-Juarismi_(cropped).jpg",
+   "author": "Zarateman",
+   "license": "CC0"
+  },
+  "hurrem-sultan": {
+   "src": "img/tarihi-sahsiyetler/hurrem-sultan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Titian_-_Portrait_of_a_Woman_(La_Sultana_Rossa).jpg",
+   "author": "Workshop of Titian",
+   "license": "Public domain"
+  },
+  "kosem-sultan": {
+   "src": "img/tarihi-sahsiyetler/kosem-sultan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:K%C3%B6sem_Sultana.jpg",
+   "author": "Unknown artist, CIRCLE OF FRANZ HERRMANN AND HANS GEMMINGER, AUSTRIAN SCHOOL, SE",
+   "license": "CC BY-SA 4.0"
+  },
+  "ii-abdulhamid": {
+   "src": "img/tarihi-sahsiyetler/ii-abdulhamid.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Sultan_Gazi_Abd%C3%BCl_Hamid_II_-_%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D8%A7%D9%84%D8%BA%D8%A7%D8%B2%D9%8A_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%AD%D9%85%D9%8A%D8%AF_%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A.png",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain"
+  },
+  "ismet-inonu": {
+   "src": "img/tarihi-sahsiyetler/ismet-inonu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Inonu_Ismet_(cropped).jpg",
+   "author": "Unknown. Official photo of President.",
+   "license": "Public domain"
+  },
+  "nazim-hikmet": {
+   "src": "img/tarihi-sahsiyetler/nazim-hikmet.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:N%C3%A2z%C4%B1m_Hikmet,_Berlin_1956_(1).jpg",
+   "author": "Hans-Joachim Koch",
+   "license": "CC BY-SA 4.0"
+  },
+  "mehmet-akif-ersoy": {
+   "src": "img/tarihi-sahsiyetler/mehmet-akif-ersoy.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mehmet_akif.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain"
+  },
+  "sabiha-gokcen": {
+   "src": "img/tarihi-sahsiyetler/sabiha-gokcen.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sabiha_gokcen3.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain"
+  },
+  "halide-edib-adivar": {
+   "src": "img/tarihi-sahsiyetler/halide-edib-adivar.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Halide_adivar.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain"
+  },
+  "fevzi-cakmak": {
+   "src": "img/tarihi-sahsiyetler/fevzi-cakmak.png",
+   "page": "https://commons.wikimedia.org/wiki/File:%C4%B0stanbul_milletvekili_Fevzi_%C3%87akmak.png",
+   "author": "TBMM",
+   "license": "Public domain"
+  },
+  "kazim-karabekir": {
+   "src": "img/tarihi-sahsiyetler/kazim-karabekir.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Musa_K%C3%A2z%C4%B1m_Karabekir.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain"
+  },
+  "evliya-celebi": {
+   "src": "img/tarihi-sahsiyetler/evliya-celebi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Evliya_Celebi_by_Piros_Rost%C3%A1s_Bea_(2014)_in_Eger,_2016_Hungary.jpg",
+   "author": "Globetrotter19",
+   "license": "CC BY-SA 3.0"
+  },
+  "nasreddin-hoca": {
+   "src": "img/tarihi-sahsiyetler/nasreddin-hoca.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nasreddin_(17th-century_miniature).jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "CC BY-SA 3.0"
+  },
+  "aristoteles": {
+   "src": "img/tarihi-sahsiyetler/aristoteles.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg",
+   "author": "After Lysippos",
+   "license": "Public domain"
+  },
+  "platon": {
+   "src": "img/tarihi-sahsiyetler/platon.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Plato_Silanion_Musei_Capitolini_MC1377.png",
+   "author": "Marie-Lan Nguyen",
+   "license": "Public domain"
+  },
+  "sokrates": {
+   "src": "img/tarihi-sahsiyetler/sokrates.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Socrates_Louvre.jpg",
+   "author": "Copy of Lysippos (?)",
+   "license": "Public domain"
+  },
+  "konfucyus": {
+   "src": "img/tarihi-sahsiyetler/konfucyus.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Confucius,_fresco_from_a_Western_Han_tomb_of_Dongping_County,_Shandong_province,_China_(cropped).jpg",
+   "author": "Anonymous Chinese painter of the Western Han period",
+   "license": "Public domain"
+  },
+  "picasso": {
+   "src": "img/tarihi-sahsiyetler/picasso.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pablo_picasso_1.jpg",
+   "author": "Argentina. Revista Vea y Lea",
+   "license": "Public domain"
+  },
+  "van-gogh": {
+   "src": "img/tarihi-sahsiyetler/van-gogh.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project_(454045).jpg",
+   "author": "Vincent van Gogh",
+   "license": "Public domain"
+  },
+  "michelangelo": {
+   "src": "img/tarihi-sahsiyetler/michelangelo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Michelangelo_Daniele_da_Volterra_(dettaglio).jpg",
+   "author": "Attributed to Daniele da Volterra",
+   "license": "Public domain"
+  },
+  "rembrandt": {
+   "src": "img/tarihi-sahsiyetler/rembrandt.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn_-_Self-Portrait_-_Google_Art_Project.jpg",
+   "author": "Rembrandt",
+   "license": "Public domain"
+  },
+  "sigmund-freud": {
+   "src": "img/tarihi-sahsiyetler/sigmund-freud.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sigmund_Freud,_by_Max_Halberstadt_(cropped).jpg",
+   "author": "Max Halberstadt",
+   "license": "Public domain"
+  },
+  "winston-churchill": {
+   "src": "img/tarihi-sahsiyetler/winston-churchill.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sir_Winston_Churchill_-_19086236948_(restored).jpg",
+   "author": "Bilinmiyor",
+   "license": "Public domain"
+  },
+  "franklin-d-roosevelt": {
+   "src": "img/tarihi-sahsiyetler/franklin-d-roosevelt.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FDR-1944-Campaign-Portrait_(3x4_retouched,_cropped).jpg",
+   "author": "Leon Perskie",
+   "license": "CC BY 2.0"
+  },
+  "john-f-kennedy": {
+   "src": "img/tarihi-sahsiyetler/john-f-kennedy.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:John_F._Kennedy,_White_House_color_photo_portrait.jpg",
+   "author": "Cecil W. Stoughton",
+   "license": "Public domain"
+  },
+  "george-washington": {
+   "src": "img/tarihi-sahsiyetler/george-washington.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg",
+   "author": "Gilbert Stuart",
+   "license": "Public domain"
+  },
+  "nelson-mandela": {
+   "src": "img/tarihi-sahsiyetler/nelson-mandela.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nelson_Mandela_1994.jpg",
+   "author": "Kingkongphoto &amp; www.celebrity-photos.com from Laurel",
+   "license": "CC BY-SA 2.0"
+  },
+  "ii-elizabeth": {
+   "src": "img/tarihi-sahsiyetler/ii-elizabeth.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Queen_Elizabeth_II_official_portrait_for_1959_tour_(retouched)_(cropped)_(3-to-4_aspect_ratio).jpg",
+   "author": "Donald McKague",
+   "license": "Public domain"
+  },
+  "kralice-victoria": {
+   "src": "img/tarihi-sahsiyetler/kralice-victoria.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Queen_Victoria_by_Bassano.jpg",
+   "author": "Alexander Bassano",
+   "license": "Public domain"
+  },
+  "viii-henry": {
+   "src": "img/tarihi-sahsiyetler/viii-henry.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:After_Hans_Holbein_the_Younger_-_Portrait_of_Henry_VIII_-_Google_Art_Project.jpg",
+   "author": "Workshop of Hans Holbein the Younger",
+   "license": "Public domain"
+  },
+  "xiv-louis": {
+   "src": "img/tarihi-sahsiyetler/xiv-louis.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Louis_XIV_of_France.jpg",
+   "author": "Hyacinthe Rigaud",
+   "license": "Public domain"
+  },
+  "buyuk-petro": {
+   "src": "img/tarihi-sahsiyetler/buyuk-petro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Inconnu_d%27apr%C3%A8s_J.-M._Nattier,_Portrait_de_Pierre_Ier_(mus%C3%A9e_de_l%E2%80%99Ermitage).jpg",
+   "author": "Attributed to Jean-Marc Nattier",
+   "license": "Public domain"
+  },
+  "ii-katerina": {
+   "src": "img/tarihi-sahsiyetler/ii-katerina.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Catherine_II_after_Roslin,_Rokotov_(1780s,_Kunsthistorisches_Museum).jpg",
+   "author": "After Alexander Roslin",
+   "license": "Public domain"
+  },
+  "jan-d-arc": {
+   "src": "img/tarihi-sahsiyetler/jan-d-arc.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joan_of_Arc_miniature_graded.jpg",
+   "author": "Bilinmiyor",
+   "license": "Public domain"
+  },
+  "sarlman": {
+   "src": "img/tarihi-sahsiyetler/sarlman.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Charlemagne_denier_Mayence_812_814.jpg",
+   "author": "Charlemagne. Autorité émettrice de monnaie indéterminé. Atelier monétaire. Émett",
+   "license": "Public domain"
+  },
+  "hannibal": {
+   "src": "img/tarihi-sahsiyetler/hannibal.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hannibal_Barca_bust_from_Capua_photo.jpg",
+   "author": "Fratelli Alinari",
+   "license": "Public domain"
+  },
+  "selahaddin-eyyubi": {
+   "src": "img/tarihi-sahsiyetler/selahaddin-eyyubi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Al-Nasir_I_Salah_al-Din_Yusuf_(Saladin)._AH_564-589_(1169-1193_CE)_%C3%86_Dirham_(30.1mm,_13.28_g,_6h)._Without_mint-name._Dated_AH_586_(AD_1190-91)._Sultan_sitting_facing,_cross-legged,_on_high-backed_throne_(obverse).jpg",
+   "author": "Classical Numismatic Group (CNG)",
+   "license": "CC BY-SA 2.5"
+  },
+  "timur": {
+   "src": "img/tarihi-sahsiyetler/timur.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Timur_reconstruction03.jpg",
+   "author": "user:shakko",
+   "license": "CC BY-SA 3.0"
+  },
+  "ii-ramses": {
+   "src": "img/tarihi-sahsiyetler/ii-ramses.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ramses_II_British_Museum.jpg",
+   "author": "Pbuergler",
+   "license": "CC BY-SA 3.0"
+  },
+  "tutankamon": {
+   "src": "img/tarihi-sahsiyetler/tutankamon.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:CairoEgMuseumTaaMaskMostlyPhotographed.jpg",
+   "author": "Roland Unger",
+   "license": "Public domain"
+  },
+  "marco-polo": {
+   "src": "img/tarihi-sahsiyetler/marco-polo.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Frontispice_%C3%A9dition_de_Nuremberg_1477_(cropped).png",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain"
+  },
+  "kristof-kolomb": {
+   "src": "img/tarihi-sahsiyetler/kristof-kolomb.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_Man,_Said_to_be_Christopher_Columbus.jpg",
+   "author": "Sebastiano del Piombo",
+   "license": "Public domain"
+  },
+  "macellan": {
+   "src": "img/tarihi-sahsiyetler/macellan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ferdinand_Magellan.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain"
+  },
+  "vasco-da-gama": {
+   "src": "img/tarihi-sahsiyetler/vasco-da-gama.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ignoto_portoghese,_ritratto_di_un_cavaliere_dell%27ordine_di_cristo,_1525-50_ca._02.jpg",
+   "author": "Sailko",
+   "license": "CC BY 3.0"
+  },
+  "stephen-hawking": {
+   "src": "img/tarihi-sahsiyetler/stephen-hawking.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stephen_Hawking.StarChild.jpg",
+   "author": "NASA",
+   "license": "Public domain"
+  },
+  "steve-jobs": {
+   "src": "img/tarihi-sahsiyetler/steve-jobs.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Steve_Jobs_Headshot_2010_(cropped_6).jpg",
+   "author": "Matthew Yohe",
+   "license": "CC BY-SA 3.0"
+  },
+  "walt-disney": {
+   "src": "img/tarihi-sahsiyetler/walt-disney.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Walt_Disney_1946_(cropped2).JPG",
+   "author": "Boy Scouts of America",
+   "license": "Public domain"
+  },
+  "charlie-chaplin": {
+   "src": "img/tarihi-sahsiyetler/charlie-chaplin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Charlie_Chaplin_portrait_Getty_1739411952.jpg",
+   "author": "Strauss-Peyton Studio",
+   "license": "Public domain"
+  },
+  "neil-armstrong": {
+   "src": "img/tarihi-sahsiyetler/neil-armstrong.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Neil_Armstrong_pose.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain"
+  },
+  "yuri-gagarin": {
+   "src": "img/tarihi-sahsiyetler/yuri-gagarin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yuri_Gagarin_with_awards_(cropped)_2.jpg",
+   "author": "Александр Моклецов / СовИнформБюро",
+   "license": "CC BY 4.0"
+  },
+  "amelia-earhart": {
+   "src": "img/tarihi-sahsiyetler/amelia-earhart.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Amelia_Earhart_standing_under_nose_of_her_Lockheed_Model_10-E_Electra,_small_(cropped).jpg",
+   "author": "Underwood &amp; Underwood (active 1880 – c. 1950)[1]",
+   "license": "Public domain"
+  },
+  "florence-nightingale": {
+   "src": "img/tarihi-sahsiyetler/florence-nightingale.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Florence_Nightingale_(H_Hering_NPG_x82368).jpg",
+   "author": "Henry Hering (1814-1893)",
+   "license": "Public domain"
+  },
+  "frida-kahlo": {
+   "src": "img/tarihi-sahsiyetler/frida-kahlo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Frida_Kahlo,_by_Guillermo_Kahlo.jpg",
+   "author": "Guillermo Kahlo",
+   "license": "Public domain"
+  },
+  "che-guevara": {
+   "src": "img/tarihi-sahsiyetler/che-guevara.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Che_Guevara_-_Guerrillero_Heroico_by_Alberto_Korda.jpg",
+   "author": "Alberto Korda, restored by Adam Cuerden",
+   "license": "Public domain"
+  },
+  "simon-bolivar": {
+   "src": "img/tarihi-sahsiyetler/simon-bolivar.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Sim%C3%B3n_Bol%C3%ADvar._Toro_Moreno,_Luis._1922,_Legislative_Palace,_La_Paz.png",
+   "author": "Luis Enrique Toro Moreno (1897-1933)",
+   "license": "Public domain"
+  },
+  "dante-alighieri": {
+   "src": "img/tarihi-sahsiyetler/dante-alighieri.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bargello_-_Kapelle_Fresko_2a.jpg",
+   "author": "Wolfgang Sauber",
+   "license": "CC BY-SA 3.0"
+  },
+  "lev-tolstoy": {
+   "src": "img/tarihi-sahsiyetler/lev-tolstoy.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Leo_Tolstoy_1908_Portrait_(3x4_cropped).jpg",
+   "author": "Sergei Prokudin-Gorskii",
+   "license": "Public domain"
+  },
+  "dostoyevski": {
+   "src": "img/tarihi-sahsiyetler/dostoyevski.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vasily_Perov_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%A4.%D0%9C.%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_-_Google_Art_Project.jpg",
+   "author": "Vasily Perov",
+   "license": "Public domain"
+  },
+  "victor-hugo": {
+   "src": "img/tarihi-sahsiyetler/victor-hugo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg",
+   "author": "Étienne Carjat",
+   "license": "Public domain"
+  },
+  "cervantes": {
+   "src": "img/tarihi-sahsiyetler/cervantes.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cervantes_J%C3%A1uregui.jpg",
+   "author": "Attributed to Juan de Jáuregui",
+   "license": "Public domain"
+  },
+  "goethe": {
+   "src": "img/tarihi-sahsiyetler/goethe.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Goethe_(Stieler_1828).jpg",
+   "author": "Joseph Karl Stieler",
+   "license": "Public domain"
+  },
+  "homeros": {
+   "src": "img/tarihi-sahsiyetler/homeros.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Homer_At_the_British_Museum_2024_(3x4_cropped).jpg",
+   "author": "Photograph by Mike Peel (www.mikepeel.net).",
+   "license": "CC BY-SA 4.0"
+  },
+  "hipokrat": {
+   "src": "img/tarihi-sahsiyetler/hipokrat.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hippocrates.jpg",
+   "author": "Unidentified engraver",
+   "license": "Public domain"
+  },
+  "arsimet": {
+   "src": "img/tarihi-sahsiyetler/arsimet.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Domenico-Fetti_Archimedes_1620.jpg",
+   "author": "Domenico Fetti",
+   "license": "Public domain"
+  },
+  "pisagor": {
+   "src": "img/tarihi-sahsiyetler/pisagor.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pythagoras_in_the_Roman_Forum,_Colosseum.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain"
+  },
+  "kopernik": {
+   "src": "img/tarihi-sahsiyetler/kopernik.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nikolaus_Kopernikus_MOT.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain"
+  },
+  "johannes-kepler": {
+   "src": "img/tarihi-sahsiyetler/johannes-kepler.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:JKepler.jpg",
+   "author": "August Köhler [1]",
+   "license": "Public domain"
+  },
+  "louis-pasteur": {
+   "src": "img/tarihi-sahsiyetler/louis-pasteur.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Louis_Pasteur,_foto_av_Paul_Nadar,_Crisco_edit.jpg",
+   "author": "Paul Nadar",
+   "license": "Public domain"
+  },
+  "alexander-graham-bell": {
+   "src": "img/tarihi-sahsiyetler/alexander-graham-bell.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alexander_Graham_Bell_1895_NPG_77_363.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "CC0"
+  },
+  "wright-kardesler": {
+   "src": "img/tarihi-sahsiyetler/wright-kardesler.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Orville_Wright_1905-crop.jpg",
+   "author": "Orville Wright and Wilbur Wright (credited as photographers) [1], [2]",
+   "license": "Public domain"
+  },
+  "ada-lovelace": {
+   "src": "img/tarihi-sahsiyetler/ada-lovelace.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Ada_Lovelace_daguerreotype_by_Antoine_Claudet_1843_-_cropped.png",
+   "author": "Antoine Claudet",
+   "license": "Public domain"
+  },
+  "alan-turing": {
+   "src": "img/tarihi-sahsiyetler/alan-turing.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alan_turing_header.jpg",
+   "author": "Elliott &amp; Fry",
+   "license": "Public domain"
+  },
+  "johann-sebastian-bach": {
+   "src": "img/tarihi-sahsiyetler/johann-sebastian-bach.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Johann_Sebastian_Bach.jpg",
+   "author": "Elias Gottlob Haussmann",
+   "license": "Public domain"
+  },
+  "frederic-chopin": {
+   "src": "img/tarihi-sahsiyetler/frederic-chopin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Frederic_Chopin_photo.jpeg",
+   "author": "Louis-Auguste Bisson",
+   "license": "Public domain"
+  },
+  "caykovski": {
+   "src": "img/tarihi-sahsiyetler/caykovski.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tchaikovsky_by_Reutlinger_(cropped).jpg",
+   "author": "Émile Reutlinger",
+   "license": "Public domain"
+  },
+  "salvador-dali": {
+   "src": "img/tarihi-sahsiyetler/salvador-dali.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Salvador_Dal%C3%AD_1939.jpg",
+   "author": "Van Vechten, Carl, 1880-1964.",
+   "license": "Public domain"
+  },
+  "claude-monet": {
+   "src": "img/tarihi-sahsiyetler/claude-monet.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Claude_Monet_1899_Nadar_crop.jpg",
+   "author": "Nadar",
+   "license": "Public domain"
+  },
+  "karl-marx": {
+   "src": "img/tarihi-sahsiyetler/karl-marx.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Karl_Marx_by_John_Jabez_Edwin_Mayall_1875_-_Restored.png",
+   "author": "John Jabez Edwin Mayall",
+   "license": "Public domain"
+  },
+  "immanuel-kant": {
+   "src": "img/tarihi-sahsiyetler/immanuel-kant.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Immanuel_Kant_-_Gemaelde_1.jpg",
+   "author": "Johann Gottlieb Becker (1720-1782)",
+   "license": "Public domain"
+  },
+  "friedrich-nietzsche": {
+   "src": "img/tarihi-sahsiyetler/friedrich-nietzsche.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nietzsche187a.jpg",
+   "author": "Friedrich Hermann Hartmann",
+   "license": "Public domain"
+  },
+  "omer-hayyam": {
+   "src": "img/tarihi-sahsiyetler/omer-hayyam.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hakim_Omar_Khayam_-_panoramio.jpg",
+   "author": "Alireza Javaheri",
+   "license": "CC BY 3.0"
+  },
+  "ibn-haldun": {
+   "src": "img/tarihi-sahsiyetler/ibn-haldun.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bust_of_Ibn_Khaldun_(Casbah_of_Bejaia,_Algeria).jpg",
+   "author": "Reda Kerbush",
+   "license": "CC BY-SA 4.0"
+  },
+  "biruni": {
+   "src": "img/tarihi-sahsiyetler/biruni.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Ab%C5%AB_Al-Ray%E1%B8%A5%C4%81n_Al-B%C4%ABr%C5%ABn%C4%AB,_Sayr_mulhimah_min_al-Sharq_wa-al-Gharb.png",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain"
+  },
+  "ulug-bey": {
+   "src": "img/tarihi-sahsiyetler/ulug-bey.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ulugh_Beg,_Timurid_painting_1425-50.jpg",
+   "author": "Unknown artistUnknown artist",
+   "license": "Public domain"
+  },
+  "ali-kuscu": {
+   "src": "img/tarihi-sahsiyetler/ali-kuscu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ali_Ku%C5%9F%C3%A7u_Portre.jpg",
+   "author": "Bilinmiyor",
+   "license": "Public domain"
+  },
+  "aziz-sancar": {
+   "src": "img/tarihi-sahsiyetler/aziz-sancar.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aziz_Sancar_0060.jpg",
+   "author": "Holger Motzkau",
+   "license": "CC BY-SA 3.0"
+  },
+  "orhan-pamuk": {
+   "src": "img/tarihi-sahsiyetler/orhan-pamuk.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Orhan_Pamuk_2009_Shankbone.jpg",
+   "author": "David Shankbone",
+   "license": "CC BY 3.0"
+  },
+  "cahit-arf": {
+   "src": "img/tarihi-sahsiyetler/cahit-arf.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cahit_Arf_10_lira.jpg",
+   "author": "Türkische Zentralbank",
+   "license": "Public domain"
+  },
+  "baris-manco": {
+   "src": "img/tarihi-sahsiyetler/baris-manco.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bar%C4%B1%C5%9F_Man%C3%A7o.jpg",
+   "author": "Serkan KELEŞ",
+   "license": "CC BY 4.0"
+  },
+  "ataturk-un-annesi-zubeyde-hanim": {
+   "src": "img/tarihi-sahsiyetler/ataturk-un-annesi-zubeyde-hanim.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Z%C3%BCbeyde_Han%C4%B1m.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain"
+  },
+  "fatma-aliye": {
+   "src": "img/tarihi-sahsiyetler/fatma-aliye.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Fatma_Aliye_Portrait_(cropped).png",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain"
+  },
+  "benjamin-franklin": {
+   "src": "img/tarihi-sahsiyetler/benjamin-franklin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joseph_Siffrein_Duplessis_-_Benjamin_Franklin_-_Google_Art_Project.jpg",
+   "author": "Joseph-Siffred Duplessis",
+   "license": "Public domain"
+  },
+  "mark-twain": {
+   "src": "img/tarihi-sahsiyetler/mark-twain.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mark_Twain_by_AF_Bradley_(cropped_2).jpg",
+   "author": "A.F. Bradley, New York",
+   "license": "Public domain"
+  },
+  "ernest-hemingway": {
+   "src": "img/tarihi-sahsiyetler/ernest-hemingway.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ErnestHemingway.jpg",
+   "author": "Lloyd Arnold",
+   "license": "Public domain"
+  },
+  "jules-verne": {
+   "src": "img/tarihi-sahsiyetler/jules-verne.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jules_Verne_by_%C3%89tienne_Carjat.jpg",
+   "author": "Étienne Carjat / Adam Cuerden",
+   "license": "Public domain"
+  },
+  "agatha-christie": {
+   "src": "img/tarihi-sahsiyetler/agatha-christie.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Agatha_Christie_in_Nederland_(detectiveschrijfster),_bij_aankomst_op_Schiphol_me,_Bestanddeelnr_916-8898_(cropped).jpg",
+   "author": "Joop van Bilsen for Anefo",
+   "license": "CC0"
+  }
+ },
+ "sporcular": {
+  "michael-jordan": {
+   "src": "img/sporcular/michael-jordan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Michael_Jordan_in_2014.jpg",
+   "author": "DOD photo by D. Myles Cullen",
+   "license": "Public domain"
+  },
+  "usain-bolt": {
+   "src": "img/sporcular/usain-bolt.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Usain_Bolt_-_240422_190142_(cropped).jpg",
+   "author": "Barcex",
+   "license": "CC BY-SA 4.0"
+  },
+  "muhammad-ali": {
+   "src": "img/sporcular/muhammad-ali.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Muhammad_Ali_NYWTS.jpg",
+   "author": "Ira Rosenberg",
+   "license": "Public domain"
+  },
+  "lebron-james": {
+   "src": "img/sporcular/lebron-james.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:LeBron_James_(51959977144)_(cropped2).jpg",
+   "author": "Erik Drost",
+   "license": "CC BY 2.0"
+  },
+  "roger-federer": {
+   "src": "img/sporcular/roger-federer.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Roger_Federer_2015_(cropped).jpg",
+   "author": "Tatiana from Moscow, Russia",
+   "license": "CC BY-SA 2.0"
+  },
+  "lewis-hamilton": {
+   "src": "img/sporcular/lewis-hamilton.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Keir_Starmer_meets_Sir_Lewis_Hamilton_(54566928382)_(cropped).jpg",
+   "author": "Picture by Lauren Hurley / No 10 Downing Street",
+   "license": "OGL 3"
+  },
+  "rafael-nadal": {
+   "src": "img/sporcular/rafael-nadal.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rafael_Nadal_en_2024_(cropped).jpg",
+   "author": "Barcex",
+   "license": "CC BY-SA 4.0"
+  },
+  "novak-djokovic": {
+   "src": "img/sporcular/novak-djokovic.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Novak_Djokovic_Paris_2024_Olympic_Games_(cropped).jpg",
+   "author": "Andymiah",
+   "license": "CC BY-SA 4.0"
+  },
+  "kobe-bryant": {
+   "src": "img/sporcular/kobe-bryant.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:KBryant8.jpg",
+   "author": "Kobe_Bryant_8.jpg: *Kobe_Bryant_7144.jpg: Sgt. Joseph A. Lee derivative work: Jo",
+   "license": "Public domain"
+  },
+  "mike-tyson": {
+   "src": "img/sporcular/mike-tyson.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mike_Tyson_Photo_Op_GalaxyCon_Austin_2023.jpg",
+   "author": "Super Festivals",
+   "license": "CC BY 2.0"
+  },
+  "michael-schumacher": {
+   "src": "img/sporcular/michael-schumacher.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Michael_Schumacher,_September_2005.jpg",
+   "author": "Original: Aécio Neves – Wellington Pedro/Imprensa MG / Derivative work: F1fans, ",
+   "license": "CC BY 2.0"
+  },
+  "stephen-curry": {
+   "src": "img/sporcular/stephen-curry.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stephen_Curry,_Olympic_Games_2024_(cropped).jpg",
+   "author": "Clément Bardot",
+   "license": "CC BY-SA 4.0"
+  },
+  "michael-phelps": {
+   "src": "img/sporcular/michael-phelps.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Michael_Phelps_Rio_Olympics_2016.jpg",
+   "author": "Agência Brasil Fotografias",
+   "license": "CC BY 2.0"
+  },
+  "serena-williams": {
+   "src": "img/sporcular/serena-williams.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Serena-Smiling-2020.png",
+   "author": "AndrewHenkelman",
+   "license": "CC BY-SA 4.0"
+  },
+  "ayrton-senna": {
+   "src": "img/sporcular/ayrton-senna.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ayrton_Senna_Pesawat_RC_Cropped.jpg",
+   "author": "File:Ayrton Senna 2.jpg: Instituto Ayrton Senna derivative work: F1fans",
+   "license": "CC BY 2.0"
+  },
+  "conor-mcgregor": {
+   "src": "img/sporcular/conor-mcgregor.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Conor_McGregor_2025.jpeg",
+   "author": "U.S. Secretary of Defense",
+   "license": "Public domain"
+  },
+  "valentino-rossi": {
+   "src": "img/sporcular/valentino-rossi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Valentino_Rossi_2024_WEC_Fuji_6.jpg",
+   "author": "Morio",
+   "license": "CC BY-SA 4.0"
+  },
+  "tiger-woods": {
+   "src": "img/sporcular/tiger-woods.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:President_Donald_Trump_hosts_a_reception_honoring_Black_History_Month_(54341713089)_(cropped).jpg",
+   "author": "The White House",
+   "license": "Public domain"
+  },
+  "simone-biles": {
+   "src": "img/sporcular/simone-biles.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Simone_Biles_National_Team_2024.jpg",
+   "author": "Ocoudis",
+   "license": "CC BY-SA 4.0"
+  },
+  "max-verstappen": {
+   "src": "img/sporcular/max-verstappen.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_(medium_crop).jpg",
+   "author": "Steffen Prößdorf",
+   "license": "CC BY-SA 4.0"
+  },
+  "khabib-nurmagomedov": {
+   "src": "img/sporcular/khabib-nurmagomedov.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Khabib_nurmagomedov.jpg",
+   "author": "Airotcivss",
+   "license": "CC BY-SA 4.0"
+  },
+  "floyd-mayweather-jr": {
+   "src": "img/sporcular/floyd-mayweather-jr.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Floyd_Mayweather_Jr_2011.jpg",
+   "author": "DEWALT POWER TOOLS FIGHT NIGHT CLUB 2010",
+   "license": "CC BY-SA 2.0"
+  },
+  "shaquille-o-neal": {
+   "src": "img/sporcular/shaquille-o-neal.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:TechCrunch_Disrupt_2023_-_Day_1_(cropped).jpg",
+   "author": "TechCrunch",
+   "license": "CC BY 2.0"
+  },
+  "magic-johnson": {
+   "src": "img/sporcular/magic-johnson.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Magic_Johnson_at_SXSW_2022_(51958828669)_(cropped).jpg",
+   "author": "Daniel Benavides from Austin, TX",
+   "license": "CC BY 2.0"
+  },
+  "larry-bird": {
+   "src": "img/sporcular/larry-bird.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Larrybird.jpg",
+   "author": "Kurt Shimala",
+   "license": "CC BY-SA 2.0"
+  },
+  "kareem-abdul-jabbar": {
+   "src": "img/sporcular/kareem-abdul-jabbar.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kareem_Abdul-Jabbar_May_2014.jpg",
+   "author": "Yahoo from Sunnyvale, California, USA",
+   "license": "CC BY 2.0"
+  },
+  "dirk-nowitzki": {
+   "src": "img/sporcular/dirk-nowitzki.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dirk_Nowitzki_2_(cropped).jpg",
+   "author": "Keith Allison from Baltimore, USA",
+   "license": "CC BY-SA 2.0"
+  },
+  "giannis-antetokounmpo": {
+   "src": "img/sporcular/giannis-antetokounmpo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Giannis_Antetokounmpo_(51915153421)_(cropped).jpg",
+   "author": "Erik Drost",
+   "license": "CC BY 2.0"
+  },
+  "nikola-jokic": {
+   "src": "img/sporcular/nikola-jokic.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nikola_Jokic_free_throw_(cropped).jpg",
+   "author": "All-Pro Reels",
+   "license": "CC BY-SA 2.0"
+  },
+  "luka-doncic": {
+   "src": "img/sporcular/luka-doncic.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Luka_Don%C4%8Di%C4%87_and_Marines,_2026_(cropped).jpg",
+   "author": "U.S. Embassy Ljubljana",
+   "license": "Public domain"
+  },
+  "kevin-durant": {
+   "src": "img/sporcular/kevin-durant.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kevin_Durant,_Paris_2024_(cropped).jpg",
+   "author": "Clément Bardot",
+   "license": "CC BY-SA 4.0"
+  },
+  "tim-duncan": {
+   "src": "img/sporcular/tim-duncan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tim_Duncan.jpg",
+   "author": "Keith Allison from Owings Mills, USA",
+   "license": "CC BY-SA 2.0"
+  },
+  "hedo-turkoglu": {
+   "src": "img/sporcular/hedo-turkoglu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hidayet_T%C3%BCrko%C4%9Flu_20261109_(2)_(cropped).jpg",
+   "author": "User:Zafer",
+   "license": "CC BY-SA 4.0"
+  },
+  "mehmet-okur": {
+   "src": "img/sporcular/mehmet-okur.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mehmet_Okur_(cropped).jpg",
+   "author": "Stephanie Young Merzel",
+   "license": "CC BY 2.0"
+  },
+  "alperen-sengun": {
+   "src": "img/sporcular/alperen-sengun.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alperen_%C5%9Eeng%C3%BCn_23_T%C3%BCrkiye_20250823_(12).jpg",
+   "author": "Zafer",
+   "license": "CC BY 4.0"
+  },
+  "hamza-yerlikaya": {
+   "src": "img/sporcular/hamza-yerlikaya.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hamza_Yerlikaya.jpg",
+   "author": "Sabri76",
+   "license": "CC0"
+  },
+  "riza-kayaalp": {
+   "src": "img/sporcular/riza-kayaalp.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:R%C4%B1za_Kayaalp_(51828940242).jpg",
+   "author": "Türkiye Milli Olimpiyat Komitesi",
+   "license": "CC BY-SA 2.0"
+  },
+  "taha-akgul": {
+   "src": "img/sporcular/taha-akgul.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Taha_Akg%C3%BCl_Rio2016.jpg",
+   "author": "Mohammad Hassanzadeh/Tasnimnews",
+   "license": "CC BY 4.0"
+  },
+  "busenaz-surmeneli": {
+   "src": "img/sporcular/busenaz-surmeneli.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Busenaz_S%C3%BCrmeneli_(51828949512)_(cropped).jpg",
+   "author": "Türkiye Milli Olimpiyat Komitesi",
+   "license": "CC BY-SA 2.0"
+  },
+  "ebrar-karakurt": {
+   "src": "img/sporcular/ebrar-karakurt.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ebrar_Karakurt_99_Eczac%C4%B1ba%C5%9F%C4%B1_SK_CEV_WCL_20260107_(7).jpg",
+   "author": "Zafer",
+   "license": "CC BY 4.0"
+  },
+  "zehra-gunes": {
+   "src": "img/sporcular/zehra-gunes.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zehra_G%C3%BCne%C5%9F_18_Vak%C4%B1fBank_SK_WV_TWVL_20260416_(5)_(cropped).jpg",
+   "author": "Zafer",
+   "license": "CC BY 4.0"
+  },
+  "eda-erdem-dundar": {
+   "src": "img/sporcular/eda-erdem-dundar.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eda_Erdem_14_Fenerbah%C3%A7e_WV_TWVL_20260416_(6).jpg",
+   "author": "Zafer",
+   "license": "CC BY 4.0"
+  },
+  "melissa-vargas": {
+   "src": "img/sporcular/melissa-vargas.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Melissa_Vargas_44_Fenerbah%C3%A7e_WV_TWVL_20260416_(3)_(cropped).jpg",
+   "author": "Zafer",
+   "license": "CC BY 4.0"
+  },
+  "mete-gazoz": {
+   "src": "img/sporcular/mete-gazoz.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mete_Gazoz_(51830013773).jpg",
+   "author": "Türkiye Milli Olimpiyat Komitesi",
+   "license": "CC BY-SA 2.0"
+  },
+  "yusuf-dikec": {
+   "src": "img/sporcular/yusuf-dikec.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yusuf_Dike%C3%A7_in_Yerevan_Airport_(cropped).jpg",
+   "author": "07",
+   "license": "CC BY 4.0"
+  },
+  "kenan-sofuoglu": {
+   "src": "img/sporcular/kenan-sofuoglu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kenan.jpg",
+   "author": "Original uploader was Khutuck at tr.wikipedia",
+   "license": "Public domain"
+  },
+  "toprak-razgatlioglu": {
+   "src": "img/sporcular/toprak-razgatlioglu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Toprak_Razgatl%C4%B1o%C4%9Flu_at_the_2026_German_motorcycle_Grand_Prix_(cropped).jpg",
+   "author": "TeamEG00",
+   "license": "Public domain"
+  },
+  "ramil-guliyev": {
+   "src": "img/sporcular/ramil-guliyev.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ramil_Guliyev_London_2017.jpg",
+   "author": "Erik van Leeuwen, attribution: Erik van Leeuwen (bron: Wikipedia).",
+   "license": "GFDL"
+  },
+  "servet-tazegul": {
+   "src": "img/sporcular/servet-tazegul.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Servet_Tazeg%C3%BCl_at_the_Duch_Taekwondo_Open_(NL)_15.03.2014.jpg",
+   "author": "Renano",
+   "license": "CC BY-SA 3.0"
+  },
+  "wayne-gretzky": {
+   "src": "img/sporcular/wayne-gretzky.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andrew_Scheer_with_Wayne_Gretzky_(48055697168)_(cropped).jpg",
+   "author": "Andre Forget - Andrew Scheer",
+   "license": "CC0"
+  },
+  "tom-brady": {
+   "src": "img/sporcular/tom-brady.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Tom_Brady_-_240422_191334_(cropped)_(cropped).jpg",
+   "author": "Barcex",
+   "license": "CC BY-SA 4.0"
+  },
+  "carl-lewis": {
+   "src": "img/sporcular/carl-lewis.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Carl_Lewis_(cropped).jpg",
+   "author": "Bertolinephotos",
+   "license": "CC BY-SA 4.0"
+  },
+  "jesse-owens": {
+   "src": "img/sporcular/jesse-owens.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jesse_Owens_1936.jpg",
+   "author": "Acme News Photos",
+   "license": "Public domain"
+  },
+  "nadia-comaneci": {
+   "src": "img/sporcular/nadia-comaneci.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nadia_Com%C4%83neci_at_Sports_Festival_2026.jpg",
+   "author": "Nuță Lucian",
+   "license": "CC BY-SA 4.0"
+  },
+  "sergey-bubka": {
+   "src": "img/sporcular/sergey-bubka.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sergey_Bubka_2013.jpg",
+   "author": "Vinod Divakaran / Doha Stadium Plus Qatar",
+   "license": "CC BY 2.0"
+  },
+  "yelena-isinbayeva": {
+   "src": "img/sporcular/yelena-isinbayeva.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yelena_Isinbayeva_by_Augustas_Didzgalvis.jpg",
+   "author": "Augustas Didžgalvis",
+   "license": "CC BY-SA 4.0"
+  },
+  "mo-farah": {
+   "src": "img/sporcular/mo-farah.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2023_London_Marathon_-_Sir_Mo_Farah_(2)_(cropped).jpg",
+   "author": "Katie Chan",
+   "license": "CC BY-SA 4.0"
+  },
+  "eliud-kipchoge": {
+   "src": "img/sporcular/eliud-kipchoge.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eliud_Kipchoge_in_Berlin_-_2015_(cropped).jpg",
+   "author": "Denis Barthel",
+   "license": "CC BY-SA 4.0"
+  },
+  "shaun-white": {
+   "src": "img/sporcular/shaun-white.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Shaun_White_in_2018_181222-D-PB383-014_(46423162561)_(cropped).jpg",
+   "author": "Chairman of the Joint Chiefs of Staff from Washington D.C, United States",
+   "license": "CC BY 2.0"
+  },
+  "lindsey-vonn": {
+   "src": "img/sporcular/lindsey-vonn.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Lindsey_Vonn_-_240422_181204_(cropped).jpg",
+   "author": "Barcex",
+   "license": "CC BY-SA 4.0"
+  },
+  "mikaela-shiffrin": {
+   "src": "img/sporcular/mikaela-shiffrin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mikaela_Shiffrin_(Portrait).jpg",
+   "author": "Manfred Werner (Tsui)",
+   "license": "CC BY-SA 4.0"
+  },
+  "ronda-rousey": {
+   "src": "img/sporcular/ronda-rousey.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rousey_HOF_2018_(cropped).jpg",
+   "author": "Shared Account",
+   "license": "CC BY-SA 2.0"
+  },
+  "georges-st-pierre": {
+   "src": "img/sporcular/georges-st-pierre.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021_-_Centre_Stage_DG4_5765_(51654942080)_(cropped).jpg",
+   "author": "Web Summit",
+   "license": "CC BY 2.0"
+  },
+  "jon-jones": {
+   "src": "img/sporcular/jon-jones.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jon_Jones_-_Supporting_Brain_Health_Study.jpg",
+   "author": "Senate Democrats",
+   "license": "CC BY 2.0"
+  },
+  "anderson-silva": {
+   "src": "img/sporcular/anderson-silva.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Anderson_Silva.png",
+   "author": "Conselho Nacional do Ministério Público CNMP",
+   "license": "CC BY 3.0"
+  },
+  "manny-pacquiao": {
+   "src": "img/sporcular/manny-pacquiao.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Former_senator_Manny_Pacquiao_speaks_in_event_(10-01-2025)_(cropped).jpg",
+   "author": "Robert Oswald P. Alfiler for the Philippine News Agency (state-owned publication",
+   "license": "Public domain"
+  },
+  "wladimir-klitschko": {
+   "src": "img/sporcular/wladimir-klitschko.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Volodymyr_Klychko_(Vladimir_Klitschko)_of_Ukraine_at_the_59th_Munich_Security_Conference_in_Munich_on_17_February_2023_-_(cropped).jpg",
+   "author": "MSC/Kuhlmann",
+   "license": "CC BY 3.0 de"
+  },
+  "lennox-lewis": {
+   "src": "img/sporcular/lennox-lewis.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lenox_Lewis_2010_cropped.jpg",
+   "author": "-nikkon-",
+   "license": "CC BY-SA 2.0"
+  },
+  "evander-holyfield": {
+   "src": "img/sporcular/evander-holyfield.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Evander_Holyfield_LA_2011.jpg",
+   "author": "Toglenn",
+   "license": "CC BY-SA 3.0"
+  },
+  "oleksandr-usyk": {
+   "src": "img/sporcular/oleksandr-usyk.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2022_-_Centre_Stage_EN1_4500_(52471602047)_(cropped).jpg",
+   "author": "Web Summit",
+   "license": "CC BY 2.0"
+  },
+  "canelo-alvarez": {
+   "src": "img/sporcular/canelo-alvarez.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Sa%C3%BAl_%C3%81lvarez.png",
+   "author": "Box Azteca",
+   "license": "CC BY 3.0"
+  },
+  "tyson-fury": {
+   "src": "img/sporcular/tyson-fury.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tyson_Fury_at_Place_Bell,_Laval_Quebec,_Canada_-_Dec_16_2017_(cropped).jpg",
+   "author": "Mike DiDomizio",
+   "license": "CC BY-SA 4.0"
+  },
+  "anthony-joshua": {
+   "src": "img/sporcular/anthony-joshua.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Anthony_Joshua_Press_Conference_(cropped).jpg",
+   "author": "JazzyJoeyD",
+   "license": "CC BY-SA 4.0"
+  },
+  "andre-agassi": {
+   "src": "img/sporcular/andre-agassi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andre_Agassi_(2011).jpg",
+   "author": "Shinya Suzuki from New York, U.S.A.",
+   "license": "CC BY 2.0"
+  },
+  "pete-sampras": {
+   "src": "img/sporcular/pete-sampras.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pete_Sampras_Champions_Shootout_2.jpg",
+   "author": "Shinya Suzuki",
+   "license": "CC BY 2.0"
+  },
+  "maria-sharapova": {
+   "src": "img/sporcular/maria-sharapova.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Collision_2024_-_VR7_1035_(53801820852)_(cropped).jpg",
+   "author": "Collision Conf",
+   "license": "CC BY 2.0"
+  },
+  "steffi-graf": {
+   "src": "img/sporcular/steffi-graf.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Steffi_Graf_in_Hamburg_2010_(cropped).jpg",
+   "author": "Steffi_Graf_in_Hamburg.jpg: Mark Henckel from Hamburg-Altona, Deutschland (http:",
+   "license": "CC BY-SA 2.0"
+  },
+  "carlos-alcaraz": {
+   "src": "img/sporcular/carlos-alcaraz.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Carlos_Alcaraz_-_240422_192324_(cropped).jpg",
+   "author": "Barcex",
+   "license": "CC BY-SA 4.0"
+  },
+  "jannik-sinner": {
+   "src": "img/sporcular/jannik-sinner.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jannik_Sinner_2025_US_Open.jpg",
+   "author": "The White House",
+   "license": "Public domain"
+  },
+  "naomi-osaka": {
+   "src": "img/sporcular/naomi-osaka.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Naomi_Osaka_(2025_DC_Open)_01_(cropped).jpg",
+   "author": "Hameltion",
+   "license": "CC BY-SA 4.0"
+  },
+  "venus-williams": {
+   "src": "img/sporcular/venus-williams.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Venus_Williams_(2025_DC_Open)_crop.jpg",
+   "author": "Hameltion",
+   "license": "CC BY-SA 4.0"
+  },
+  "andy-murray": {
+   "src": "img/sporcular/andy-murray.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2015_Australian_Open_-_Andy_Murray_12_(cropped).jpg",
+   "author": "Brendan Dennis",
+   "license": "CC BY-SA 4.0"
+  },
+  "fernando-alonso": {
+   "src": "img/sporcular/fernando-alonso.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alonso-68_(24710447098).jpg",
+   "author": "United Autosports",
+   "license": "CC BY-SA 2.0"
+  },
+  "sebastian-vettel": {
+   "src": "img/sporcular/sebastian-vettel.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sebastian_Vettel_at_the_2026_Italian_Grand_Prix_(cropped).jpg",
+   "author": "Andrea Diodato",
+   "license": "CC BY 4.0"
+  },
+  "niki-lauda": {
+   "src": "img/sporcular/niki-lauda.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lauda_at_1982_Dutch_Grand_Prix.jpg",
+   "author": "Hans van Dijk for Anefo / neg. stroken, 1945-1989, 2.24.01.05, item number 932-2",
+   "license": "CC0"
+  },
+  "charles-leclerc": {
+   "src": "img/sporcular/charles-leclerc.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Charles_Leclerc_at_the_2026_Cannes_Film_Festival_(cropped).jpg",
+   "author": "Gabriel Hutchinson",
+   "license": "CC BY-SA 4.0"
+  },
+  "lando-norris": {
+   "src": "img/sporcular/lando-norris.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2026-08-22_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_2354_(cropped).jpg",
+   "author": "Steffen Prößdorf",
+   "license": "CC BY-SA 4.0"
+  },
+  "marc-marquez": {
+   "src": "img/sporcular/marc-marquez.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marc_Marquez_at_the_2026_Spanish_Grand_Prix_(cropped).jpg",
+   "author": "Denkmit",
+   "license": "CC BY-SA 4.0"
+  },
+  "kimi-raikkonen": {
+   "src": "img/sporcular/kimi-raikkonen.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:F12019_Schloss_Gabelhofen_(22)_(cropped).jpg",
+   "author": "XaviYuahanda",
+   "license": "CC BY-SA 4.0"
+  },
+  "sebastien-loeb": {
+   "src": "img/sporcular/sebastien-loeb.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sebastien_Loeb_2014_WTCC_Race_of_Japan.jpg",
+   "author": "Morio",
+   "license": "CC BY-SA 3.0"
+  },
+  "tony-hawk": {
+   "src": "img/sporcular/tony-hawk.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tony_Hawk_2026.jpg",
+   "author": "Cmichel67",
+   "license": "CC BY-SA 4.0"
+  },
+  "kelly-slater": {
+   "src": "img/sporcular/kelly-slater.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kelly_Slater_2017.jpg",
+   "author": "US Embassy in Fiji",
+   "license": "Public domain"
+  },
+  "allyson-felix": {
+   "src": "img/sporcular/allyson-felix.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:AllysonFelixRio2016.jpg",
+   "author": "Fernando Frazão/Agência Brasil",
+   "license": "CC BY 3.0 br"
+  },
+  "florence-griffith-joyner": {
+   "src": "img/sporcular/florence-griffith-joyner.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Florence_Griffith_Joyner2.jpg",
+   "author": "All the photographs are in the public domain and may be credited \"Courtesy Ronal",
+   "license": "Public domain"
+  },
+  "armand-duplantis": {
+   "src": "img/sporcular/armand-duplantis.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Armand_Duplantis_wins_the_Pole_Vault_at_the_2026_Wanda_Diamond_League%E2%80%99s_Weltklasse_Z%C3%BCrich_athletics_competition.jpg",
+   "author": "Quejaytee",
+   "license": "CC BY-SA 4.0"
+  },
+  "wilt-chamberlain": {
+   "src": "img/sporcular/wilt-chamberlain.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wilt_Chamberlain_1960_(cropped)_(cropped).jpg",
+   "author": "Bill Allen",
+   "license": "Public domain"
+  },
+  "bill-russell": {
+   "src": "img/sporcular/bill-russell.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bill_russell_dribbling_(cropped).jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain"
+  },
+  "dennis-rodman": {
+   "src": "img/sporcular/dennis-rodman.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dennis_Rodman_02_(34649289162)_(cropped).jpg",
+   "author": "GabboT",
+   "license": "CC BY-SA 2.0"
+  },
+  "allen-iverson": {
+   "src": "img/sporcular/allen-iverson.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Allen_Iverson_08_B.jpg",
+   "author": "Keith Allison",
+   "license": "CC BY-SA 2.0"
+  },
+  "dwyane-wade": {
+   "src": "img/sporcular/dwyane-wade.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dwyane_Wade_e1.jpg",
+   "author": "Flickr user Keith Allison",
+   "license": "CC BY-SA 2.0"
+  },
+  "kawhi-leonard": {
+   "src": "img/sporcular/kawhi-leonard.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kawhi_Leonard_(7440607)_(cropped).jpg",
+   "author": "U.S. Marine Corps photo by Lance Cpl. Mhecaela J. Watts",
+   "license": "Public domain"
+  },
+  "victor-wembanyama": {
+   "src": "img/sporcular/victor-wembanyama.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2024.jpg",
+   "author": "Frenchieinportland",
+   "license": "CC BY 4.0"
+  },
+  "yao-ming": {
+   "src": "img/sporcular/yao-ming.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yao_Ming_in_2014_(cropped).jpg",
+   "author": "World Travel &amp; Tourism Council",
+   "license": "CC BY 2.0"
+  },
+  "pau-gasol": {
+   "src": "img/sporcular/pau-gasol.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:PauCaptura.jpg",
+   "author": "Dabryna",
+   "license": "CC BY-SA 4.0"
+  },
+  "manu-ginobili": {
+   "src": "img/sporcular/manu-ginobili.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Manu_Ginobili_Spurs-Magic011_(cropped).jpg",
+   "author": "Mike",
+   "license": "CC BY-SA 2.0"
+  },
+  "tony-parker": {
+   "src": "img/sporcular/tony-parker.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tony_Parker_France_20260704_(2).jpg",
+   "author": "Zafer",
+   "license": "CC BY 4.0"
+  },
+  "steve-nash": {
+   "src": "img/sporcular/steve-nash.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:SteveNash2014.jpg",
+   "author": "Scott L from Los Angeles, United States of America",
+   "license": "CC BY-SA 2.0"
+  },
+  "kyrie-irving": {
+   "src": "img/sporcular/kyrie-irving.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kyrie_Irving_(51830909437)_(cropped).jpg",
+   "author": "Erik Drost",
+   "license": "CC BY 2.0"
+  },
+  "russell-westbrook": {
+   "src": "img/sporcular/russell-westbrook.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Russell_Westbrook_(March_21,_2022)_(cropped).jpg",
+   "author": "Erik Drost",
+   "license": "CC BY 2.0"
+  },
+  "james-harden": {
+   "src": "img/sporcular/james-harden.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Harden_dribbling_midcourt,_Cavaliers_vs_Nets_on_January_17,_2022_(cropped).jpg",
+   "author": "Erik Drost",
+   "license": "CC BY 2.0"
+  },
+  "damian-lillard": {
+   "src": "img/sporcular/damian-lillard.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Damian_Lillard_(2021)_(cropped).jpg",
+   "author": "Erik Drost",
+   "license": "CC BY 2.0"
+  },
+  "caitlin-clark": {
+   "src": "img/sporcular/caitlin-clark.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Caitlin_Clark_12_United_States_20260913_(6)_(cropped).JPG",
+   "author": "User:Zafer",
+   "license": "CC BY-SA 4.0"
+  },
+  "ian-thorpe": {
+   "src": "img/sporcular/ian-thorpe.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ian_Thorpe_2012.jpg",
+   "author": "Doha Stadium Plus Qatar from Doha, Qatar",
+   "license": "CC BY 2.0"
+  },
+  "katie-ledecky": {
+   "src": "img/sporcular/katie-ledecky.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Katie_Ledecky_at_the_2023_Golden_Goggle_Awards_(cropped).jpg",
+   "author": "Mledecky",
+   "license": "CC0"
+  },
+  "mark-spitz": {
+   "src": "img/sporcular/mark-spitz.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mark_Spitz.jpg",
+   "author": "Doha Stadium Plus Qatar Photograph: Vinod Divakaran (www.dohastadiumplusqatar.co",
+   "license": "CC BY 2.0"
+  },
+  "michael-johnson": {
+   "src": "img/sporcular/michael-johnson.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:AB1_5187_(55648935398)_(cropped).jpg",
+   "author": "Web Summit",
+   "license": "CC BY 4.0"
+  },
+  "yuzuru-hanyu": {
+   "src": "img/sporcular/yuzuru-hanyu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2018_Winter_Olympics_-_Yuzuru_Hanyu_(cropped).jpg",
+   "author": "David W. Carmichael",
+   "license": "CC BY-SA 3.0"
+  },
+  "kim-yuna": {
+   "src": "img/sporcular/kim-yuna.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:YuNaKimInVancouver.jpg",
+   "author": "Sfcphoto.KeunHwa",
+   "license": "CC BY 3.0"
+  },
+  "garry-kasparov": {
+   "src": "img/sporcular/garry-kasparov.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Garri_Kasparow_(18776605665)_(cropped)_2.jpg",
+   "author": "Fryta 73 from Strzegom",
+   "license": "CC BY-SA 2.0"
+  },
+  "magnus-carlsen": {
+   "src": "img/sporcular/magnus-carlsen.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Magnus_Carlsen_Tata_2023_-_71_(cropped_v4).jpg",
+   "author": "Frans Peeters Photography",
+   "license": "CC BY-SA 2.0"
+  },
+  "ronnie-o-sullivan": {
+   "src": "img/sporcular/ronnie-o-sullivan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ronnie_O%E2%80%99Sullivan_at_Snooker_German_Masters_(DerHexer)_2015-02-06_07.jpg",
+   "author": "DerHexer",
+   "license": "CC BY-SA 4.0"
+  },
+  "shohei-ohtani": {
+   "src": "img/sporcular/shohei-ohtani.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dodgers_at_Nationals_(53677192000)_(cropped).jpg",
+   "author": "All-Pro Reels from District of Columbia, USA",
+   "license": "CC BY-SA 2.0"
+  },
+  "babe-ruth": {
+   "src": "img/sporcular/babe-ruth.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Babe_Ruth2.jpg",
+   "author": "Irwin, La Broad, &amp; Pudlin.",
+   "license": "Public domain"
+  },
+  "eddy-merckx": {
+   "src": "img/sporcular/eddy-merckx.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eddy_Merckx_en_1971.jpg",
+   "author": "Panini",
+   "license": "Public domain"
+  },
+  "jackie-robinson": {
+   "src": "img/sporcular/jackie-robinson.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jackie_Robinson,_NPG_97_135.jpg",
+   "author": "Harry Warnecke / Frank Livia / Robert F. Cranston / William Klein",
+   "license": "CC0"
+  },
+  "sugar-ray-leonard": {
+   "src": "img/sporcular/sugar-ray-leonard.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sugar_Ray_Leonard.jpg",
+   "author": "Kingkongphoto &amp; www.celebrity-photos.com from Laurel Maryland, USA",
+   "license": "CC BY-SA 2.0"
+  },
+  "martina-navratilova": {
+   "src": "img/sporcular/martina-navratilova.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Martina_Navratilova_-_240422_183713_(cropped).jpg",
+   "author": "Barcex",
+   "license": "CC BY-SA 4.0"
+  },
+  "bjorn-borg": {
+   "src": "img/sporcular/bjorn-borg.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bjorn_Borg_en_2014.jpg",
+   "author": "Michaël Bemelmans",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "turk-futbolcular": {
+  "hakan-sukur": {
+   "src": "img/turk-futbolcular/hakan-sukur.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hakan.jpg",
+   "author": "Vulkahn at German Wikipedia",
+   "license": "CC BY-SA 3.0"
+  },
+  "arda-turan": {
+   "src": "img/turk-futbolcular/arda-turan.webp",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%90%D1%80%D0%B4%D0%B0_%D0%A2%D1%83%D1%80%D0%B0%D0%BD_(cropped).webp",
+   "author": "ФК \"Карпати\" Львів",
+   "license": "CC BY 4.0"
+  },
+  "arda-guler": {
+   "src": "img/turk-futbolcular/arda-guler.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Arda_G%C3%BCler_2025.jpg",
+   "author": "LawEnthusiast",
+   "license": "CC BY-SA 4.0"
+  },
+  "rustu-recber": {
+   "src": "img/turk-futbolcular/rustu-recber.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rustu_Recber_2010.jpg",
+   "author": "Esteban869",
+   "license": "CC BY-SA 3.0"
+  },
+  "emre-belozoglu": {
+   "src": "img/turk-futbolcular/emre-belozoglu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emre_Bel%C3%B6zo%C4%9Flu_Kas%C4%B1mpa%C5%9Fa_SK_20260130_(4).jpg",
+   "author": "Zafer",
+   "license": "CC BY 4.0"
+  },
+  "hakan-calhanoglu": {
+   "src": "img/turk-futbolcular/hakan-calhanoglu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:AUT_vs._TUR_2016-03-29_(342).jpg",
+   "author": "Steindy (talk) 10:15, 11 April 2016 (UTC)",
+   "license": "CC BY-SA 3.0"
+  },
+  "kerem-akturkoglu": {
+   "src": "img/turk-futbolcular/kerem-akturkoglu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kerem_Akt%C3%BCrko%C4%9Flu_9_Fenerbah%C3%A7e_20260805_(11).JPG",
+   "author": "User:Zafer",
+   "license": "CC BY-SA 4.0"
+  },
+  "burak-yilmaz": {
+   "src": "img/turk-futbolcular/burak-yilmaz.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Burak_Y%C4%B1lmaz_20231008_3_(cropped).jpg",
+   "author": "Beşiktaş JK",
+   "license": "CC BY 2.0"
+  },
+  "kenan-yildiz": {
+   "src": "img/turk-futbolcular/kenan-yildiz.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kenan_Y%C4%B1ld%C4%B1z_in_the_international_match_(March_2025)_(cropped).jpg",
+   "author": "Original: mlsz.hu – the official website of the Hungarian Football Federation / ",
+   "license": "Attribution"
+  },
+  "metin-oktay": {
+   "src": "img/turk-futbolcular/metin-oktay.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Metin_Oktay.jpg",
+   "author": "Harry Pot / Anefo",
+   "license": "CC0"
+  },
+  "lefter-kucukandonyadis": {
+   "src": "img/turk-futbolcular/lefter-kucukandonyadis.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lefter_K%C3%BC%C3%A7%C3%BCkandonyadis.jpg",
+   "author": "LuCKY",
+   "license": "CC0"
+  },
+  "ridvan-dilmen": {
+   "src": "img/turk-futbolcular/ridvan-dilmen.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:R%C4%B1dvan_Dilmen.jpg",
+   "author": "LuCKY",
+   "license": "CC0"
+  },
+  "sergen-yalcin": {
+   "src": "img/turk-futbolcular/sergen-yalcin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sergen_Yal%C3%A7%C4%B1n_2019_(2).jpg",
+   "author": "beIN SPORTS Türkiye",
+   "license": "CC BY 4.0"
+  },
+  "volkan-demirel": {
+   "src": "img/turk-futbolcular/volkan-demirel.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Volkan_Demirel%2714-15.JPG",
+   "author": "Ultraslansi",
+   "license": "CC BY-SA 4.0"
+  },
+  "nihat-kahveci": {
+   "src": "img/turk-futbolcular/nihat-kahveci.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:AUT_vs._TUR_2016-03-29_(186).jpg",
+   "author": "Steindy (talk) 23:56, 10 April 2016 (UTC)",
+   "license": "CC BY-SA 3.0"
+  },
+  "tuncay-sanli": {
+   "src": "img/turk-futbolcular/tuncay-sanli.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:AUT_vs._TUR_2016-03-29_(188).jpg",
+   "author": "Steindy (talk) 23:57, 10 April 2016 (UTC)",
+   "license": "CC BY-SA 3.0"
+  },
+  "cenk-tosun": {
+   "src": "img/turk-futbolcular/cenk-tosun.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cenk_Tosun_in_2023.jpg",
+   "author": "Beşiktaş",
+   "license": "CC BY 2.0"
+  },
+  "hamit-altintop": {
+   "src": "img/turk-futbolcular/hamit-altintop.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hamit_Alt%C4%B1ntop_2015.JPG",
+   "author": "Ultraslansi",
+   "license": "CC BY-SA 4.0"
+  },
+  "nuri-sahin": {
+   "src": "img/turk-futbolcular/nuri-sahin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nuri_%C5%9Eahin_at_Antalyaspor_vs_Trabzonspor_20211211_(6)_(cropped).jpg",
+   "author": "Antalyaspor A.Ş.",
+   "license": "CC BY 2.0"
+  },
+  "okan-buruk": {
+   "src": "img/turk-futbolcular/okan-buruk.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Okan_Buruk_Galatasaray_20261123.jpg",
+   "author": "User:Zafer",
+   "license": "CC BY-SA 4.0"
+  },
+  "hasan-sas": {
+   "src": "img/turk-futbolcular/hasan-sas.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hasan_%C5%9Ea%C5%9F%2713.JPG",
+   "author": "Ultraslansi",
+   "license": "CC BY-SA 3.0"
+  },
+  "bulent-korkmaz": {
+   "src": "img/turk-futbolcular/bulent-korkmaz.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Y%C4%B1l%C4%B1n_Futbol_Oscarlar%C4%B1_%C3%96d%C3%BCl_T%C3%B6reni_B%C3%BClent_Korkmaz.jpg",
+   "author": "Küçükçekmece",
+   "license": "CC BY-SA 2.0"
+  },
+  "alpay-ozalan": {
+   "src": "img/turk-futbolcular/alpay-ozalan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alpay.jpg",
+   "author": "F. Höhn",
+   "license": "CC BY-SA 3.0"
+  },
+  "tugay-kerimoglu": {
+   "src": "img/turk-futbolcular/tugay-kerimoglu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tugay_kerioglu_in_2016.jpg",
+   "author": "Biser Todorov",
+   "license": "CC BY-SA 4.0"
+  },
+  "umit-davala": {
+   "src": "img/turk-futbolcular/umit-davala.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C3%9Cmit_Davala.JPG",
+   "author": "Ultraslansi",
+   "license": "CC BY-SA 3.0"
+  },
+  "ergun-penbe": {
+   "src": "img/turk-futbolcular/ergun-penbe.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Erg%C3%BCn_penbe%2713.JPG",
+   "author": "Ultraslansi",
+   "license": "CC BY-SA 3.0"
+  },
+  "hakan-unsal": {
+   "src": "img/turk-futbolcular/hakan-unsal.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hakan_%C3%9Cnsal.jpg",
+   "author": "Ultraslansi",
+   "license": "CC BY-SA 3.0"
+  },
+  "oguz-cetin": {
+   "src": "img/turk-futbolcular/oguz-cetin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:O%C4%9Fuz_%C3%87etin_Fenerbah%C3%A7e_20260717_(3).jpg",
+   "author": "Zafer",
+   "license": "CC BY 4.0"
+  },
+  "fatih-terim": {
+   "src": "img/turk-futbolcular/fatih-terim.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fatih_Terim_2018.jpg",
+   "author": "Ирина Рыбакова",
+   "license": "CC BY-SA 3.0"
+  },
+  "semih-senturk": {
+   "src": "img/turk-futbolcular/semih-senturk.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Semih_%C5%9Eent%C3%BCrk_2023.jpg",
+   "author": "Serkan Yakın",
+   "license": "CC BY-SA 3.0"
+  },
+  "gokhan-gonul": {
+   "src": "img/turk-futbolcular/gokhan-gonul.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:G%C3%B6khan_G%C3%B6n%C3%BCl_-_AUT_vs._TUR_2016-03-29_(244).jpg",
+   "author": "Steindy (talk) 00:04, 11 April 2016 (UTC)",
+   "license": "CC BY-SA 3.0"
+  },
+  "mehmet-topal": {
+   "src": "img/turk-futbolcular/mehmet-topal.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:AUT_vs._TUR_2016-03-29_(320).jpg",
+   "author": "Steindy (talk) 10:12, 11 April 2016 (UTC)",
+   "license": "CC BY-SA 3.0"
+  },
+  "selcuk-inan": {
+   "src": "img/turk-futbolcular/selcuk-inan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:AUT_vs._TUR_2016-03-29_(253).jpg",
+   "author": "Steindy (talk) 00:05, 11 April 2016 (UTC)",
+   "license": "CC BY-SA 3.0"
+  },
+  "sabri-sarioglu": {
+   "src": "img/turk-futbolcular/sabri-sarioglu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sabri_Sarioglu.JPG",
+   "author": "Ultraslansi",
+   "license": "CC BY-SA 3.0"
+  },
+  "halil-altintop": {
+   "src": "img/turk-futbolcular/halil-altintop.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Halil_Altintop_-_FC_Augsburg_(cropped).jpg",
+   "author": "Maerwa",
+   "license": "CC BY-SA 3.0"
+  },
+  "ozan-tufan": {
+   "src": "img/turk-futbolcular/ozan-tufan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:AUT_vs._TUR_2016-03-29_(328).jpg",
+   "author": "Steindy (talk) 10:13, 11 April 2016 (UTC)",
+   "license": "CC BY-SA 3.0"
+  },
+  "caner-erkin": {
+   "src": "img/turk-futbolcular/caner-erkin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:AUT_vs._TUR_2016-03-29_(355).jpg",
+   "author": "Steindy (talk) 10:16, 11 April 2016 (UTC)",
+   "license": "CC BY-SA 3.0"
+  },
+  "emre-mor": {
+   "src": "img/turk-futbolcular/emre-mor.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emre_mor_(cropped).jpg",
+   "author": "Harpagornis",
+   "license": "CC BY-SA 4.0"
+  },
+  "cengiz-under": {
+   "src": "img/turk-futbolcular/cengiz-under.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C3%9Cnder_Turkey.jpg",
+   "author": "Антон Зайцев",
+   "license": "CC BY-SA 3.0"
+  },
+  "merih-demiral": {
+   "src": "img/turk-futbolcular/merih-demiral.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Merih_Demiral_2026.jpg",
+   "author": "OmarZi64",
+   "license": "CC BY 4.0"
+  },
+  "caglar-soyuncu": {
+   "src": "img/turk-futbolcular/caglar-soyuncu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C3%87a%C4%9Flar_S%C3%B6y%C3%BCnc%C3%BC_4_Fenerbah%C3%A7e_20260805_(1)_(cropped).JPG",
+   "author": "User:Zafer",
+   "license": "CC BY-SA 4.0"
+  },
+  "zeki-celik": {
+   "src": "img/turk-futbolcular/zeki-celik.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zeki_%C3%A7elik_2020.jpg",
+   "author": "soccer.ru",
+   "license": "CC BY-SA 3.0"
+  },
+  "ferdi-kadioglu": {
+   "src": "img/turk-futbolcular/ferdi-kadioglu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ferdi_Kad%C4%B1o%C4%9Flu_2024.jpg",
+   "author": "This photo is available from Serkan Yakın and https://www.sekoloji.com/detay/. T",
+   "license": "CC BY 3.0"
+  },
+  "orkun-kokcu": {
+   "src": "img/turk-futbolcular/orkun-kokcu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Orkun_K%C3%B6k%C3%A7%C3%BC_20260121_(2)_-_cropped_version.jpg",
+   "author": "Original: Zafer Derivative work: FootyBystander",
+   "license": "CC BY 4.0"
+  },
+  "baris-alper-yilmaz": {
+   "src": "img/turk-futbolcular/baris-alper-yilmaz.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bar%C4%B1%C5%9F_Alper_Y%C4%B1lmaz_Galatasaray_20261123_(1)_(cropped).JPG",
+   "author": "User:Zafer",
+   "license": "CC BY-SA 4.0"
+  },
+  "ugurcan-cakir": {
+   "src": "img/turk-futbolcular/ugurcan-cakir.png",
+   "page": "https://commons.wikimedia.org/wiki/File:U%C4%9Furcan_%C3%87ak%C4%B1r_-_beIN-Sports-Reklam_(2021)_(cropped).png",
+   "author": "beIN SPORTS Türkiye",
+   "license": "CC BY 3.0"
+  },
+  "mert-gunok": {
+   "src": "img/turk-futbolcular/mert-gunok.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mert_G%C3%BCnok_34_Fenerbah%C3%A7e_20260805_(6)_(cropped).JPG",
+   "author": "User:Zafer",
+   "license": "CC BY-SA 4.0"
+  },
+  "irfan-can-kahveci": {
+   "src": "img/turk-futbolcular/irfan-can-kahveci.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C4%B0rfan_Can_Kahveci_17_Fenerbah%C3%A7e_20260805_(3)_(cropped).JPG",
+   "author": "User:Zafer",
+   "license": "CC BY-SA 4.0"
+  },
+  "yusuf-yazici": {
+   "src": "img/turk-futbolcular/yusuf-yazici.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rus-Turkey_(6).jpg",
+   "author": "Антон Зайцев",
+   "license": "CC BY-SA 3.0"
+  },
+  "salih-ozcan": {
+   "src": "img/turk-futbolcular/salih-ozcan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_(DFB-Pokal_2023-24)_by_Sandro_Halank%E2%80%93032.jpg",
+   "author": "Sandro Halank, Wikimedia Commons",
+   "license": "CC BY-SA 4.0"
+  },
+  "abdulkadir-omur": {
+   "src": "img/turk-futbolcular/abdulkadir-omur.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Abdus_Omur_2017.jpg",
+   "author": "senolsengul at Pixabay",
+   "license": "CC0"
+  },
+  "kaan-ayhan": {
+   "src": "img/turk-futbolcular/kaan-ayhan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kaan_Ayhan_Galatasaray_20261123_(2)_(cropped).JPG",
+   "author": "User:Zafer",
+   "license": "CC BY-SA 4.0"
+  },
+  "tolga-zengin": {
+   "src": "img/turk-futbolcular/tolga-zengin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tolga_Zengin_2011.jpg",
+   "author": "Vladimir Maiorov",
+   "license": "CC BY-SA 3.0"
+  },
+  "oguzhan-ozyakup": {
+   "src": "img/turk-futbolcular/oguzhan-ozyakup.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:AUT_vs._TUR_2016-03-29_(312).jpg",
+   "author": "Steindy (talk) 10:11, 11 April 2016 (UTC)",
+   "license": "CC BY-SA 3.0"
+  },
+  "gokdeniz-karadeniz": {
+   "src": "img/turk-futbolcular/gokdeniz-karadeniz.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rubin-Loco_(6).jpg",
+   "author": "Дмитрий Голубович",
+   "license": "CC BY-SA 3.0"
+  },
+  "servet-cetin": {
+   "src": "img/turk-futbolcular/servet-cetin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Servet_%C3%87etin_Mersin_%C4%B0Y.JPG",
+   "author": "Ultraslansi",
+   "license": "CC BY-SA 4.0"
+  },
+  "serdar-aziz": {
+   "src": "img/turk-futbolcular/serdar-aziz.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Serdar_Aziz%2714.JPG",
+   "author": "Ultraslansi",
+   "license": "CC BY-SA 3.0"
+  },
+  "emre-asik": {
+   "src": "img/turk-futbolcular/emre-asik.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emre_A%C5%9F%C4%B1k.jpg",
+   "author": "Ultraslansi",
+   "license": "CC BY-SA 3.0"
+  },
+  "hakan-balta": {
+   "src": "img/turk-futbolcular/hakan-balta.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hakan_Kadir_Balta%2714.JPG",
+   "author": "Ultraslansi",
+   "license": "CC BY-SA 4.0"
+  },
+  "mehmet-aurelio": {
+   "src": "img/turk-futbolcular/mehmet-aurelio.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aurelio_in_Turkey_Jersey.JPG",
+   "author": "Umi1903",
+   "license": "CC BY-SA 3.0"
+  },
+  "colin-kazim-richards": {
+   "src": "img/turk-futbolcular/colin-kazim-richards.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Colin_Kazim_Richards_Bursaspor.JPG",
+   "author": "Ultraslansi",
+   "license": "CC BY-SA 3.0"
+  },
+  "tumer-metin": {
+   "src": "img/turk-futbolcular/tumer-metin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:T%C3%BCmer_Metin.jpg",
+   "author": "Steindy",
+   "license": "CC BY-SA 3.0"
+  },
+  "fatih-tekke": {
+   "src": "img/turk-futbolcular/fatih-tekke.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FTekke.JPG",
+   "author": "Mikhail Slain",
+   "license": "CC BY-SA 3.0"
+  }
  }
 };

@@ -113,7 +113,7 @@ Lamborghini Diablo|Klasik|Lamborghini Diablo
 Lamborghini Miura|Klasik|Lamborghini Miura
 Porsche 918 Spyder|Hiper araba|Porsche 918 Spyder
 Porsche Carrera GT|Süper spor|Porsche Carrera GT
-Mercedes 190E|Klasik|Mercedes-Benz 190 E 2.5-16 Evolution II
+Mercedes 190E|Klasik|Mercedes-Benz W201
 BMW i8|Hibrit spor|BMW i8
 Audi TT|Spor|Audi TT
 Audi Quattro|Ralli|Audi Quattro
@@ -133,5 +133,3 @@ Kia EV6|Elektrikli|Kia EV6
 Hyundai Ioniq 5|Elektrikli|Hyundai Ioniq 5
 Range Rover Evoque|SUV|Range Rover Evoque
 Volkswagen Scirocco|Spor|Volkswagen Scirocco
-Opel Calibra|Klasik|Opel Calibra
-Renault 5|Klasik|Renault 5

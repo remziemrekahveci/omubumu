@@ -15,7 +15,7 @@ Burak Yılmaz|Forvet
 Kenan Yıldız|Forvet
 Metin Oktay|Forvet
 Lefter Küçükandonyadis|Forvet
-Tanju Çolak|Forvet
+Tanju Çolak|Forvet||-
 Rıdvan Dilmen|Orta saha
 Sergen Yalçın|Orta saha
 Volkan Demirel|Kaleci
@@ -66,19 +66,5 @@ Emre Aşık|Defans
 Hakan Balta|Defans
 Mehmet Aurélio|Orta saha
 Colin Kazım-Richards|Forvet
-Yıldıray Baştürk|Orta saha
 Tümer Metin|Orta saha
-Okan Yılmaz|Forvet
 Fatih Tekke|Forvet
-Arif Erdem|Forvet
-Ali Sami Yen|Kurucu
-Can Bartu|Orta saha
-Feyyaz Uçar|Forvet
-Aykut Kocaman|Forvet
-Ertuğrul Sağlam|Forvet
-Bülent Uygun|Forvet
-Altay Bayındır|Kaleci
-Eren Elmalı|Defans
-Semih Kılıçsoy|Forvet
-Can Uzun|Forvet
-Yunus Akgün|Kanat

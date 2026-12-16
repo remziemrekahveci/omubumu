@@ -17,7 +17,7 @@ Pamukkale|Denizli
 Petra|Ürdün
 Kurtarıcı İsa Heykeli|Brezilya|Christ the Redeemer (statue)
 Sultanahmet Camii|İstanbul|Blue Mosque, Istanbul
-Özgürlük Heykeli|ABD|Statue of Liberty
+Özgürlük Heykeli|ABD|Statue of Liberty|Statue of Liberty 7.jpg
 Big Ben|Londra
 Efes|İzmir|Ephesus
 Chichen Itza|Meksika
@@ -46,10 +46,9 @@ Dolmabahçe Sarayı|İstanbul|Dolmabahçe Palace
 Süleymaniye Camii|İstanbul|Süleymaniye Mosque
 Yerebatan Sarnıcı|İstanbul|Basilica Cistern
 Anıtkabir|Ankara
-Selimiye Camii|Edirne|Selimiye Mosque
+Selimiye Camii|Edirne|Selimiye Mosque, Edirne
 Bergama|İzmir|Pergamon
 Hierapolis|Denizli
-Zeugma|Gaziantep|Zeugma (Euphrates)
 İshak Paşa Sarayı|Ağrı|Ishak Pasha Palace
 Mevlana Müzesi|Konya|Mevlana Museum
 Ölüdeniz|Muğla|Ölüdeniz
@@ -79,7 +78,6 @@ Iguazu Şelaleleri|Güney Amerika|Iguazu Falls
 Ha Long Körfezi|Vietnam|Hạ Long Bay
 Santorini|Yunanistan
 Bora Bora|Fransız Polinezyası
-Maldivler|Hint Okyanusu|Maldives
 Everest|Himalaya|Mount Everest
 Matterhorn|İsviçre
 Uluru|Avustralya
@@ -102,7 +100,6 @@ Schönbrunn Sarayı|Viyana|Schönbrunn Palace
 Peterhof|Rusya|Peterhof Palace
 Kızıl Meydan|Moskova|Red Square
 Mescid-i Aksa|Kudüs|Al-Aqsa Mosque
-Şeyh Zayed Camii|Abu Dabi|Sheikh Zayed Grand Mosque
 Kabe|Mekke|Kaaba
 Registan|Semerkant|Registan
 Persepolis|İran
@@ -133,6 +130,6 @@ Hattuşa|Çorum|Hattusa
 Divriği Ulu Camii|Sivas|Great Mosque and Hospital of Divriği
 Ihlara Vadisi|Aksaray|Ihlara Valley
 Salda Gölü|Burdur|Lake Salda
-Kelebekler Vadisi|Muğla|Butterfly Valley (Fethiye)
 Akdamar Adası|Van|Akdamar Island
 Ürgüp Peribacaları|Nevşehir|Fairy chimney
+Mostar Köprüsü|Bosna-Hersek|Stari Most

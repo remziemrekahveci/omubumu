@@ -116,7 +116,7 @@ window.CATEGORIES.push({
     {"id": "lamborghini-miura", "name": "Lamborghini Miura", "tag": "Klasik", "wiki": "en:Lamborghini Miura"},
     {"id": "porsche-918-spyder", "name": "Porsche 918 Spyder", "tag": "Hiper araba", "wiki": "en:Porsche 918 Spyder"},
     {"id": "porsche-carrera-gt", "name": "Porsche Carrera GT", "tag": "Süper spor", "wiki": "en:Porsche Carrera GT"},
-    {"id": "mercedes-190e", "name": "Mercedes 190E", "tag": "Klasik", "wiki": "en:Mercedes-Benz 190 E 2.5-16 Evolution II"},
+    {"id": "mercedes-190e", "name": "Mercedes 190E", "tag": "Klasik", "wiki": "en:Mercedes-Benz W201"},
     {"id": "bmw-i8", "name": "BMW i8", "tag": "Hibrit spor", "wiki": "en:BMW i8"},
     {"id": "audi-tt", "name": "Audi TT", "tag": "Spor", "wiki": "en:Audi TT"},
     {"id": "audi-quattro", "name": "Audi Quattro", "tag": "Ralli", "wiki": "en:Audi Quattro"},
@@ -136,7 +136,5 @@ window.CATEGORIES.push({
     {"id": "hyundai-ioniq-5", "name": "Hyundai Ioniq 5", "tag": "Elektrikli", "wiki": "en:Hyundai Ioniq 5"},
     {"id": "range-rover-evoque", "name": "Range Rover Evoque", "tag": "SUV", "wiki": "en:Range Rover Evoque"},
     {"id": "volkswagen-scirocco", "name": "Volkswagen Scirocco", "tag": "Spor", "wiki": "en:Volkswagen Scirocco"},
-    {"id": "opel-calibra", "name": "Opel Calibra", "tag": "Klasik", "wiki": "en:Opel Calibra"},
-    {"id": "renault-5", "name": "Renault 5", "tag": "Klasik", "wiki": "en:Renault 5"},
   ],
 });

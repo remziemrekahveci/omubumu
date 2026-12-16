@@ -10,7 +10,7 @@ Londra|İngiltere|London
 New York|ABD|New York City
 Roma|İtalya|Rome
 Barselona|İspanya|Barcelona
-Dubai|BAE
+Dubai|BAE|Dubai|Dubai Skyline mit Burj Khalifa (cropped).jpg
 Tokyo|Japonya
 Amsterdam|Hollanda
 Venedik|İtalya|Venice
@@ -133,5 +133,3 @@ Bali (Denpasar)|Endonezya|Denpasar
 Hiroşima|Japonya|Hiroshima
 Kathmandu|Nepal
 Agra|Hindistan
-Siena|İtalya
-Bordeaux|Fransa

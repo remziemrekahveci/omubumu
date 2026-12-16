@@ -13,7 +13,7 @@ window.CATEGORIES.push({
     {"id": "new-york", "name": "New York", "tag": "ABD", "wiki": "en:New York City"},
     {"id": "roma", "name": "Roma", "tag": "İtalya", "wiki": "en:Rome"},
     {"id": "barselona", "name": "Barselona", "tag": "İspanya", "wiki": "en:Barcelona"},
-    {"id": "dubai", "name": "Dubai", "tag": "BAE", "wiki": "en:Dubai"},
+    {"id": "dubai", "name": "Dubai", "tag": "BAE", "wiki": "en:Dubai", "photo": "Dubai Skyline mit Burj Khalifa (cropped).jpg"},
     {"id": "tokyo", "name": "Tokyo", "tag": "Japonya", "wiki": "en:Tokyo"},
     {"id": "amsterdam", "name": "Amsterdam", "tag": "Hollanda", "wiki": "en:Amsterdam"},
     {"id": "venedik", "name": "Venedik", "tag": "İtalya", "wiki": "en:Venice"},
@@ -136,7 +136,5 @@ window.CATEGORIES.push({
     {"id": "hirosima", "name": "Hiroşima", "tag": "Japonya", "wiki": "en:Hiroshima"},
     {"id": "kathmandu", "name": "Kathmandu", "tag": "Nepal", "wiki": "en:Kathmandu"},
     {"id": "agra", "name": "Agra", "tag": "Hindistan", "wiki": "en:Agra"},
-    {"id": "siena", "name": "Siena", "tag": "İtalya", "wiki": "en:Siena"},
-    {"id": "bordeaux", "name": "Bordeaux", "tag": "Fransa", "wiki": "en:Bordeaux"},
   ],
 });

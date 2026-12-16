@@ -27,7 +27,6 @@ Simone Biles|Jimnastik
 Max Verstappen|Formula 1
 Khabib Nurmagomedov|MMA
 Floyd Mayweather Jr.|Boks
-Naim Süleymanoğlu|Halter
 Shaquille O'Neal|Basketbol
 Magic Johnson|Basketbol
 Larry Bird|Basketbol
@@ -54,7 +53,6 @@ Yusuf Dikeç|Atıcılık
 Kenan Sofuoğlu|Motosiklet
 Toprak Razgatlıoğlu|Motosiklet
 Ramil Guliyev|Atletizm
-Süreyya Ayhan|Atletizm
 Servet Tazegül|Tekvando
 Wayne Gretzky|Buz hokeyi
 Tom Brady|Amerikan futbolu
@@ -130,3 +128,8 @@ Magnus Carlsen|Satranç
 Ronnie O'Sullivan|Bilardo
 Shohei Ohtani|Beyzbol
 Babe Ruth|Beyzbol
+Eddy Merckx|Bisiklet
+Jackie Robinson|Beyzbol
+Sugar Ray Leonard|Boks
+Martina Navratilova|Tenis
+Björn Borg|Tenis
