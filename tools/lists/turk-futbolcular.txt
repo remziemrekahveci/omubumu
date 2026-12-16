@@ -1,0 +1,84 @@
+id: turk-futbolcular
+title: Türk Futbolcular
+noun: Türk futbolcu
+question: Hangisi daha iyi?
+intro: Lefter'den Arda Güler'e Türk futbolunun yıldızları. Her eşleşmede birini ele, en iyisi kalana kadar devam et.
+---
+Hakan Şükür|Forvet
+Arda Turan|Orta saha
+Arda Güler|Orta saha
+Rüştü Reçber|Kaleci
+Emre Belözoğlu|Orta saha
+Hakan Çalhanoğlu|Orta saha
+Kerem Aktürkoğlu|Kanat
+Burak Yılmaz|Forvet
+Kenan Yıldız|Forvet
+Metin Oktay|Forvet
+Lefter Küçükandonyadis|Forvet
+Tanju Çolak|Forvet
+Rıdvan Dilmen|Orta saha
+Sergen Yalçın|Orta saha
+Volkan Demirel|Kaleci
+Nihat Kahveci|Forvet
+Tuncay Şanlı|Forvet
+Cenk Tosun|Forvet
+Hamit Altıntop|Orta saha
+Nuri Şahin|Orta saha
+Okan Buruk|Orta saha
+Hasan Şaş|Kanat
+Bülent Korkmaz|Defans
+Alpay Özalan|Defans
+Tugay Kerimoğlu|Orta saha
+Ümit Davala|Defans
+Ergün Penbe|Defans
+Hakan Ünsal|Defans
+Oğuz Çetin|Orta saha
+Fatih Terim|Defans
+Semih Şentürk|Forvet
+Gökhan Gönül|Defans
+Mehmet Topal|Orta saha
+Selçuk İnan|Orta saha
+Sabri Sarıoğlu|Defans
+Halil Altıntop|Forvet
+Ozan Tufan|Orta saha
+Caner Erkin|Defans
+Emre Mor|Kanat
+Cengiz Ünder|Kanat
+Merih Demiral|Defans
+Çağlar Söyüncü|Defans
+Zeki Çelik|Defans
+Ferdi Kadıoğlu|Defans
+Orkun Kökçü|Orta saha
+Barış Alper Yılmaz|Kanat
+Uğurcan Çakır|Kaleci
+Mert Günok|Kaleci
+İrfan Can Kahveci|Orta saha
+Yusuf Yazıcı|Orta saha
+Salih Özcan|Orta saha
+Abdülkadir Ömür|Orta saha
+Kaan Ayhan|Defans
+Tolga Zengin|Kaleci
+Oğuzhan Özyakup|Orta saha
+Gökdeniz Karadeniz|Kanat
+Servet Çetin|Defans
+Serdar Aziz|Defans
+Emre Aşık|Defans
+Hakan Balta|Defans
+Mehmet Aurélio|Orta saha
+Colin Kazım-Richards|Forvet
+Yıldıray Baştürk|Orta saha
+Tümer Metin|Orta saha
+Okan Yılmaz|Forvet
+Fatih Tekke|Forvet
+Arif Erdem|Forvet
+Ali Sami Yen|Kurucu
+Can Bartu|Orta saha
+Feyyaz Uçar|Forvet
+Aykut Kocaman|Forvet
+Ertuğrul Sağlam|Forvet
+Bülent Uygun|Forvet
+Altay Bayındır|Kaleci
+Eren Elmalı|Defans
+Semih Kılıçsoy|Forvet
+Can Uzun|Forvet
+Yunus Akgün|Kanat

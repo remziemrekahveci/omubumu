@@ -1,0 +1,73 @@
+id: kopekler
+title: Köpek Irkları
+noun: köpek ırkı
+question: Hangisini sahiplenirsin?
+intro: Golden'dan Kangal'a en sevilen köpek ırkları. Her eşleşmede birini ele, favorin kalana kadar devam et.
+lang: en
+---
+Golden Retriever|Aile köpeği|Golden Retriever
+Sibirya Kurdu (Husky)|İş köpeği|Siberian Husky
+Alman Çoban Köpeği|Çoban köpeği|German Shepherd
+Labrador|Aile köpeği|Labrador Retriever
+Pomeranian|Küçük ırk|Pomeranian dog
+Kangal|Türk ırkı|Kangal Shepherd Dog
+French Bulldog|Küçük ırk|French Bulldog
+Pug|Küçük ırk|Pug
+Chihuahua|Küçük ırk|Chihuahua (dog)
+Beagle|Av köpeği|Beagle
+Poodle|Aile köpeği|Poodle
+Rottweiler|Bekçi köpeği|Rottweiler
+Shih Tzu|Küçük ırk|Shih Tzu
+Doberman|Bekçi köpeği|Dobermann
+Corgi|Çoban köpeği|Pembroke Welsh Corgi
+Shiba Inu|Japon ırkı|Shiba Inu
+Samoyed|İş köpeği|Samoyed dog
+Border Collie|Çoban köpeği|Border Collie
+Dalmaçyalı|Aile köpeği|Dalmatian dog
+Yorkshire Terrier|Küçük ırk|Yorkshire Terrier
+İngiliz Bulldog|Aile köpeği|Bulldog
+Maltese|Küçük ırk|Maltese dog
+Akita|Japon ırkı|Akita (dog)
+Chow Chow|Çin ırkı|Chow Chow
+Alaska Malamutu|İş köpeği|Alaskan Malamute
+Saint Bernard|İş köpeği|St. Bernard (dog)
+Bernese Dağ Köpeği|İş köpeği|Bernese Mountain Dog
+Danua|Dev ırk|Great Dane
+Boxer|Bekçi köpeği|Boxer (dog)
+Cavalier King Charles|Küçük ırk|Cavalier King Charles Spaniel
+Cocker Spaniel|Av köpeği|English Cocker Spaniel
+Bichon Frise|Küçük ırk|Bichon Frise
+Sosis Köpeği (Dachshund)|Küçük ırk|Dachshund
+Jack Russell Terrier|Küçük ırk|Jack Russell Terrier
+Bull Terrier|Terrier|Bull Terrier
+Pitbull|Terrier|American Pit Bull Terrier
+Cane Corso|Bekçi köpeği|Cane Corso
+Mastiff|Dev ırk|English Mastiff
+Newfoundland|Dev ırk|Newfoundland dog
+Avustralya Çoban Köpeği|Çoban köpeği|Australian Shepherd
+Shetland Çoban Köpeği|Çoban köpeği|Shetland Sheepdog
+Collie|Çoban köpeği|Rough Collie
+Belçika Malinois|İş köpeği|Malinois dog
+Weimaraner|Av köpeği|Weimaraner
+Vizsla|Av köpeği|Vizsla
+Greyhound|Tazı|Greyhound
+Whippet|Tazı|Whippet
+Afgan Tazısı|Tazı|Afghan Hound
+Basset Hound|Av köpeği|Basset Hound
+Bloodhound|Av köpeği|Bloodhound
+Papillon|Küçük ırk|Papillon dog
+Pekinez|Küçük ırk|Pekingese
+Lhasa Apso|Küçük ırk|Lhasa Apso
+Minyatür Schnauzer|Terrier|Miniature Schnauzer
+West Highland Terrier|Terrier|West Highland White Terrier
+Boston Terrier|Küçük ırk|Boston Terrier
+Shar Pei|Çin ırkı|Shar Pei
+Dogo Argentino|Bekçi köpeği|Dogo Argentino
+İrlanda Seteri|Av köpeği|Irish Setter
+Bordo Dogu|Dev ırk|Dogue de Bordeaux
+Havanese|Küçük ırk|Havanese dog
+Basenji|Afrika ırkı|Basenji
+Leonberger|Dev ırk|Leonberger
+Eski İngiliz Çoban Köpeği|Çoban köpeği|Old English Sheepdog
+Akbaş|Türk ırkı|Akbash
+Tazı (Türk)|Türk ırkı|Saluki

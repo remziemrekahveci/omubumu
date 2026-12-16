@@ -1,0 +1,75 @@
+id: turkiye-sehirleri
+title: Türkiye Şehirleri
+noun: Türkiye şehri
+question: Hangisinde yaşamak isterdin?
+intro: İstanbul'dan Kars'a Türkiye'nin şehirleri. Her eşleşmede birini ele, en sevdiğin şehir kalana kadar devam et.
+lang: en
+---
+İstanbul|Marmara|Istanbul
+Antalya|Akdeniz
+İzmir|Ege|İzmir
+Ankara|İç Anadolu
+Muğla|Ege
+Bursa|Marmara
+Trabzon|Karadeniz
+Eskişehir|İç Anadolu
+Nevşehir|Kapadokya|Nevşehir
+Mardin|Güneydoğu
+Gaziantep|Güneydoğu
+Rize|Karadeniz
+Çanakkale|Marmara
+Konya|İç Anadolu
+Aydın|Ege
+Mersin|Akdeniz
+Adana|Akdeniz
+Şanlıurfa|Güneydoğu
+Edirne|Marmara
+Bolu|Karadeniz
+Denizli|Ege
+Hatay|Akdeniz
+Kayseri|İç Anadolu
+Samsun|Karadeniz
+Van|Doğu Anadolu
+Erzurum|Doğu Anadolu
+Kars|Doğu Anadolu
+Artvin|Karadeniz
+Sinop|Karadeniz
+Amasya|Karadeniz
+Safranbolu (Karabük)|Karadeniz|Karabük
+Kocaeli|Marmara|İzmit
+Sakarya|Marmara|Adapazarı
+Tekirdağ|Marmara
+Balıkesir|Marmara
+Manisa|Ege
+Afyonkarahisar|Ege
+Uşak|Ege
+Kütahya|Ege
+Isparta|Akdeniz
+Burdur|Akdeniz
+Diyarbakır|Güneydoğu
+Malatya|Doğu Anadolu
+Elazığ|Doğu Anadolu
+Erzincan|Doğu Anadolu
+Sivas|İç Anadolu
+Tokat|Karadeniz
+Ordu|Karadeniz
+Giresun|Karadeniz
+Kastamonu|Karadeniz
+Zonguldak|Karadeniz
+Bartın|Karadeniz
+Düzce|Karadeniz
+Yalova|Marmara
+Bilecik|Marmara
+Kırklareli|Marmara
+Aksaray|İç Anadolu
+Niğde|İç Anadolu
+Kırşehir|İç Anadolu
+Yozgat|İç Anadolu
+Çorum|Karadeniz
+Kahramanmaraş|Akdeniz
+Osmaniye|Akdeniz
+Adıyaman|Güneydoğu
+Bitlis|Doğu Anadolu
+Ağrı|Doğu Anadolu
+Siirt|Güneydoğu
+Batman|Güneydoğu

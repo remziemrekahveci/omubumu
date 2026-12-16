@@ -1,0 +1,132 @@
+id: tarihi-sahsiyetler
+title: Tarihi Şahsiyetler
+noun: tarihi şahsiyet
+question: Hangisiyle tanışmak isterdin?
+intro: Fatih'ten Einstein'a, tarihe yön veren isimler. Her eşleşmede birini ele, tanışmak istediğin kalana kadar devam et.
+lang: en
+---
+Mustafa Kemal Atatürk|Kurucu önder|Mustafa Kemal Atatürk
+Fatih Sultan Mehmet|Osmanlı padişahı|Mehmed II
+Kanuni Sultan Süleyman|Osmanlı padişahı|Suleiman the Magnificent
+Albert Einstein|Fizikçi
+Leonardo da Vinci|Sanatçı, mucit
+Napolyon|Fransız imparator|Napoleon
+Isaac Newton|Fizikçi
+Nikola Tesla|Mucit
+Mevlana|Düşünür|Rumi
+Büyük İskender|Makedon kral|Alexander the Great
+Julius Caesar|Roma lideri
+Cengiz Han|Moğol hükümdar|Genghis Khan
+Mimar Sinan|Mimar|Mimar Sinan
+Yavuz Sultan Selim|Osmanlı padişahı|Selim I
+Kleopatra|Mısır kraliçesi|Cleopatra
+Mozart|Besteci|Wolfgang Amadeus Mozart
+Beethoven|Besteci|Ludwig van Beethoven
+Shakespeare|Yazar|William Shakespeare
+Gandhi|Lider|Mahatma Gandhi
+Martin Luther King|Lider|Martin Luther King Jr.
+Abraham Lincoln|ABD başkanı
+Thomas Edison|Mucit
+Marie Curie|Bilim insanı
+Charles Darwin|Bilim insanı
+Galileo Galilei|Bilim insanı
+Yunus Emre|Ozan
+Osman Gazi|Osmanlı kurucusu|Osman I
+Alparslan|Selçuklu sultanı|Alp Arslan
+Barbaros Hayreddin Paşa|Denizci|Hayreddin Barbarossa
+Piri Reis|Denizci, haritacı
+İbn-i Sina|Hekim, filozof|Avicenna
+Farabi|Filozof|Al-Farabi
+Harezmi|Matematikçi|Al-Khwarizmi
+Hürrem Sultan|Osmanlı sultanı|Hurrem Sultan
+Kösem Sultan|Osmanlı sultanı
+II. Abdülhamid|Osmanlı padişahı|Abdul Hamid II
+İsmet İnönü|Devlet adamı|İsmet İnönü
+Nazım Hikmet|Şair|Nâzım Hikmet
+Mehmet Akif Ersoy|Şair
+Sabiha Gökçen|Pilot
+Halide Edib Adıvar|Yazar|Halide Edib Adıvar
+Fevzi Çakmak|Komutan
+Kazım Karabekir|Komutan|Kâzım Karabekir
+Evliya Çelebi|Seyyah
+Nasreddin Hoca|Halk bilgesi|Nasreddin
+Aristoteles|Filozof|Aristotle
+Platon|Filozof|Plato
+Sokrates|Filozof|Socrates
+Konfüçyüs|Filozof|Confucius
+Picasso|Ressam|Pablo Picasso
+Van Gogh|Ressam|Vincent van Gogh
+Michelangelo|Sanatçı
+Rembrandt|Ressam
+Sigmund Freud|Psikanalist
+Winston Churchill|İngiliz başbakan
+Franklin D. Roosevelt|ABD başkanı|Franklin D. Roosevelt
+John F. Kennedy|ABD başkanı
+George Washington|ABD başkanı
+Nelson Mandela|Lider
+II. Elizabeth|İngiltere kraliçesi|Elizabeth II
+Kraliçe Victoria|İngiltere kraliçesi|Queen Victoria
+VIII. Henry|İngiltere kralı|Henry VIII
+XIV. Louis|Fransa kralı|Louis XIV
+Büyük Petro|Rus çarı|Peter the Great
+II. Katerina|Rus çariçesi|Catherine the Great
+Jan d'Arc|Fransız kahraman|Joan of Arc
+Şarlman|Frank kralı|Charlemagne
+Attila|Hun hükümdarı|Attila
+Hannibal|Kartacalı komutan
+Selahaddin Eyyubi|Sultan|Saladin
+Timur|Hükümdar
+Babür Şah|Babür kurucusu|Babur
+II. Ramses|Firavun|Ramesses II
+Tutankamon|Firavun|Tutankhamun
+Marco Polo|Seyyah
+Kristof Kolomb|Kaşif|Christopher Columbus
+Macellan|Kaşif|Ferdinand Magellan
+Vasco da Gama|Kaşif
+Stephen Hawking|Fizikçi
+Steve Jobs|Girişimci
+Walt Disney|Yapımcı
+Charlie Chaplin|Sinemacı
+Neil Armstrong|Astronot
+Yuri Gagarin|Kozmonot
+Amelia Earhart|Pilot
+Florence Nightingale|Hemşire
+Frida Kahlo|Ressam
+Che Guevara|Devrimci
+Simón Bolívar|Lider
+Dante Alighieri|Şair
+Lev Tolstoy|Yazar|Leo Tolstoy
+Dostoyevski|Yazar|Fyodor Dostoevsky
+Victor Hugo|Yazar
+Cervantes|Yazar|Miguel de Cervantes
+Goethe|Yazar|Johann Wolfgang von Goethe
+Homeros|Ozan|Homer
+Hipokrat|Hekim|Hippocrates
+Arşimet|Bilim insanı|Archimedes
+Pisagor|Matematikçi|Pythagoras
+Kopernik|Astronom|Nicolaus Copernicus
+Johannes Kepler|Astronom
+Louis Pasteur|Bilim insanı
+Alexander Graham Bell|Mucit
+Wright Kardeşler|Havacılık öncüsü|Wright brothers
+Ada Lovelace|Matematikçi
+Alan Turing|Bilgisayar bilimci
+Johann Sebastian Bach|Besteci
+Frédéric Chopin|Besteci
+Çaykovski|Besteci|Pyotr Ilyich Tchaikovsky
+Salvador Dalí|Ressam
+Claude Monet|Ressam
+Karl Marx|Düşünür
+Immanuel Kant|Filozof
+Friedrich Nietzsche|Filozof
+Ömer Hayyam|Şair, matematikçi|Omar Khayyam
+İbn Haldun|Tarihçi|Ibn Khaldun
+Biruni|Bilgin|Al-Biruni
+Uluğ Bey|Astronom|Ulugh Beg
+Ali Kuşçu|Astronom|Ali Qushji
+Aziz Sancar|Nobel ödüllü bilim insanı
+Orhan Pamuk|Nobel ödüllü yazar
+Cahit Arf|Matematikçi
+Barış Manço|Sanatçı
+Atatürk'ün Annesi Zübeyde Hanım|Anne|Zübeyde Hanım
+Fatma Aliye|Yazar|Fatma Aliye Topuz

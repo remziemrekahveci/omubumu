@@ -1,0 +1,140 @@
+id: dunya-mutfagi
+title: Dünya Mutfağı
+noun: dünya lezzeti
+question: Hangisini yersin?
+intro: Pizzadan suşiye, dünyanın dört bir yanından lezzetler. Her eşleşmede birini ele, en sevdiğin kalana kadar devam et.
+lang: en
+---
+Pizza|İtalya
+Hamburger|ABD
+Suşi|Japonya|Sushi
+Makarna Carbonara|İtalya|Carbonara
+Lazanya|İtalya|Lasagna
+Tako|Meksika|Taco
+Patates Kızartması|Belçika / Fransa|French fries
+Kızarmış Tavuk|ABD|Fried chicken
+Ramen|Japonya
+Croissant|Fransa
+Tiramisu|İtalya
+Cheesecake|ABD
+Waffle|Belçika
+Pankek|ABD|Pancake
+Krep|Fransa|Crêpe
+Donut|ABD|Doughnut
+Sosisli Sandviç|ABD|Hot dog
+Biftek|Dünya|Steak
+Paella|İspanya
+Burrito|Meksika
+Nachos|Meksika
+Falafel|Orta Doğu
+Shawarma|Orta Doğu
+Butter Chicken|Hindistan|Butter chicken
+Biryani|Hindistan
+Pad Thai|Tayland
+Pho|Vietnam
+Dim Sum|Çin|Dim sum
+Pekin Ördeği|Çin|Peking duck
+Kızarmış Pilav|Çin|Fried rice
+Bahar Rulosu|Çin|Spring roll
+Brownie|ABD|Chocolate brownie
+Makaron|Fransa|Macaron
+Churros|İspanya|Churro
+Elmalı Turta|ABD|Apple pie
+Gelato|İtalya
+Fondü|İsviçre|Fondue
+Şnitzel|Avusturya|Wiener schnitzel
+Bratwurst|Almanya
+Pretzel|Almanya
+Gulaş|Macaristan|Goulash
+Pierogi|Polonya
+Borş|Ukrayna|Borscht
+Pelmeni|Rusya
+Stroganof|Rusya|Beef Stroganoff
+Gazpacho|İspanya
+Tortilla Española|İspanya|Spanish omelette
+Ceviche|Peru
+Empanada|Arjantin
+Feijoada|Brezilya
+Poutine|Kanada
+Mac and Cheese|ABD|Macaroni and cheese
+Sezar Salata|Meksika / ABD|Caesar salad
+Yunan Salatası|Yunanistan|Greek salad
+Caprese Salata|İtalya|Caprese salad
+Bruschetta|İtalya
+Focaccia|İtalya
+Calzone|İtalya
+Gnocchi|İtalya
+Ravioli|İtalya
+Fettuccine Alfredo|İtalya
+Risotto|İtalya
+Minestrone|İtalya
+Kimchi|Kore
+Bibimbap|Kore
+Bulgogi|Kore
+Tteokbokki|Kore
+Gyoza|Japonya|Jiaozi
+Tempura|Japonya
+Tonkatsu|Japonya
+Udon|Japonya
+Onigiri|Japonya
+Okonomiyaki|Japonya
+Takoyaki|Japonya
+Mochi|Japonya
+Chow Mein|Çin|Chow mein
+Tatlı Ekşi Domuz|Çin|Sweet and sour pork
+Hot Pot|Çin|Hot pot
+Laksa|Malezya
+Satay|Endonezya
+Nasi Goreng|Endonezya
+Rendang|Endonezya
+Tom Yum|Tayland
+Yeşil Köri|Tayland|Green curry
+Banh Mi|Vietnam|Bánh mì
+Samosa|Hindistan
+Tandır Tavuk|Hindistan|Tandoori chicken
+Naan|Hindistan
+Palak Paneer|Hindistan
+Masala Dosa|Hindistan
+Kuskus|Kuzey Afrika|Couscous
+Tajin|Fas|Tajine
+Şakşuka (Kuzey Afrika)|Kuzey Afrika|Shakshouka
+Jollof Pilavı|Batı Afrika|Jollof rice
+Istakoz Sandviç|ABD|Lobster roll
+Clam Chowder|ABD
+Buffalo Kanat|ABD|Buffalo wing
+Barbekü Kaburga|ABD|Pork ribs
+Pulled Pork|ABD
+Club Sandviç|ABD|Club sandwich
+Eggs Benedict|ABD
+Fransız Tostu|Fransa|French toast
+Bagel|ABD
+Baget|Fransa|Baguette
+Kiş|Fransa|Quiche
+Ratatuy|Fransa|Ratatouille (dish)
+Bouillabaisse|Fransa
+Coq au Vin|Fransa|Coq au vin
+Salyangoz|Fransa|Escargot
+Krem Brüle|Fransa|Crème brûlée
+Profiterol|Fransa|Profiterole
+Panna Cotta|İtalya
+Cannoli|İtalya
+Apfelstrudel|Avusturya
+Kara Orman Pastası|Almanya|Black Forest gateau
+Pavlova|Avustralya / Yeni Zelanda|Pavlova (cake)
+Fish and Chips|İngiltere|Fish and chips
+Çoban Böreği (İngiliz)|İngiltere|Shepherd's pie
+İngiliz Kahvaltısı|İngiltere|Full breakfast
+Moussaka (Yunan)|Yunanistan|Moussaka
+Souvlaki|Yunanistan
+Gyros|Yunanistan|Gyros
+Quesadilla|Meksika
+Guacamole|Meksika
+Enchilada|Meksika
+Arepa|Venezuela
+Mısır Ekmeği|ABD|Cornbread
+Fajita|Meksika
+Paneer Tikka|Hindistan
+Croque Monsieur|Fransa|Croque monsieur
+Mapo Tofu|Çin
+Okonomi Tako|Japonya|Taiyaki
+Kare-raisu|Japonya|Japanese curry

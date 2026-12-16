@@ -5,9 +5,9 @@
 <title>Fotoğraf kontrolü</title>
 <style>
   body { background: #111; color: #eee; font: 12px system-ui; margin: 10px; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fill, 120px); gap: 6px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, var(--s, 120px)); gap: 6px; }
   figure { margin: 0; }
-  img { width: 120px; height: 120px; object-fit: cover; display: block; background: #333; }
+  img { width: var(--s, 120px); height: var(--s, 120px); object-fit: cover; display: block; background: #333; }
   figcaption { height: 28px; overflow: hidden; }
 </style>
 </head>
@@ -21,9 +21,13 @@
 <script src="../js/data/yeni-sanatcilar.js"></script>
 <script src="../js/data/turk-dizi-film.js"></script>
 <script src="../js/data/yabanci-dizi-film.js"></script>
+<script src="../js/data/unlu-erkekler.js"></script>
+<script src="../js/data/futbolcular.js"></script>
+<script src="../js/data/yabanci-sarkicilar.js"></script>
 <script src="../js/images.js"></script>
 <script>
-  const id = location.search.slice(1) || "sanatcilar";
+  const [id = "sanatcilar", size] = location.search.slice(1).split("&");
+  if (size) document.documentElement.style.setProperty("--s", size + "px");
   const cat = CATEGORIES.find((c) => c.id === id);
   document.title = cat.title;
   cat.items.forEach((it, i) => {

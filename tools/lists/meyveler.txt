@@ -1,0 +1,71 @@
+id: meyveler
+title: Meyveler
+noun: meyve
+question: Hangisini yersin?
+intro: Çilekten mangoya, en sevilen meyveler karşı karşıya. Her eşleşmede birini ele, favorin kalana kadar devam et.
+lang: en
+---
+Çilek|Kırmızı meyve|Strawberry
+Karpuz|Yaz meyvesi|Watermelon
+Muz|Tropik|Banana
+Kiraz|Yaz meyvesi|Cherry
+Mango|Tropik|Mango
+Elma|Klasik|Apple
+Üzüm|Klasik|Grape
+Şeftali|Yaz meyvesi|Peach
+Portakal|Turunçgil|Orange (fruit)
+Ananas|Tropik|Pineapple
+Kavun|Yaz meyvesi|Muskmelon
+Mandalina|Turunçgil|Mandarin orange
+İncir|Akdeniz|Common fig
+Nar|Akdeniz|Pomegranate
+Kayısı|Yaz meyvesi|Apricot
+Armut|Klasik|Pear
+Kivi|Tropik|Kiwifruit
+Erik|Yaz meyvesi|Plum
+Böğürtlen|Kırmızı meyve|Blackberry
+Ahududu|Kırmızı meyve|Raspberry
+Yaban Mersini|Kırmızı meyve|Blueberry
+Vişne|Yaz meyvesi|Sour cherry
+Dut|Yaz meyvesi|Morus (plant)
+Avokado|Tropik|Avocado
+Hindistan Cevizi|Tropik|Coconut
+Limon|Turunçgil|Lemon
+Greyfurt|Turunçgil|Grapefruit
+Ayva|Kış meyvesi|Quince
+Hurma|Tropik|Date palm
+Trabzon Hurması|Kış meyvesi|Japanese persimmon
+Ejder Meyvesi|Egzotik|Pitaya
+Liçi|Egzotik|Lychee
+Çarkıfelek|Egzotik|Passiflora edulis
+Papaya|Tropik|Papaya
+Guava|Tropik|Guava
+Nektarin|Yaz meyvesi|Nectarine
+Muşmula|Kış meyvesi|Medlar
+Yenidünya|Bahar meyvesi|Loquat
+Kızılcık|Yerli|Cornus mas
+Frenk Üzümü|Kırmızı meyve|Redcurrant
+Bektaşi Üzümü|Kırmızı meyve|Gooseberry
+Kumkuat|Turunçgil|Kumquat
+Misket Limonu|Turunçgil|Key lime
+Kan Portakalı|Turunçgil|Blood orange
+Yıldız Meyvesi|Egzotik|Carambola
+Rambutan|Egzotik|Rambutan
+Durian|Egzotik|Durian
+Mangostin|Egzotik|Purple mangosteen
+Jackfruit|Egzotik|Jackfruit
+Hünnap|Yerli|Jujube
+Alıç|Yerli|Crataegus monogyna
+Kuşburnu|Yerli|Rose hip
+Keçiboynuzu|Akdeniz|Carob
+Altın Çilek|Egzotik|Physalis peruviana
+Feijoa|Egzotik|Feijoa
+Longan|Egzotik|Longan
+Yılan Meyvesi|Egzotik|Salak (fruit)
+Kirimoya|Egzotik|Cherimoya
+Boynuzlu Kavun|Egzotik|Kiwano
+Pomelo|Turunçgil|Pomelo
+Zeytin|Akdeniz|Olive
+Yabani Çilek|Kırmızı meyve|Fragaria vesca
+Siyah Üzüm|Klasik|Concord grape
+Bergamot|Turunçgil|Bergamot orange

@@ -1,5 +1,6 @@
 # Basit metin dosyasından kategori dosyası üretir:  python tools/new-category.py liste.txt
 #
+# Satır: Ad | etiket | Vikipedi sayfası | Commons fotoğrafı (son ikisi isteğe bağlı)
 # Dosya biçimi: önce "anahtar: değer" satırları (id, title, noun, question, intro, cover, poster, icon, lang),
 # sonra "---", sonra her satıra bir öğe:  Ad | etiket | Vikipedi sayfası (isteğe bağlı)
 # lang: en  -> Vikipedi sayfası İngilizce aranır (yoksa Türkçe). Sıra = kolaydan zora.
@@ -29,6 +30,8 @@ for line in body.strip().splitlines():
     if meta.get("poster") != "true":
         wiki = parts[2] if len(parts) > 2 and parts[2] else name
         it["wiki"] = wiki if re.match(r"^(en|tr):", wiki) or lang == "tr" else "en:" + wiki
+        if len(parts) > 3 and parts[3]:
+            it["photo"] = parts[3]  # Commons dosya adı (sayfadaki fotoğraf uygun değilse)
     items.append(it)
 
 cat = {k: meta[k] for k in ("id", "title", "noun", "question", "intro") if k in meta}

@@ -1,0 +1,135 @@
+id: hayvanlar
+title: Hayvanlar
+noun: hayvan
+question: Hangisi daha sevimli?
+intro: Kediden aslana, pandadan penguene hayvanlar alemi. Her eşleşmede birini ele, favorin kalana kadar devam et.
+lang: en
+---
+Kedi|Evcil|Cat
+Köpek|Evcil|Dog
+Aslan|Vahşi|Lion
+Panda|Vahşi|Giant panda
+Kaplan|Vahşi|Tiger
+Yunus|Deniz|Dolphin
+Penguen|Kuş|Penguin
+Fil|Vahşi|Elephant
+Zürafa|Vahşi|Giraffe
+Kurt|Vahşi|Wolf
+Tilki|Vahşi|Red fox
+At|Evcil|Horse
+Tavşan|Evcil|Rabbit
+Koala|Vahşi|Koala
+Kartal|Kuş|Golden eagle
+Kutup Ayısı|Vahşi|Polar bear
+Bozayı|Vahşi|Brown bear
+Kanguru|Vahşi|Kangaroo
+Zebra|Vahşi|Zebra
+Çita|Vahşi|Cheetah
+Leopar|Vahşi|Leopard
+Jaguar|Vahşi|Jaguar
+Goril|Vahşi|Gorilla
+Şempanze|Vahşi|Chimpanzee
+Orangutan|Vahşi|Orangutan
+Sincap|Vahşi|Red squirrel
+Kirpi|Vahşi|European hedgehog
+Baykuş|Kuş|Snowy owl
+Papağan|Kuş|Scarlet macaw
+Flamingo|Kuş|Flamingo
+Tavuskuşu|Kuş|Indian peafowl
+Kuğu|Kuş|Mute swan
+Köpekbalığı|Deniz|Great white shark
+Mavi Balina|Deniz|Blue whale
+Ahtapot|Deniz|Octopus
+Deniz Kaplumbağası|Deniz|Green sea turtle
+Timsah|Sürüngen|Nile crocodile
+Bukalemun|Sürüngen|Chameleon
+Kral Kobra|Sürüngen|King cobra
+Kelebek|Böcek|Monarch butterfly
+Uğur Böceği|Böcek|Coccinella septempunctata
+Bal Arısı|Böcek|Western honey bee
+Deve|Evcil|Dromedary
+Lama|Evcil|Llama
+Alpaka|Evcil|Alpaca
+İnek|Çiftlik|Cattle
+Koyun|Çiftlik|Sheep
+Keçi|Çiftlik|Goat
+Domuz|Çiftlik|Pig
+Tavuk|Çiftlik|Chicken
+Ördek|Çiftlik|Mallard
+Kaz|Çiftlik|Domestic goose
+Hindi|Çiftlik|Domestic turkey
+Geyik|Vahşi|Red deer
+Ren Geyiği|Vahşi|Reindeer
+Kuzey Geyiği (Mus)|Vahşi|Moose
+Bizon|Vahşi|American bison
+Rakun|Vahşi|Raccoon
+Kunduz|Vahşi|North American beaver
+Su Samuru|Deniz|Sea otter
+Fok|Deniz|Harbor seal
+Mors|Deniz|Walrus
+Deniz Aslanı|Deniz|California sea lion
+Tembel Hayvan|Vahşi|Brown-throated sloth
+Karıncayiyen|Vahşi|Giant anteater
+Armadillo|Vahşi|Nine-banded armadillo
+Çöl Tilkisi|Vahşi|Fennec fox
+Kızıl Panda|Vahşi|Red panda
+Lemur|Vahşi|Ring-tailed lemur
+Mirket|Vahşi|Meerkat
+Hamster|Evcil|Golden hamster
+Kobay|Evcil|Guinea pig
+Gelincik|Evcil|Ferret
+Porsuk|Vahşi|European badger
+Vaşak|Vahşi|Eurasian lynx
+Kar Leoparı|Vahşi|Snow leopard
+Puma|Vahşi|Cougar
+Sırtlan|Vahşi|Spotted hyena
+Çakal|Vahşi|Golden jackal
+Eşek|Evcil|Donkey
+Akbaba|Kuş|Griffon vulture
+Şahin|Kuş|Peregrine falcon
+Pelikan|Kuş|Great white pelican
+Martı|Kuş|European herring gull
+Leylek|Kuş|White stork
+Tukan|Kuş|Toco toucan
+Sinekkuşu|Kuş|Hummingbird
+Devekuşu|Kuş|Common ostrich
+Emu|Kuş|Emu
+Kivi|Kuş|Kiwi (bird)
+Karga|Kuş|Hooded crow
+Serçe|Kuş|House sparrow
+Güvercin|Kuş|Rock dove
+Muhabbet Kuşu|Kuş|Budgerigar
+Japon Balığı|Evcil|Goldfish
+Palyaço Balığı|Deniz|Ocellaris clownfish
+Denizanası|Deniz|Jellyfish
+Denizyıldızı|Deniz|Starfish
+Yengeç|Deniz|Crab
+Istakoz|Deniz|European lobster
+Kalamar|Deniz|Squid
+Vatoz (Manta)|Deniz|Manta ray
+Katil Balina|Deniz|Orca
+Narval|Deniz|Narwhal
+Kara Kaplumbağası|Sürüngen|Hermann's tortoise
+Kurbağa|Amfibi|Common frog
+Semender|Amfibi|Fire salamander
+İguana|Sürüngen|Green iguana
+Komodo Ejderi|Sürüngen|Komodo dragon
+Anakonda|Sürüngen|Green anaconda
+Piton|Sürüngen|Burmese python
+Akrep|Böcek|Scorpion
+Tarantula|Böcek|Tarantula
+Salyangoz|Böcek|Helix pomatia
+Okapi|Vahşi|Okapi
+Tapir|Vahşi|Malayan tapir
+Yaban Domuzu|Vahşi|Wild boar
+Dağ Keçisi|Vahşi|Alpine ibex
+Ceylan|Vahşi|Thomson's gazelle
+Antilop (Gnu)|Vahşi|Blue wildebeest
+Su Aygırı|Vahşi|Hippopotamus
+Gergedan|Vahşi|White rhinoceros
+Ornitorenk|Vahşi|Platypus
+Kakadu|Kuş|Sulphur-crested cockatoo
+Yarasa|Vahşi|Fruit bat
+Fare|Evcil|House mouse
+Yaban Kedisi|Vahşi|Wildcat
+Ateş Böceği|Böcek|Firefly

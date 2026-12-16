@@ -1,0 +1,137 @@
+id: arabalar
+title: Arabalar
+noun: efsane araba
+question: Hangisini sürerdin?
+intro: Ferrari'den Tofaş Şahin'e, efsane arabalar yarışıyor. Her eşleşmede birini ele, hayalindeki araba kalana kadar devam et.
+lang: en
+---
+Ferrari F40|Süper spor|Ferrari F40
+Lamborghini Aventador|Süper spor|Lamborghini Aventador
+Bugatti Chiron|Hiper araba|Bugatti Chiron
+Porsche 911|Spor|Porsche 911
+Ford Mustang|Muscle car|Ford Mustang
+Tofaş Şahin|Yerli klasik|Tofaş Şahin
+Mercedes G-Serisi|SUV|Mercedes-Benz G-Class
+BMW M3|Spor|BMW M3
+Togg T10X|Yerli elektrikli|Togg T10X
+Tesla Model S|Elektrikli|Tesla Model S
+Nissan GT-R|Spor|Nissan GT-R
+Toyota Supra|Spor|Toyota Supra
+Audi R8|Süper spor|Audi R8
+Range Rover|SUV|Range Rover
+Rolls-Royce Phantom|Lüks|Rolls-Royce Phantom
+Chevrolet Camaro|Muscle car|Chevrolet Camaro
+Dodge Challenger|Muscle car|Dodge Challenger
+Volkswagen Golf|Hatchback|Volkswagen Golf
+Volkswagen Beetle|Klasik|Volkswagen Beetle
+Mini Cooper|Şehir arabası|Mini (marque)
+Fiat 500|Şehir arabası|Fiat 500 (2007)
+Murat 131|Yerli klasik|Fiat 131
+Renault Toros|Yerli klasik|Renault 12
+Anadol|Yerli klasik|Anadol A1
+Tofaş Doğan|Yerli klasik|Tofaş Doğan
+Land Rover Defender|Arazi|Land Rover Defender
+Jeep Wrangler|Arazi|Jeep Wrangler
+Toyota Land Cruiser|Arazi|Toyota Land Cruiser
+Mercedes S-Serisi|Lüks|Mercedes-Benz S-Class
+BMW 7 Serisi|Lüks|BMW 7 Series
+Bentley Continental GT|Lüks|Bentley Continental GT
+Aston Martin DB5|Klasik|Aston Martin DB5
+McLaren F1|Süper spor|McLaren F1
+McLaren P1|Hiper araba|McLaren P1
+Koenigsegg Agera|Hiper araba|Koenigsegg Agera
+Pagani Zonda|Hiper araba|Pagani Zonda
+Lamborghini Huracán|Süper spor|Lamborghini Huracán
+Lamborghini Urus|SUV|Lamborghini Urus
+Lamborghini Countach|Klasik|Lamborghini Countach
+LaFerrari|Hiper araba|LaFerrari
+Ferrari Testarossa|Klasik|Ferrari Testarossa
+Porsche Cayenne|SUV|Porsche Cayenne
+Porsche Taycan|Elektrikli|Porsche Taycan
+Audi A4|Sedan|Audi A4
+Audi Q7|SUV|Audi Q7
+BMW X5|SUV|BMW X5
+BMW 3 Serisi|Sedan|BMW 3 Series
+Mercedes C-Serisi|Sedan|Mercedes-Benz C-Class
+Mercedes E-Serisi|Sedan|Mercedes-Benz E-Class
+Mercedes-AMG GT|Spor|Mercedes-AMG GT
+Volvo XC90|SUV|Volvo XC90
+Tesla Model 3|Elektrikli|Tesla Model 3
+Tesla Cybertruck|Elektrikli|Tesla Cybertruck
+Ford F-150|Kamyonet|Ford F-Series
+Ford GT|Süper spor|Ford GT
+Chevrolet Corvette|Spor|Chevrolet Corvette
+Dodge Viper|Spor|Dodge Viper
+Shelby Cobra|Klasik|AC Cobra
+Cadillac Escalade|SUV|Cadillac Escalade
+Hummer H1|Arazi|Hummer H1
+Nissan Skyline GT-R|Efsane|Nissan Skyline GT-R
+Mazda MX-5|Spor|Mazda MX-5
+Mitsubishi Lancer Evo|Ralli|Mitsubishi Lancer Evolution
+Subaru Impreza WRX|Ralli|Subaru Impreza WRX STI
+Honda NSX|Spor|Honda NSX
+Toyota Corolla|Sedan|Toyota Corolla
+Toyota Prius|Hibrit|Toyota Prius
+Toyota RAV4|SUV|Toyota RAV4
+Hyundai Tucson|SUV|Hyundai Tucson
+Kia Sportage|SUV|Kia Sportage
+Renault Clio|Hatchback|Renault Clio
+Renault Megane|Hatchback|Renault Mégane
+Peugeot 206|Hatchback|Peugeot 206
+Peugeot 3008|SUV|Peugeot 3008
+Citroën 2CV|Klasik|Citroën 2CV
+Citroën DS|Klasik|Citroën DS
+Opel Astra|Hatchback|Opel Astra
+Volkswagen Passat|Sedan|Volkswagen Passat
+Škoda Octavia|Sedan|Škoda Octavia
+Seat Leon|Hatchback|SEAT León
+Dacia Duster|SUV|Dacia Duster
+Fiat Egea|Sedan|Fiat Tipo (2015)
+Fiat Linea|Sedan|Fiat Linea
+Alfa Romeo Giulia|Sedan|Alfa Romeo Giulia (952)
+Maserati GranTurismo|Spor|Maserati GranTurismo
+Lotus Elise|Spor|Lotus Elise
+Jaguar E-Type|Klasik|Jaguar E-Type
+Jaguar F-Type|Spor|Jaguar F-Type
+Rolls-Royce Cullinan|SUV|Rolls-Royce Cullinan
+Bentley Bentayga|SUV|Bentley Bentayga
+Mercedes 300 SL|Klasik|Mercedes-Benz 300 SL
+DeLorean|Klasik|DeLorean DMC-12
+Volkswagen Transporter (T1)|Klasik|Volkswagen Type 2
+Ford Model T|Klasik|Ford Model T
+Chevrolet Bel Air|Klasik|Chevrolet Bel Air
+Pontiac Firebird|Muscle car|Pontiac Firebird
+Ford Focus|Hatchback|Ford Focus
+Ford Fiesta|Hatchback|Ford Fiesta
+Toyota Hilux|Kamyonet|Toyota Hilux
+Nissan Qashqai|SUV|Nissan Qashqai
+Lexus LFA|Süper spor|Lexus LFA
+Rimac Nevera|Elektrikli|Rimac Nevera
+Bugatti Veyron|Hiper araba|Bugatti Veyron
+Ferrari Enzo|Hiper araba|Ferrari Enzo
+Lamborghini Diablo|Klasik|Lamborghini Diablo
+Lamborghini Miura|Klasik|Lamborghini Miura
+Porsche 918 Spyder|Hiper araba|Porsche 918 Spyder
+Porsche Carrera GT|Süper spor|Porsche Carrera GT
+Mercedes 190E|Klasik|Mercedes-Benz 190 E 2.5-16 Evolution II
+BMW i8|Hibrit spor|BMW i8
+Audi TT|Spor|Audi TT
+Audi Quattro|Ralli|Audi Quattro
+Lancia Stratos|Ralli|Lancia Stratos
+Lancia Delta Integrale|Ralli|Lancia Delta
+Toyota AE86|Efsane|Toyota AE86
+Mazda RX-7|Spor|Mazda RX-7
+Nissan 350Z|Spor|Nissan 350Z
+Honda S2000|Spor|Honda S2000
+Honda Civic Type R|Hot hatch|Honda Civic Type R
+Ferrari 458|Süper spor|Ferrari 458
+Ferrari SF90|Hiper araba|Ferrari SF90 Stradale
+McLaren 720S|Süper spor|McLaren 720S
+Aston Martin Vantage|Spor|Aston Martin Vantage (2018)
+BYD Seal|Elektrikli|BYD Seal
+Kia EV6|Elektrikli|Kia EV6
+Hyundai Ioniq 5|Elektrikli|Hyundai Ioniq 5
+Range Rover Evoque|SUV|Range Rover Evoque
+Volkswagen Scirocco|Spor|Volkswagen Scirocco
+Opel Calibra|Klasik|Opel Calibra
+Renault 5|Klasik|Renault 5

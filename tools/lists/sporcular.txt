@@ -1,0 +1,132 @@
+id: sporcular
+title: Sporcular
+noun: dünya yıldızı sporcu
+question: Hangisi daha büyük sporcu?
+intro: Futbol dışındaki sporların efsaneleri: basketbol, tenis, Formula 1, boks ve daha fazlası. Her eşleşmede birini ele, en büyüğü kalana kadar devam et.
+lang: en
+---
+Michael Jordan|Basketbol
+Usain Bolt|Atletizm
+Muhammad Ali|Boks
+LeBron James|Basketbol
+Roger Federer|Tenis
+Lewis Hamilton|Formula 1
+Rafael Nadal|Tenis
+Novak Djokovic|Tenis
+Kobe Bryant|Basketbol
+Mike Tyson|Boks
+Michael Schumacher|Formula 1
+Stephen Curry|Basketbol
+Michael Phelps|Yüzme
+Serena Williams|Tenis
+Ayrton Senna|Formula 1
+Conor McGregor|MMA
+Valentino Rossi|MotoGP
+Tiger Woods|Golf
+Simone Biles|Jimnastik
+Max Verstappen|Formula 1
+Khabib Nurmagomedov|MMA
+Floyd Mayweather Jr.|Boks
+Naim Süleymanoğlu|Halter
+Shaquille O'Neal|Basketbol
+Magic Johnson|Basketbol
+Larry Bird|Basketbol
+Kareem Abdul-Jabbar|Basketbol
+Dirk Nowitzki|Basketbol
+Giannis Antetokounmpo|Basketbol
+Nikola Jokić|Basketbol
+Luka Dončić|Basketbol
+Kevin Durant|Basketbol
+Tim Duncan|Basketbol
+Hedo Türkoğlu|Basketbol
+Mehmet Okur|Basketbol
+Alperen Şengün|Basketbol
+Hamza Yerlikaya|Güreş
+Rıza Kayaalp|Güreş
+Taha Akgül|Güreş
+Busenaz Sürmeneli|Boks
+Ebrar Karakurt|Voleybol
+Zehra Güneş|Voleybol
+Eda Erdem Dündar|Voleybol
+Melissa Vargas|Voleybol
+Mete Gazoz|Okçuluk
+Yusuf Dikeç|Atıcılık
+Kenan Sofuoğlu|Motosiklet
+Toprak Razgatlıoğlu|Motosiklet
+Ramil Guliyev|Atletizm
+Süreyya Ayhan|Atletizm
+Servet Tazegül|Tekvando
+Wayne Gretzky|Buz hokeyi
+Tom Brady|Amerikan futbolu
+Carl Lewis|Atletizm
+Jesse Owens|Atletizm
+Nadia Comăneci|Jimnastik
+Sergey Bubka|Atletizm
+Yelena Isinbayeva|Atletizm
+Mo Farah|Atletizm
+Eliud Kipchoge|Maraton
+Shaun White|Snowboard
+Lindsey Vonn|Kayak
+Mikaela Shiffrin|Kayak
+Ronda Rousey|MMA
+Georges St-Pierre|MMA
+Jon Jones|MMA
+Anderson Silva|MMA
+Manny Pacquiao|Boks
+Wladimir Klitschko|Boks
+Lennox Lewis|Boks
+Evander Holyfield|Boks
+Oleksandr Usyk|Boks
+Canelo Álvarez|Boks
+Tyson Fury|Boks
+Anthony Joshua|Boks
+Andre Agassi|Tenis
+Pete Sampras|Tenis
+Maria Sharapova|Tenis
+Steffi Graf|Tenis
+Carlos Alcaraz|Tenis
+Jannik Sinner|Tenis
+Naomi Osaka|Tenis
+Venus Williams|Tenis
+Andy Murray|Tenis
+Fernando Alonso|Formula 1
+Sebastian Vettel|Formula 1
+Niki Lauda|Formula 1
+Charles Leclerc|Formula 1
+Lando Norris|Formula 1
+Marc Márquez|MotoGP
+Kimi Räikkönen|Formula 1
+Sébastien Loeb|Ralli
+Tony Hawk|Kaykay
+Kelly Slater|Sörf
+Allyson Felix|Atletizm
+Florence Griffith Joyner|Atletizm
+Armand Duplantis|Atletizm
+Wilt Chamberlain|Basketbol
+Bill Russell|Basketbol
+Dennis Rodman|Basketbol
+Allen Iverson|Basketbol
+Dwyane Wade|Basketbol
+Kawhi Leonard|Basketbol
+Victor Wembanyama|Basketbol
+Yao Ming|Basketbol
+Pau Gasol|Basketbol
+Manu Ginóbili|Basketbol
+Tony Parker|Basketbol
+Steve Nash|Basketbol
+Kyrie Irving|Basketbol
+Russell Westbrook|Basketbol
+James Harden|Basketbol
+Damian Lillard|Basketbol
+Caitlin Clark|Basketbol
+Ian Thorpe|Yüzme
+Katie Ledecky|Yüzme
+Mark Spitz|Yüzme
+Michael Johnson|Atletizm|Michael Johnson (sprinter)
+Yuzuru Hanyu|Artistik patinaj
+Kim Yuna|Artistik patinaj|Kim Yu-na
+Garry Kasparov|Satranç
+Magnus Carlsen|Satranç
+Ronnie O'Sullivan|Bilardo
+Shohei Ohtani|Beyzbol
+Babe Ruth|Beyzbol

@@ -1,0 +1,137 @@
+id: dunya-sehirleri
+title: Dünya Şehirleri
+noun: dünya şehri
+question: Hangisine gitmek istersin?
+intro: Paris'ten Tokyo'ya dünyanın en güzel şehirleri. Her eşleşmede birini ele, hayalindeki şehir kalana kadar devam et.
+lang: en
+---
+Paris|Fransa
+Londra|İngiltere|London
+New York|ABD|New York City
+Roma|İtalya|Rome
+Barselona|İspanya|Barcelona
+Dubai|BAE
+Tokyo|Japonya
+Amsterdam|Hollanda
+Venedik|İtalya|Venice
+Prag|Çekya|Prague
+Viyana|Avusturya|Vienna
+Los Angeles|ABD
+Las Vegas|ABD
+Miami|ABD
+San Francisco|ABD
+Singapur|Singapur|Singapore
+Hong Kong|Çin
+Seul|Güney Kore|Seoul
+Bangkok|Tayland
+Sidney|Avustralya|Sydney
+Rio de Janeiro|Brezilya
+Berlin|Almanya
+Münih|Almanya|Munich
+Madrid|İspanya
+Lizbon|Portekiz|Lisbon
+Atina|Yunanistan|Athens
+Budapeşte|Macaristan|Budapest
+Floransa|İtalya|Florence
+Milano|İtalya|Milan
+Napoli|İtalya|Naples
+Kopenhag|Danimarka|Copenhagen
+Stockholm|İsveç
+Oslo|Norveç
+Helsinki|Finlandiya
+Moskova|Rusya|Moscow
+St. Petersburg|Rusya|Saint Petersburg
+Kahire|Mısır|Cairo
+Marakeş|Fas|Marrakesh
+Cape Town|Güney Afrika
+Toronto|Kanada
+Vancouver|Kanada
+Chicago|ABD
+Washington|ABD|Washington, D.C.
+Boston|ABD
+Meksiko|Meksika|Mexico City
+Buenos Aires|Arjantin
+Havana|Küba
+Mumbai|Hindistan
+Delhi|Hindistan
+Pekin|Çin|Beijing
+Şanghay|Çin|Shanghai
+Kyoto|Japonya
+Osaka|Japonya
+Kuala Lumpur|Malezya
+Doha|Katar
+Abu Dabi|BAE|Abu Dhabi
+Mekke|Suudi Arabistan|Mecca
+Medine|Suudi Arabistan|Medina
+Kudüs|Orta Doğu|Jerusalem
+Bakü|Azerbaycan|Baku
+Tiflis|Gürcistan|Tbilisi
+Saraybosna|Bosna-Hersek|Sarajevo
+Belgrad|Sırbistan|Belgrade
+Zagreb|Hırvatistan
+Dubrovnik|Hırvatistan
+Brüksel|Belçika|Brussels
+Brugge|Belçika|Bruges
+Zürih|İsviçre|Zurich
+Cenevre|İsviçre|Geneva
+Edinburgh|İskoçya
+Dublin|İrlanda
+Manchester|İngiltere
+Liverpool|İngiltere
+Nice|Fransa
+Monako|Monako|Monaco
+Sevilla|İspanya|Seville
+Valencia|İspanya
+Porto|Portekiz
+Salzburg|Avusturya
+Krakow|Polonya|Kraków
+Varşova|Polonya|Warsaw
+Bükreş|Romanya|Bucharest
+Sofya|Bulgaristan|Sofia
+Kiev|Ukrayna|Kyiv
+Riga|Letonya
+Tallinn|Estonya
+Vilnius|Litvanya
+Reykjavik|İzlanda|Reykjavík
+Marsilya|Fransa|Marseille
+Lyon|Fransa
+Hamburg|Almanya
+Köln|Almanya|Cologne
+Frankfurt|Almanya
+Rotterdam|Hollanda
+Montreal|Kanada
+New Orleans|ABD
+Seattle|ABD
+Honolulu|ABD
+Melbourne|Avustralya
+Auckland|Yeni Zelanda
+Lima|Peru
+Santiago|Şili
+São Paulo|Brezilya
+Cancun|Meksika|Cancún
+Hanoi|Vietnam
+Ho Chi Minh|Vietnam|Ho Chi Minh City
+Manila|Filipinler
+Cakarta|Endonezya|Jakarta
+Taipei|Tayvan
+Makao|Çin|Macau
+Şam|Suriye|Damascus
+Beyrut|Lübnan|Beirut
+Amman|Ürdün
+Tahran|İran|Tehran
+İsfahan|İran|Isfahan
+Semerkant|Özbekistan|Samarkand
+Buhara|Özbekistan|Bukhara
+Astana|Kazakistan
+Mostar|Bosna-Hersek
+Kotor|Karadağ
+Valletta|Malta
+Lüksemburg|Lüksemburg|Luxembourg City
+Granada|İspanya
+Bergen|Norveç
+Bali (Denpasar)|Endonezya|Denpasar
+Hiroşima|Japonya|Hiroshima
+Kathmandu|Nepal
+Agra|Hindistan
+Siena|İtalya
+Bordeaux|Fransa

@@ -1,0 +1,71 @@
+id: cicekler
+title: Çiçekler
+noun: çiçek
+question: Hangisi daha güzel?
+intro: Gülden laleye, orkideden lavantaya çiçekler yarışıyor. Her eşleşmede birini ele, en güzeli kalana kadar devam et.
+lang: en
+---
+Gül|Klasik|Rose
+Lale|Bahar|Tulip
+Papatya|Kır çiçeği|Leucanthemum vulgare
+Ayçiçeği|Yaz|Common sunflower
+Orkide|Saksı|Phalaenopsis
+Lavanta|Kokulu|Lavandula angustifolia
+Zambak|Klasik|Lilium candidum
+Karanfil|Klasik|Dianthus caryophyllus
+Menekşe|Bahar|Viola odorata
+Sümbül|Bahar|Hyacinthus orientalis
+Nergis|Bahar|Narcissus (plant)
+Kardelen|Kış|Galanthus nivalis
+Manolya|Ağaç çiçeği|Magnolia
+Yasemin|Kokulu|Jasminum officinale
+Kasımpatı|Sonbahar|Chrysanthemum
+Ortanca|Yaz|Hydrangea macrophylla
+Şakayık|Bahar|Peony
+Gelincik|Kır çiçeği|Papaver rhoeas
+Sardunya|Saksı|Pelargonium
+Lotus|Su çiçeği|Nelumbo nucifera
+Nilüfer|Su çiçeği|Nymphaea alba
+Begonvil|Akdeniz|Bougainvillea
+Leylak|Kokulu|Syringa vulgaris
+Gardenya|Kokulu|Gardenia jasminoides
+Frezya|Kokulu|Freesia
+Glayöl|Yaz|Gladiolus
+Kamelya|Ağaç çiçeği|Camellia japonica
+Petunya|Saksı|Petunia
+Açelya|Saksı|Azalea
+Gerbera|Saksı|Gerbera
+Yıldız Çiçeği|Yaz|Dahlia
+Hercai Menekşe|Bahar|Pansy
+Unutma Beni|Kır çiçeği|Myosotis
+Çuha Çiçeği|Bahar|Primula vulgaris
+Kiraz Çiçeği|Ağaç çiçeği|Cherry blossom
+Hibiskus|Tropik|Hibiscus rosa-sinensis
+Anemon|Bahar|Anemone coronaria
+Düğün Çiçeği|Bahar|Ranunculus asiaticus
+Mimoza|Kış|Acacia dealbata
+Süsen|Bahar|Iris germanica
+Mor Salkım|Ağaç çiçeği|Wisteria
+Atatürk Çiçeği|Kış|Poinsettia
+Kadife Çiçeği|Yaz|Tagetes erecta
+Aslanağzı|Yaz|Antirrhinum majus
+Şebboy|Kokulu|Erysimum cheiri
+Gündüzsefası|Yaz|Ipomoea purpurea
+Begonya|Saksı|Begonia
+Kala Zambağı|Klasik|Zantedeschia aethiopica
+Lilyum|Klasik|Lilium
+Zinya|Yaz|Zinnia
+Kozmos|Yaz|Cosmos bipinnatus
+Fulya|Bahar|Narcissus jonquilla
+Mine Çiçeği|Yaz|Verbena
+Peygamber Çiçeği|Kır çiçeği|Centaurea cyanus
+Edelweiss|Dağ çiçeği|Leontopodium nivale
+Akasya|Ağaç çiçeği|Robinia pseudoacacia
+Oleander (Zakkum)|Akdeniz|Nerium
+Plumeria|Tropik|Plumeria
+Cennet Kuşu Çiçeği|Tropik|Strelitzia reginae
+Protea|Egzotik|Protea cynaroides
+Siklamen|Saksı|Cyclamen persicum
+Yıldız Lalesi (Amarilis)|Saksı|Hippeastrum
+Lobelya|Yaz|Lobelia erinus
+Kantaron|Kır çiçeği|Hypericum perforatum

@@ -1,0 +1,135 @@
+id: yabanci-sarkicilar
+title: Yabancı Şarkıcılar
+noun: yabancı şarkıcı
+question: Hangisini dinlersin?
+intro: Pop'tan rock'a, rap'ten latin'e dünyanın en ünlü sesleri. Her eşleşmede birini ele, favorin kalana kadar devam et.
+lang: en
+---
+Michael Jackson|Pop
+Shakira|Latin pop
+Eminem|Rap
+Rihanna|Pop
+Ed Sheeran|Pop
+Beyoncé|Pop / R&B
+Justin Bieber|Pop
+Taylor Swift|Pop
+Freddie Mercury|Rock
+Madonna|Pop
+Bruno Mars|Pop
+Adele|Pop
+The Weeknd|R&B
+Lady Gaga|Pop
+Elvis Presley|Rock'n'roll
+Ariana Grande|Pop
+Bob Marley|Reggae
+Dua Lipa|Pop
+John Lennon|Rock
+Billie Eilish|Pop
+Whitney Houston|Pop / R&B
+Selena Gomez|Pop
+Celine Dion|Pop
+Katy Perry|Pop
+Mariah Carey|Pop / R&B
+Britney Spears|Pop
+Elton John|Pop / rock
+Jennifer Lopez|Pop
+Enrique Iglesias|Latin pop
+Christina Aguilera|Pop
+Drake|Rap|Drake (musician)
+Harry Styles|Pop
+Tupac Shakur|Rap
+Snoop Dogg|Rap
+50 Cent|Rap
+Kanye West|Rap
+Jay-Z|Rap
+Travis Scott|Rap
+Post Malone|Pop / rap
+Paul McCartney|Rock
+David Bowie|Rock
+Prince|Pop / funk|Prince (musician)
+Frank Sinatra|Caz / pop
+Stevie Wonder|Soul
+Tina Turner|Rock / soul
+Cher|Pop
+Sting|Rock|Sting (musician)
+Jon Bon Jovi|Rock
+Axl Rose|Rock
+Kurt Cobain|Grunge
+Chester Bennington|Rock
+Bono|Rock
+Chris Martin|Rock
+Robbie Williams|Pop
+George Michael|Pop
+Ricky Martin|Latin pop
+Julio Iglesias|Latin pop
+Andrea Bocelli|Klasik / pop
+Eros Ramazzotti|İtalyan pop
+Laura Pausini|İtalyan pop
+Lara Fabian|Pop
+Edith Piaf|Şanson
+Charles Aznavour|Şanson
+Stromae|Pop
+Zayn Malik|Pop
+Shawn Mendes|Pop
+Sam Smith|Pop
+Lana Del Rey|Pop
+Sia|Pop|Sia (musician)
+Pink|Pop|Pink (singer)
+Avril Lavigne|Pop rock
+Miley Cyrus|Pop
+Demi Lovato|Pop
+Nicki Minaj|Rap
+Cardi B|Rap
+Doja Cat|Pop / rap
+SZA|R&B
+Olivia Rodrigo|Pop
+Sabrina Carpenter|Pop
+Bad Bunny|Latin
+J Balvin|Latin
+Maluma|Latin
+Daddy Yankee|Reggaeton
+Luis Fonsi|Latin pop
+Rosalía|Latin pop
+Marc Anthony|Latin
+Pitbull|Rap|Pitbull (rapper)
+Sean Paul|Dancehall
+Akon|R&B
+Usher|R&B|Usher (musician)
+Justin Timberlake|Pop
+Bryan Adams|Rock
+Phil Collins|Pop / rock
+Lionel Richie|Pop / soul
+Rod Stewart|Rock
+Mick Jagger|Rock
+Ozzy Osbourne|Heavy metal
+James Hetfield|Metal
+Steven Tyler|Rock
+Jim Morrison|Rock
+Jimi Hendrix|Rock
+Amy Winehouse|Soul
+Ray Charles|Soul
+Aretha Franklin|Soul
+Louis Armstrong|Caz
+Johnny Cash|Country
+Dolly Parton|Country
+Shania Twain|Country pop
+Kylie Minogue|Pop
+Rita Ora|Pop
+Ellie Goulding|Pop
+Halsey|Pop|Halsey (singer)
+Camila Cabello|Pop
+Lewis Capaldi|Pop
+Hozier|Pop / soul|Hozier (musician)
+Dan Reynolds|Rock
+Damiano David|Rock
+Loreen|Pop
+Tom Jones|Pop|Tom Jones (singer)
+Barry White|Soul
+Enya|New age
+Dido|Pop|Dido (singer)
+Norah Jones|Caz
+Michael Bublé|Caz / pop
+Jungkook|K-pop
+Rosé|K-pop|Rosé (singer)
+Jimin|K-pop
+Lisa|K-pop|Lisa (rapper)

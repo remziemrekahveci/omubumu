@@ -1,0 +1,135 @@
+id: unlu-erkekler
+title: Ünlü Erkekler
+noun: ünlü erkek
+question: Hangisi daha yakışıklı?
+intro: Yerli ve yabancı ünlüler arasında yakışıklılık yarışması. Her eşleşmede birini seç, en yakışıklı kalana kadar devam et.
+lang: en
+---
+Kıvanç Tatlıtuğ|Yerli · Oyuncu|tr:Kıvanç Tatlıtuğ
+Brad Pitt|Yabancı · Oyuncu
+Burak Özçivit|Yerli · Oyuncu|tr:Burak Özçivit
+Leonardo DiCaprio|Yabancı · Oyuncu
+Kenan İmirzalıoğlu|Yerli · Oyuncu|tr:Kenan İmirzalıoğlu
+Johnny Depp|Yabancı · Oyuncu
+Tarkan|Yerli · Şarkıcı|tr:Tarkan
+Cristiano Ronaldo|Yabancı · Futbolcu
+Can Yaman|Yerli · Oyuncu|tr:Can Yaman
+Henry Cavill|Yabancı · Oyuncu
+Çağatay Ulusoy|Yerli · Oyuncu|tr:Çağatay Ulusoy
+David Beckham|Yabancı · Futbolcu
+Kerem Bürsin|Yerli · Oyuncu|tr:Kerem Bürsin
+Chris Hemsworth|Yabancı · Oyuncu
+Halit Ergenç|Yerli · Oyuncu|tr:Halit Ergenç
+Tom Cruise|Yabancı · Oyuncu
+Murat Boz|Yerli · Şarkıcı|tr:Murat Boz
+Keanu Reeves|Yabancı · Oyuncu
+Engin Altan Düzyatan|Yerli · Oyuncu|tr:Engin Altan Düzyatan
+Ryan Gosling|Yabancı · Oyuncu
+Aras Bulut İynemli|Yerli · Oyuncu|tr:Aras Bulut İynemli
+Jason Momoa|Yabancı · Oyuncu
+Arda Turan|Yerli · Futbolcu|tr:Arda Turan
+Zac Efron|Yabancı · Oyuncu
+Mehmet Günsür|Yerli · Oyuncu|tr:Mehmet Günsür
+Harry Styles|Yabancı · Şarkıcı
+Edis|Yerli · Şarkıcı|tr:Edis
+Timothée Chalamet|Yabancı · Oyuncu
+Serkan Çayoğlu|Yerli · Oyuncu|tr:Serkan Çayoğlu
+Chris Evans|Yabancı · Oyuncu|Chris Evans (actor)
+Mert Ramazan Demir|Yerli · Oyuncu|tr:Mert Ramazan Demir
+Ryan Reynolds|Yabancı · Oyuncu
+Buray|Yerli · Şarkıcı|tr:Buray
+Justin Bieber|Yabancı · Şarkıcı
+Oğuzhan Koç|Yerli · Şarkıcı|tr:Oğuzhan Koç
+Tom Holland|Yabancı · Oyuncu
+Murat Dalkılıç|Yerli · Şarkıcı|tr:Murat Dalkılıç
+Zayn Malik|Yabancı · Şarkıcı
+Erkan Petekkaya|Yerli · Oyuncu|tr:Erkan Petekkaya
+George Clooney|Yabancı · Oyuncu
+Sinan Akçıl|Yerli · Şarkıcı|tr:Sinan Akçıl
+Bradley Cooper|Yabancı · Oyuncu
+Reynmen|Yerli · Şarkıcı|tr:Reynmen
+Hugh Jackman|Yabancı · Oyuncu
+Mustafa Ceceli|Yerli · Şarkıcı|tr:Mustafa Ceceli
+Jake Gyllenhaal|Yabancı · Oyuncu
+Kenan Doğulu|Yerli · Şarkıcı|tr:Kenan Doğulu
+Michael B. Jordan|Yabancı · Oyuncu
+Idris Elba|Yabancı · Oyuncu
+Mustafa Sandal|Yerli · Şarkıcı|tr:Mustafa Sandal|Amr Mostafa with Mustafa Sandal (cropped).jpg
+Jamie Dornan|Yabancı · Oyuncu
+Emre Altuğ|Yerli · Şarkıcı|tr:Emre Altuğ
+Tom Hiddleston|Yabancı · Oyuncu
+Hakan Çalhanoğlu|Yerli · Futbolcu|tr:Hakan Çalhanoğlu
+Robert Pattinson|Yabancı · Oyuncu
+Kerem Aktürkoğlu|Yerli · Futbolcu|tr:Kerem Aktürkoğlu
+Ian Somerhalder|Yabancı · Oyuncu
+Arda Güler|Yerli · Futbolcu|tr:Arda Güler
+Paul Wesley|Yabancı · Oyuncu
+Cenk Tosun|Yerli · Futbolcu|tr:Cenk Tosun
+Cillian Murphy|Yabancı · Oyuncu
+Merih Demiral|Yerli · Futbolcu|tr:Merih Demiral
+Pedro Pascal|Yabancı · Oyuncu
+Çağlar Söyüncü|Yerli · Futbolcu|tr:Çağlar Söyüncü
+Jacob Elordi|Yabancı · Oyuncu
+Uğurcan Çakır|Yerli · Futbolcu|tr:Uğurcan Çakır
+Austin Butler|Yabancı · Oyuncu
+Barış Alper Yılmaz|Yerli · Futbolcu|tr:Barış Alper Yılmaz
+Regé-Jean Page|Yabancı · Oyuncu
+Cedi Osman|Yerli · Basketbolcu|tr:Cedi Osman
+Jensen Ackles|Yabancı · Oyuncu
+Jared Padalecki|Yabancı · Oyuncu
+Dwayne Johnson|Yabancı · Oyuncu
+Jason Statham|Yabancı · Oyuncu
+Matt Bomer|Yabancı · Oyuncu
+Tolga Sarıtaş|Yerli · Oyuncu|tr:Tolga Sarıtaş
+Gerard Butler|Yabancı · Oyuncu
+Hrithik Roshan|Yabancı · Bollywood
+Shah Rukh Khan|Yabancı · Bollywood
+Birkan Sokullu|Yerli · Oyuncu|tr:Birkan Sokullu
+Jungkook|Yabancı · K-pop
+V|Yabancı · K-pop|V (singer)
+Lee Min-ho|Yabancı · Oyuncu
+Gong Yoo|Yabancı · Oyuncu
+Can Bonomo|Yerli · Şarkıcı|tr:Can Bonomo
+Neymar|Yabancı · Futbolcu
+Ezhel|Yerli · Şarkıcı|tr:Ezhel
+Sergio Ramos|Yabancı · Futbolcu
+Kubilay Aka|Yerli · Oyuncu|tr:Kubilay Aka
+Gerard Piqué|Yabancı · Futbolcu
+David Gandy|Yabancı · Model
+Semicenk|Yerli · Şarkıcı|tr:Semicenk
+Jon Kortajarena|Yabancı · Model
+Emir Can İğrek|Yerli · Şarkıcı|tr:Emir Can İğrek
+Francisco Lachowski|Yabancı · Model
+Orlando Bloom|Yabancı · Oyuncu
+Jude Law|Yabancı · Oyuncu
+Tom Hardy|Yabancı · Oyuncu
+Alain Delon|Yabancı · Efsane
+James Dean|Yabancı · Efsane
+Paul Newman|Yabancı · Efsane
+Elvis Presley|Yabancı · Efsane
+Richard Gere|Yabancı · Oyuncu
+Antonio Banderas|Yabancı · Oyuncu
+Pierce Brosnan|Yabancı · Oyuncu
+Daniel Craig|Yabancı · Oyuncu
+Ashton Kutcher|Yabancı · Oyuncu
+Nick Jonas|Yabancı · Şarkıcı
+Adam Levine|Yabancı · Şarkıcı
+Enrique Iglesias|Yabancı · Şarkıcı
+Ricky Martin|Yabancı · Şarkıcı
+Maluma|Yabancı · Şarkıcı
+Shawn Mendes|Yabancı · Şarkıcı
+Travis Fimmel|Yabancı · Oyuncu
+Alexander Skarsgård|Yabancı · Oyuncu
+Charlie Hunnam|Yabancı · Oyuncu
+Theo James|Yabancı · Oyuncu
+Andrew Garfield|Yabancı · Oyuncu
+Taylor Lautner|Yabancı · Oyuncu
+Cole Sprouse|Yabancı · Oyuncu
+Noah Centineo|Yabancı · Oyuncu
+Miguel Herrán|Yabancı · Oyuncu
+Jaime Lorente|Yabancı · Oyuncu
+Arón Piper|Yabancı · Oyuncu
+Paul Mescal|Yabancı · Oyuncu
+Chris Pine|Yabancı · Oyuncu
+Chris Pratt|Yabancı · Oyuncu
+Hyun Bin|Yabancı · Oyuncu

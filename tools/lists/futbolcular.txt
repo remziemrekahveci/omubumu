@@ -1,0 +1,136 @@
+id: futbolcular
+title: Dünya Futbolcuları
+noun: dünya yıldızı futbolcu
+question: Hangisi daha iyi?
+intro: Pelé'den Messi'ye, Ronaldo'dan Yamal'a dünya futbolunun yıldızları. Her eşleşmede birini ele, en iyi kalana kadar devam et.
+lang: en
+cover: Lionel Messi
+---
+Lionel Messi|Arjantin
+Cristiano Ronaldo|Portekiz
+Neymar|Brezilya
+Kylian Mbappé|Fransa
+Ronaldinho|Brezilya
+Zinedine Zidane|Fransa
+Ronaldo Nazário|Brezilya|Ronaldo (Brazilian footballer)
+Diego Maradona|Arjantin
+Pelé|Brezilya
+Erling Haaland|Norveç
+Mohamed Salah|Mısır
+Zlatan Ibrahimović|İsveç
+David Beckham|İngiltere
+Kaká|Brezilya
+Luka Modrić|Hırvatistan
+Karim Benzema|Fransa
+Robert Lewandowski|Polonya
+Kevin De Bruyne|Belçika
+Thierry Henry|Fransa
+Andrés Iniesta|İspanya
+Xavi|İspanya|Xavi (footballer, born 1980)
+Sergio Ramos|İspanya
+Iker Casillas|İspanya
+Gianluigi Buffon|İtalya
+Paolo Maldini|İtalya
+Andrea Pirlo|İtalya
+Francesco Totti|İtalya
+Alessandro Del Piero|İtalya
+Johan Cruyff|Hollanda
+Franz Beckenbauer|Almanya
+Wayne Rooney|İngiltere
+Steven Gerrard|İngiltere
+Frank Lampard|İngiltere
+Didier Drogba|Fildişi Sahili
+Samuel Eto'o|Kamerun
+Wesley Sneijder|Hollanda
+Arjen Robben|Hollanda
+Franck Ribéry|Fransa
+Thomas Müller|Almanya
+Manuel Neuer|Almanya
+Toni Kroos|Almanya
+Mesut Özil|Almanya
+Antoine Griezmann|Fransa
+Paul Pogba|Fransa
+Eden Hazard|Belçika
+Harry Kane|İngiltere
+Jude Bellingham|İngiltere
+Vinícius Júnior|Brezilya
+Lamine Yamal|İspanya
+Pedri|İspanya
+Jamal Musiala|Almanya
+Bukayo Saka|İngiltere
+Phil Foden|İngiltere
+Rodri|İspanya|Rodri (footballer, born 1996)
+Bruno Fernandes|Portekiz
+Virgil van Dijk|Hollanda
+Alisson Becker|Brezilya
+Thibaut Courtois|Belçika
+Son Heung-min|Güney Kore
+Sadio Mané|Senegal
+Riyad Mahrez|Cezayir
+Achraf Hakimi|Fas
+Victor Osimhen|Nijerya
+Mauro Icardi|Arjantin
+Dries Mertens|Belçika
+Edin Džeko|Bosna-Hersek
+Lukas Podolski|Almanya
+Fernando Torres|İspanya
+David Villa|İspanya
+Raúl González|İspanya|Raúl (footballer)
+Luís Figo|Portekiz
+Roberto Carlos|Brezilya
+Cafu|Brezilya
+Rivaldo|Brezilya
+Gheorghe Hagi|Romanya
+Romário|Brezilya
+Ruud Gullit|Hollanda
+Marco van Basten|Hollanda
+Dennis Bergkamp|Hollanda
+Michael Owen|İngiltere
+Paul Scholes|İngiltere
+Ryan Giggs|Galler
+Eric Cantona|Fransa
+Fabio Cannavaro|İtalya
+Alessandro Nesta|İtalya
+Andriy Shevchenko|Ukrayna
+Hristo Stoichkov|Bulgaristan
+Carles Puyol|İspanya
+Sergio Busquets|İspanya
+Ángel Di María|Arjantin
+Sergio Agüero|Arjantin
+Gonzalo Higuaín|Arjantin
+Carlos Tevez|Arjantin
+Luis Suárez|Uruguay|Luis Suárez (footballer, born 1987)
+Edinson Cavani|Uruguay
+Diego Forlán|Uruguay
+James Rodríguez|Kolombiya
+Radamel Falcao|Kolombiya
+Alexis Sánchez|Şili
+Arturo Vidal|Şili
+Marcelo|Brezilya|Marcelo (footballer, born 1988)
+Dani Alves|Brezilya
+Casemiro|Brezilya
+Thiago Silva|Brezilya
+Lautaro Martínez|Arjantin
+Julián Álvarez|Arjantin
+Emiliano Martínez|Arjantin
+Federico Valverde|Uruguay
+Raheem Sterling|İngiltere
+Marcus Rashford|İngiltere
+Jack Grealish|İngiltere
+Declan Rice|İngiltere
+Martin Ødegaard|Norveç
+Kai Havertz|Almanya
+Leroy Sané|Almanya
+Joshua Kimmich|Almanya
+Marco Reus|Almanya
+Ciro Immobile|İtalya
+Romelu Lukaku|Belçika
+Dušan Vlahović|Sırbistan
+Rafael Leão|Portekiz
+Khvicha Kvaratskhelia|Gürcistan
+Nicolò Barella|İtalya
+Ousmane Dembélé|Fransa
+Florian Wirtz|Almanya
+Gavi|İspanya|Gavi (footballer)
+Bernardo Silva|Portekiz
+N'Golo Kanté|Fransa
