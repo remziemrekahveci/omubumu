@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fotoğraf kontrolü</title>
+  <style>
+    body { margin: 0; background: #111; color: #eee; font: 12px/1.3 system-ui, sans-serif; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 6px; padding: 6px; }
+    figure { margin: 0; }
+    .ph { aspect-ratio: 3 / 4; background: #333; overflow: hidden; border-radius: 6px; }
+    img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 18%; display: block; }
+    figcaption { padding: 2px 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  </style>
+</head>
+<body>
+  <div class="grid" id="grid"></div>
+  <script src="../js/artists.js"></script>
+  <script src="../js/images.js"></script>
+  <script>
+    const grid = document.getElementById("grid");
+    window.ARTISTS.forEach((a, i) => {
+      const f = document.createElement("figure");
+      const src = window.ARTIST_IMAGES[a.id]?.src;
+      f.innerHTML = `<div class="ph">${src ? `<img src="../${src}" style="object-position:${a.pos || ""}">` : "YOK"}</div><figcaption></figcaption>`;
+      f.querySelector("figcaption").textContent = `${i + 1}. ${a.name}`;
+      grid.append(f);
+    });
+  </script>
+</body>
+</html>

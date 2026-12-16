@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>O mu, Bu mu? · Türk Sanatçılar Turnuvası</title>
+  <meta name="claude:search" content="O mu, Bu mu? 128 Türk şarkıcı ve müzisyenin ikili eşleşmelerle elendiği bir tercih turnuvası oyunu. Her eşleşmede iki sanatçının fotoğrafından birini seçersin; Son 128'den finale kadar ilerleyip şampiyonunu belirlersin. Koyu zeminli, kırmızı-turuncu vurgulu, fotoğraf kartlı bir 'this or that' / bracket oyunu.">
+  <meta name="description" content="128 Türk sanatçı, tek şampiyon. İkisinden birini seç, favorine kadar ele.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main id="app">
+
+    <!-- GİRİŞ -->
+    <section class="screen screen-home is-active" id="screen-home">
+      <span class="badge" id="home-badge"></span>
+      <h1 class="logo">O mu,<br><span>Bu mu?</span></h1>
+      <p class="lead">İki sanatçı, tek seçim. Her eşleşmede birini ele,<br>favorin şampiyon olana kadar devam et. Turlar ilerledikçe seçimler zorlaşır.</p>
+      <ol class="path" id="home-path"></ol>
+      <div class="home-actions">
+        <button class="btn btn-primary" id="btn-resume" hidden></button>
+        <button class="btn btn-primary" id="btn-start">Başla</button>
+      </div>
+      <p class="hint">Klavyede <kbd>←</kbd> <kbd>→</kbd> ile de seçebilirsin.</p>
+    </section>
+
+    <!-- OYUN -->
+    <section class="screen screen-game" id="screen-game">
+      <header class="game-head">
+        <div>
+          <p class="round-name" id="round-name"></p>
+          <p class="match-count" id="match-count"></p>
+        </div>
+        <button class="btn btn-ghost" id="btn-undo" disabled>↶ Geri al</button>
+      </header>
+      <div class="progress"><div class="progress-bar" id="progress-bar"></div></div>
+
+      <h2 class="question">Hangisi?</h2>
+
+      <div class="duel" id="duel">
+        <button class="card" data-side="0">
+          <div class="photo"><img alt=""><span class="initials"></span></div>
+          <div class="card-info"><span class="card-name"></span><span class="card-tag"></span></div>
+        </button>
+        <div class="vs" aria-hidden="true">VS</div>
+        <button class="card" data-side="1">
+          <div class="photo"><img alt=""><span class="initials"></span></div>
+          <div class="card-info"><span class="card-name"></span><span class="card-tag"></span></div>
+        </button>
+      </div>
+    </section>
+
+    <!-- SONUÇ -->
+    <section class="screen screen-result" id="screen-result">
+      <p class="eyebrow">🏆 Şampiyonun</p>
+      <div class="champion">
+        <div class="photo champion-photo"><img alt=""><span class="initials"></span></div>
+        <h2 class="champion-name" id="champion-name"></h2>
+        <p class="champion-tag" id="champion-tag"></p>
+      </div>
+
+      <div class="actions">
+        <button class="btn btn-primary" id="btn-replay">Tekrar oyna</button>
+        <button class="btn btn-ghost" id="btn-share">Sonucu paylaş</button>
+        <button class="btn btn-ghost" id="btn-result-undo">↶ Son seçimi değiştir</button>
+        <button class="btn btn-ghost" id="btn-home">Ana sayfa</button>
+      </div>
+
+      <h3 class="section-title">Şampiyonluk yolu</h3>
+      <ol class="journey" id="journey"></ol>
+
+      <details class="all-matches">
+        <summary>Tüm eşleşmeleri göster</summary>
+        <div class="bracket" id="bracket"></div>
+      </details>
+    </section>
+  </main>
+
+  <!-- Tur geçiş ekranı -->
+  <div class="round-splash" id="round-splash" aria-live="polite"><span></span></div>
+
+  <footer>
+    <details class="credits">
+      <summary>Fotoğraflar: Wikimedia Commons (özgür lisanslı) · kaynaklar ve lisanslar</summary>
+      <ul id="credits-list"></ul>
+    </details>
+  </footer>
+
+  <script src="js/artists.js"></script>
+  <script src="js/images.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
