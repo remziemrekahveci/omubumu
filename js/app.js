@@ -1,32 +1,47 @@
 {
-  "use strict";
-
-  const ARTISTS = window.ARTISTS || [];
-  const IMAGES = window.ARTIST_IMAGES || {};
-  const N = ARTISTS.length;
-  if (N < 2 || (N & (N - 1)) !== 0) console.error(`Sanatçı sayısı 2'nin kuvveti olmalı (şu an ${N}).`);
-
-  const byId = Object.fromEntries(ARTISTS.map((a) => [a.id, a]));
+  const CATS = (window.CATEGORIES || []).filter((c) => {
+    const n = c.items.length;
+    const ok = n >= 2 && (n & (n - 1)) === 0;
+    if (!ok) console.error(`${c.id}: öğe sayısı 2'nin kuvveti olmalı (şu an ${n}).`);
+    return ok;
+  });
+  const CAT_BY_ID = Object.fromEntries(CATS.map((c) => [c.id, c]));
+  const IMAGES = window.IMAGES || {};
   const ROUND_NAMES = {
     128: "Son 128", 64: "Son 64", 32: "Son 32", 16: "Son 16",
     8: "Çeyrek Final", 4: "Yarı Final", 2: "Final",
   };
   const roundName = (size) => ROUND_NAMES[size] || `Son ${size}`;
-  const TOTAL = N - 1;
-  // Liste değişirse eski kayıt geçersiz sayılsın
-  const SAVE_KEY = "omubumu:v1";
-  const LIST_SIG = ARTISTS.map((a) => a.id).join(",");
 
   const $ = (sel, root = document) => root.querySelector(sel);
-  const screens = { home: $("#screen-home"), game: $("#screen-game"), result: $("#screen-result") };
+  const screens = {
+    picker: $("#screen-picker"), home: $("#screen-home"),
+    game: $("#screen-game"), result: $("#screen-result"),
+  };
   const cards = [...document.querySelectorAll("#duel .card")];
   const duel = $("#duel");
-  let current = "home";
+  let current = "picker";
 
   function show(name) {
     current = name;
     for (const [key, el] of Object.entries(screens)) el.classList.toggle("is-active", key === name);
     window.scrollTo(0, 0);
+  }
+
+  // ---------- Aktif kategori ----------
+  let cat = null;      // seçili kategori
+  let ITEMS = [];      // kategorinin öğeleri (sıra = kolaydan zora)
+  let N = 0;
+  let TOTAL = 0;
+  let byId = {};
+
+  function useCategory(id) {
+    cat = CAT_BY_ID[id];
+    ITEMS = cat.items;
+    N = ITEMS.length;
+    TOTAL = N - 1;
+    byId = Object.fromEntries(ITEMS.map((a) => [a.id, a]));
+    state = null;
   }
 
   // ---------- Kolaydan zora eşleşme ----------
@@ -42,15 +57,14 @@
 
   // ---------- Oyun durumu ----------
   // Bütün durum, yapılan seçimlerin (kazananların) listesinden yeniden kurulabilir.
-  let state;
+  let state = null;
   let busy = false;
 
-  function freshState() {
-    return { round: seedOrder(N).map((s) => ARTISTS[s - 1].id), next: [], i: 0, log: [] };
-  }
+  const freshState = () => ({ round: seedOrder(N).map((s) => ITEMS[s - 1].id), next: [], i: 0, log: [] });
   const roundSize = () => state.round.length;
   const currentPair = () => [state.round[state.i * 2], state.round[state.i * 2 + 1]];
   const finished = () => state.log.length === TOTAL;
+  const picks = () => state.log.map((m) => m.w);
 
   // Bir seçimi uygular; tur bittiyse sonraki tura geçer. Yeni tur başladıysa true döner.
   function applyPick(winner) {
@@ -67,54 +81,71 @@
     return false;
   }
 
-  function replay(picks) {
+  function replay(list) {
     state = freshState();
-    for (const w of picks) {
-      const pair = currentPair();
-      if (finished() || !pair.includes(w)) break; // bozuk kayıt: geçerli kısmı al
+    for (const w of list) {
+      if (finished() || !currentPair().includes(w)) break; // bozuk kayıt: geçerli kısmı al
       applyPick(w);
     }
   }
-  const picks = () => state.log.map((m) => m.w);
+
+  // ---------- Kayıt (kategori başına) ----------
+  const saveKey = (id) => `omubumu:v2:${id}`;
+  const sigOf = (c) => c.items.map((a) => a.id).join(",");
 
   function save() {
-    try {
-      localStorage.setItem(SAVE_KEY, JSON.stringify({ sig: LIST_SIG, picks: picks() }));
-    } catch { /* depolama kapalı olabilir */ }
+    try { localStorage.setItem(saveKey(cat.id), JSON.stringify({ sig: sigOf(cat), picks: picks() })); } catch { /* depolama kapalı */ }
   }
-  function loadSaved() {
+  function loadSaved(c) {
     try {
-      const d = JSON.parse(localStorage.getItem(SAVE_KEY) || "null");
-      if (d && d.sig === LIST_SIG && Array.isArray(d.picks)) return d.picks;
+      const d = JSON.parse(localStorage.getItem(saveKey(c.id)) || "null");
+      if (d && d.sig === sigOf(c) && Array.isArray(d.picks)) return d.picks;
     } catch { /* yok say */ }
     return null;
   }
   function clearSaved() {
-    try { localStorage.removeItem(SAVE_KEY); } catch { /* yok say */ }
+    try { localStorage.removeItem(saveKey(cat.id)); } catch { /* yok say */ }
+  }
+  // İlk sürümün kaydını sanatçılar kategorisine taşı
+  try {
+    const old = localStorage.getItem("omubumu:v1");
+    if (old && !localStorage.getItem(saveKey("sanatcilar"))) localStorage.setItem(saveKey("sanatcilar"), old);
+    localStorage.removeItem("omubumu:v1");
+  } catch { /* yok say */ }
+
+  // Yarım kalmış oyunun özeti ("Son 32, 45/127") ya da null
+  function savedSummary(c) {
+    const list = loadSaved(c);
+    const total = c.items.length - 1;
+    if (!list || list.length === 0 || list.length >= total) return null;
+    const keep = { cat, ITEMS, N, TOTAL, byId, state };
+    useCategory(c.id);
+    replay(list);
+    const text = `${roundName(roundSize())}, ${state.log.length}/${TOTAL}`;
+    ({ cat, ITEMS, N, TOTAL, byId, state } = keep);
+    return text;
   }
 
   // ---------- Fotoğraflar ----------
-  function initials(name) {
-    return name.split(/\s+/).map((w) => w[0]).slice(0, 2).join("").toLocaleUpperCase("tr");
-  }
+  const initials = (name) => name.split(/\s+/).map((w) => w[0]).slice(0, 2).join("").toLocaleUpperCase("tr");
   function hue(id) {
     let h = 0;
     for (const c of id) h = (h * 31 + c.charCodeAt(0)) % 360;
     return h;
   }
-  const photoUrl = (artist) => IMAGES[artist.id]?.src;
+  const photoUrl = (catId, item) => IMAGES[catId]?.[item.id]?.src;
 
-  function setPhoto(box, artist) {
+  function setPhoto(box, item, catId = cat.id) {
     const img = $("img", box);
-    const url = photoUrl(artist);
-    box.style.setProperty("--h", hue(artist.id));
-    $(".initials", box).textContent = initials(artist.name);
-    img.style.objectPosition = artist.pos || "";
+    const url = photoUrl(catId, item);
+    box.style.setProperty("--h", hue(item.id));
+    $(".initials", box).textContent = initials(item.name);
+    img.style.objectPosition = item.pos || "";
     box.classList.remove("has-img");
     img.onload = () => box.classList.add("has-img");
     img.onerror = () => box.classList.remove("has-img");
     if (url) {
-      img.alt = artist.name;
+      img.alt = item.name;
       if (img.getAttribute("src") !== url) img.src = url;
       else if (img.complete && img.naturalWidth) box.classList.add("has-img");
     } else {
@@ -127,27 +158,79 @@
   function preloadAhead(count = 3) {
     for (let k = 1; k <= count; k++) {
       for (const id of [state.round[(state.i + k) * 2], state.round[(state.i + k) * 2 + 1]]) {
-        const url = id && photoUrl(byId[id]);
+        const url = id && photoUrl(cat.id, byId[id]);
         if (url) new Image().src = url;
       }
     }
   }
 
+  // ---------- Kategori seçimi ----------
+  function renderPicker() {
+    const grid = $("#cat-grid");
+    grid.innerHTML = "";
+    for (const c of CATS) {
+      const btn = document.createElement("a");
+      btn.className = "cat-card";
+      btn.href = `#${c.id}`;
+      btn.innerHTML = `
+        <div class="photo"><img alt=""><span class="initials"></span></div>
+        <div class="cat-info">
+          <span class="cat-title"></span>
+          <span class="cat-meta"></span>
+        </div>`;
+      const cover = c.items.find((it) => it.id === c.cover) || c.items[0];
+      setPhoto($(".photo", btn), cover, c.id);
+      $(".cat-title", btn).textContent = c.title;
+      const resume = savedSummary(c);
+      $(".cat-meta", btn).textContent = resume ? `Devam et · ${resume}` : `${c.items.length} ${c.noun}`;
+      if (resume) btn.classList.add("has-save");
+      grid.append(btn);
+    }
+  }
+
+  // ---------- Kategori giriş ekranı ----------
+  function renderHome() {
+    $("#home-badge").textContent = `${N} ${cat.noun}`;
+    $("#home-title").textContent = cat.title;
+    $("#home-lead").textContent = `${cat.intro} Turlar ilerledikçe seçimler zorlaşır.`;
+    const path = $("#home-path");
+    path.innerHTML = "";
+    for (let size = N; size >= 2; size /= 2) {
+      const li = document.createElement("li");
+      li.innerHTML = `<b>${size}</b><small></small>`;
+      $("small", li).textContent = roundName(size);
+      path.append(li);
+    }
+    const last = document.createElement("li");
+    last.innerHTML = "<b>1</b><small>Şampiyon</small>";
+    path.append(last);
+
+    const resume = savedSummary(cat);
+    const resumeBtn = $("#btn-resume");
+    const startBtn = $("#btn-start");
+    resumeBtn.hidden = !resume;
+    resumeBtn.textContent = resume ? `Devam et · ${resume}` : "";
+    startBtn.textContent = resume ? "Baştan başla" : "Başla";
+    startBtn.className = resume ? "btn btn-ghost" : "btn btn-primary";
+  }
+
   // ---------- Çizim ----------
   function renderMatch() {
     const size = roundSize();
+    $("#game-cat").textContent = cat.title;
     $("#round-name").textContent = roundName(size);
     $("#match-count").textContent = `Eşleşme ${state.i + 1} / ${size / 2} · Toplam ${state.log.length + 1} / ${TOTAL}`;
+    $("#question").textContent = cat.question;
     $("#progress-bar").style.width = `${(state.log.length / TOTAL) * 100}%`;
     $("#btn-undo").disabled = state.log.length === 0;
     duel.classList.remove("is-picking");
     currentPair().forEach((id, side) => {
       const card = cards[side];
-      const artist = byId[id];
-      setPhoto($(".photo", card), artist);
-      $(".card-name", card).textContent = artist.name;
-      $(".card-tag", card).textContent = artist.tag || "";
-      card.setAttribute("aria-label", artist.name);
+      const item = byId[id];
+      setPhoto($(".photo", card), item);
+      $(".card-name", card).textContent = item.name;
+      $(".card-tag", card).textContent = item.tag || "";
+      card.setAttribute("aria-label", item.name);
       card.classList.remove("enter", "is-winner", "is-loser");
       void card.offsetWidth; // giriş animasyonunu yeniden başlat
       card.classList.add("enter");
@@ -206,20 +289,19 @@
     splash(roundName(roundSize()), () => { renderMatch(); busy = false; });
   }
 
-  function resume(savedPicks) {
-    replay(savedPicks);
+  function resume() {
+    replay(loadSaved(cat) || []);
     if (finished()) { finish(false); return; }
     show("game");
     renderMatch();
   }
 
   // ---------- Sonuç ----------
-  function champion() {
-    return byId[state.log[state.log.length - 1].w];
-  }
+  const champion = () => byId[state.log[state.log.length - 1].w];
 
   function finish(celebrate = true) {
     const champ = champion();
+    $("#result-cat").textContent = `🏆 ${cat.title} · Şampiyonun`;
     setPhoto($(".champion-photo"), champ);
     $("#champion-name").textContent = champ.name;
     $("#champion-tag").textContent = champ.tag || "";
@@ -236,11 +318,10 @@
       journey.append(li);
     }
 
-    // Tüm eşleşmeler (tur tur, sondan başa: önce final)
+    // Tüm eşleşmeler
     const bracket = $("#bracket");
     bracket.innerHTML = "";
-    const sizes = [...new Set(state.log.map((m) => m.size))];
-    for (const size of sizes) {
+    for (const size of [...new Set(state.log.map((m) => m.size))]) {
       const col = document.createElement("div");
       col.className = "bracket-col";
       col.innerHTML = `<h4></h4><div class="bracket-matches"></div>`;
@@ -277,13 +358,9 @@
     ctx.scale(dpr, dpr);
     const colors = ["#ff3d5a", "#ff9a3c", "#ffcf4d", "#ffffff", "#b78cff"];
     const parts = Array.from({ length: 170 }, () => ({
-      x: W / 2 + (Math.random() - 0.5) * W * 0.3,
-      y: H * 0.35,
-      vx: (Math.random() - 0.5) * 14,
-      vy: -Math.random() * 13 - 4,
-      s: Math.random() * 7 + 4,
-      r: Math.random() * Math.PI * 2,
-      vr: (Math.random() - 0.5) * 0.3,
+      x: W / 2 + (Math.random() - 0.5) * W * 0.3, y: H * 0.35,
+      vx: (Math.random() - 0.5) * 14, vy: -Math.random() * 13 - 4,
+      s: Math.random() * 7 + 4, r: Math.random() * Math.PI * 2, vr: (Math.random() - 0.5) * 0.3,
       c: colors[(Math.random() * colors.length) | 0],
     }));
     const t0 = performance.now();
@@ -313,20 +390,17 @@
     const final = state.log[state.log.length - 1];
     const runnerUp = byId[final.a === champ.id ? final.b : final.a];
     const semis = state.log.filter((m) => m.size === 4).map((m) => byId[m.a === m.w ? m.b : m.a].name);
-    // Claude içinde açıldığında sayfa adresi paylaşılabilir değil, o yüzden sadece kendi sitesindeyken ekle
-    const url = /claude/.test(location.hostname) ? "" : `\n${location.href}`;
+    // Claude içinde açıldığında sayfa adresi paylaşılabilir değil
+    const url = /claude/.test(location.hostname) ? "" : `\n${location.origin}${location.pathname}#${cat.id}`;
     const text =
-      `O mu, Bu mu? · ${N} Türk sanatçı turnuvası\n` +
+      `O mu, Bu mu? · ${cat.title}\n` +
       `🏆 Şampiyonum: ${champ.name}\n` +
       `🥈 Final: ${runnerUp.name}\n` +
       (semis.length ? `Yarı final: ${semis.join(", ")}` : "") + url;
     const btn = $("#btn-share");
     try {
-      if (navigator.share) {
-        await navigator.share({ title: "O mu, Bu mu?", text });
-        return;
-      }
-    } catch { /* paylaşım yok ya da iptal edildi: panoya kopyala */ }
+      if (navigator.share) { await navigator.share({ title: "O mu, Bu mu?", text }); return; }
+    } catch { /* paylaşım yok ya da iptal: panoya kopyala */ }
     try {
       await navigator.clipboard.writeText(text);
       btn.textContent = "Kopyalandı ✓";
@@ -335,58 +409,58 @@
     }
   }
 
-  // ---------- Giriş ekranı ----------
-  function renderHome() {
-    $("#home-badge").textContent = `${N} Türk sanatçı`;
-    const path = $("#home-path");
-    path.innerHTML = "";
-    for (let size = N; size >= 2; size /= 2) {
-      const li = document.createElement("li");
-      li.innerHTML = `<b>${size}</b><small></small>`;
-      $("small", li).textContent = roundName(size);
-      path.append(li);
-    }
-    const last = document.createElement("li");
-    last.innerHTML = "<b>1</b><small>Şampiyon</small>";
-    path.append(last);
-
-    // Yarım kalan oyun varsa devam etme seçeneği
-    const saved = loadSaved();
-    const resumeBtn = $("#btn-resume");
-    if (saved && saved.length > 0 && saved.length < TOTAL) {
-      replay(saved);
-      resumeBtn.textContent = `Devam et · ${roundName(roundSize())}, ${state.log.length}/${TOTAL}`;
-      resumeBtn.hidden = false;
-      $("#btn-start").textContent = "Baştan başla";
-      $("#btn-start").className = "btn btn-ghost";
-    } else {
-      resumeBtn.hidden = true;
-      $("#btn-start").textContent = "Başla";
-      $("#btn-start").className = "btn btn-primary";
-    }
-  }
-
   function renderCredits() {
-    const list = $("#credits-list");
-    for (const a of ARTISTS) {
-      const c = IMAGES[a.id];
-      if (!c) continue;
-      const li = document.createElement("li");
-      const link = document.createElement("a");
-      link.href = c.page;
-      link.target = "_blank";
-      link.rel = "noopener";
-      link.textContent = a.name;
-      li.append(link, document.createTextNode(` · ${c.author} · ${c.license}`));
-      list.append(li);
+    const box = $("#credits-list");
+    box.innerHTML = "";
+    for (const c of CATS) {
+      const h = document.createElement("h4");
+      h.textContent = c.title;
+      const ul = document.createElement("ul");
+      for (const it of c.items) {
+        const meta = IMAGES[c.id]?.[it.id];
+        if (!meta) continue;
+        const li = document.createElement("li");
+        const link = document.createElement("a");
+        link.href = meta.page;
+        link.target = "_blank";
+        link.rel = "noopener";
+        link.textContent = it.name;
+        li.append(link, document.createTextNode(` · ${meta.author} · ${meta.license}`));
+        ul.append(li);
+      }
+      box.append(h, ul);
     }
   }
+
+  // ---------- Yönlendirme ----------
+  // Adres: #kategori-id -> o kategorinin giriş ekranı; boş -> kategori seçimi
+  function route() {
+    const id = decodeURIComponent(location.hash.slice(1));
+    if (CAT_BY_ID[id]) {
+      if (!cat || cat.id !== id || current === "picker") {
+        useCategory(id);
+        renderHome();
+        show("home");
+      }
+    } else {
+      cat = null;
+      state = null;
+      renderPicker();
+      show("picker");
+    }
+  }
+  const goPicker = () => {
+    if (location.hash) location.hash = "";
+    else route();
+  };
 
   // ---------- Olaylar ----------
+  window.addEventListener("hashchange", route);
   $("#btn-start").addEventListener("click", startNew);
-  $("#btn-resume").addEventListener("click", () => resume(picks()));
+  $("#btn-resume").addEventListener("click", resume);
   $("#btn-replay").addEventListener("click", startNew);
-  $("#btn-home").addEventListener("click", () => { renderHome(); show("home"); });
+  $("#btn-cats").addEventListener("click", goPicker);
+  $("#btn-home-cats").addEventListener("click", goPicker);
   $("#btn-undo").addEventListener("click", undo);
   $("#btn-result-undo").addEventListener("click", undo);
   $("#btn-share").addEventListener("click", share);
@@ -394,24 +468,26 @@
 
   document.addEventListener("keydown", (e) => {
     if (current !== "game" || e.metaKey || e.ctrlKey || e.altKey) return;
-    if (e.key === "ArrowLeft" || e.key === "1") { e.preventDefault(); pick(0); }
-    else if (e.key === "ArrowRight" || e.key === "2") { e.preventDefault(); pick(1); }
+    if (e.key === "ArrowLeft" || e.key === "ArrowUp" || e.key === "1") { e.preventDefault(); pick(0); }
+    else if (e.key === "ArrowRight" || e.key === "ArrowDown" || e.key === "2") { e.preventDefault(); pick(1); }
     else if (e.key === "Backspace" || e.key.toLowerCase() === "z") { e.preventDefault(); undo(); }
   });
 
   // ---------- Başlat ----------
   // Sayfa yeni sürümle yeniden yüklenirse (Claude yayını) oyun kaldığı yerden sürsün
   const hot = window.claude?.hot;
-  hot?.snapshot?.(() => (state && current !== "home" ? { picks: picks(), screen: current } : {}));
+  hot?.snapshot?.(() => (state && cat && current !== "picker" && current !== "home" ? { cat: cat.id, picks: picks() } : {}));
 
   function boot(data) {
     renderCredits();
-    renderHome();
-    if (data && Array.isArray(data.picks)) {
+    if (data && CAT_BY_ID[data.cat] && Array.isArray(data.picks)) {
+      useCategory(data.cat);
       replay(data.picks);
       if (finished()) finish(false);
       else { show("game"); renderMatch(); }
+      return;
     }
+    route();
   }
   if (hot?.ready) hot.ready(boot);
   else boot(hot?.data ?? {});
