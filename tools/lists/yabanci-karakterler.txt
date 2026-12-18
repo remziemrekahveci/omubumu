@@ -1,0 +1,74 @@
+id: yabanci-karakterler
+title: Yabancı Dizi & Film Karakterleri
+noun: yabancı karakter
+question: Hangi karakter daha efsane?
+intro: Walter White'tan Jack Sparrow'a, Joker'den Eleven'a dünyaca ünlü karakterler. Her eşleşmede birini ele, favori karakterin kalana kadar devam et.
+cover: walter-white
+poster: true
+icon: 🌟
+lang: en
+---
+Walter White|Breaking Bad · Bryan Cranston|Bryan Cranston
+Jack Sparrow|Karayip Korsanları · Johnny Depp|Johnny Depp
+Joker|Kara Şövalye · Heath Ledger|Heath Ledger
+Tony Stark|Iron Man · Robert Downey Jr.|Robert Downey Jr.
+Harry Potter|Harry Potter · Daniel Radcliffe|Daniel Radcliffe
+Jon Snow|Game of Thrones · Kit Harington|Kit Harington
+Thomas Shelby|Peaky Blinders · Cillian Murphy|Cillian Murphy
+Profesör|La Casa de Papel · Álvaro Morte|Álvaro Morte
+Daenerys Targaryen|Game of Thrones · Emilia Clarke|Emilia Clarke
+Sherlock Holmes|Sherlock · Benedict Cumberbatch|Benedict Cumberbatch
+Michael Scofield|Prison Break · Wentworth Miller|Wentworth Miller
+Eleven|Stranger Things · Millie Bobby Brown|Millie Bobby Brown
+Neo|Matrix · Keanu Reeves|Keanu Reeves
+Vito Corleone|Baba · Marlon Brando|Marlon Brando
+Forrest Gump|Forrest Gump · Tom Hanks|Tom Hanks
+Jack Dawson|Titanik · Leonardo DiCaprio|Leonardo DiCaprio
+Hermione Granger|Harry Potter · Emma Watson|Emma Watson
+Tokyo|La Casa de Papel · Úrsula Corberó|Úrsula Corberó
+Wednesday Addams|Wednesday · Jenna Ortega|Jenna Ortega
+Jesse Pinkman|Breaking Bad · Aaron Paul|Aaron Paul
+Tyrion Lannister|Game of Thrones · Peter Dinklage|Peter Dinklage
+Thor|Marvel · Chris Hemsworth|Chris Hemsworth
+Kaptan Amerika|Marvel · Chris Evans|Chris Evans (actor)
+Örümcek-Adam|Marvel · Tom Holland|Tom Holland
+Gandalf|Yüzüklerin Efendisi · Ian McKellen|Ian McKellen
+Frodo Baggins|Yüzüklerin Efendisi · Elijah Wood|Elijah Wood
+Michael Corleone|Baba · Al Pacino|Al Pacino
+Berlin|La Casa de Papel · Pedro Alonso|Pedro Alonso
+Ragnar Lothbrok|Vikings · Travis Fimmel|Travis Fimmel
+Geralt|The Witcher · Henry Cavill|Henry Cavill
+Dr. House|House · Hugh Laurie|Hugh Laurie
+Sheldon Cooper|The Big Bang Theory · Jim Parsons|Jim Parsons
+Barney Stinson|How I Met Your Mother · Neil Patrick Harris|Neil Patrick Harris
+Rachel Green|Friends · Jennifer Aniston|Jennifer Aniston
+Joey Tribbiani|Friends · Matt LeBlanc|Matt LeBlanc
+Chandler Bing|Friends · Matthew Perry|Matthew Perry
+Arya Stark|Game of Thrones · Maisie Williams|Maisie Williams
+Rose DeWitt Bukater|Titanik · Kate Winslet|Kate Winslet
+Michael Scott|The Office · Steve Carell|Steve Carell
+Rick Grimes|The Walking Dead · Andrew Lincoln|Andrew Lincoln
+Daryl Dixon|The Walking Dead · Norman Reedus|Norman Reedus
+Negan|The Walking Dead · Jeffrey Dean Morgan|Jeffrey Dean Morgan
+Dexter Morgan|Dexter · Michael C. Hall|Michael C. Hall
+Saul Goodman|Better Call Saul · Bob Odenkirk|Bob Odenkirk
+Pablo Escobar|Narcos · Wagner Moura|Wagner Moura
+Homelander|The Boys · Antony Starr|Antony Starr
+Joel Miller|The Last of Us · Pedro Pascal|Pedro Pascal
+James Bond|James Bond · Daniel Craig|Daniel Craig
+Rocky Balboa|Rocky · Sylvester Stallone|Sylvester Stallone
+Terminatör|Terminatör · Arnold Schwarzenegger|Arnold Schwarzenegger
+John McClane|Zor Ölüm · Bruce Willis|Bruce Willis
+Indiana Jones|Indiana Jones · Harrison Ford|Harrison Ford
+Maximus|Gladyatör · Russell Crowe|Russell Crowe
+William Wallace|Cesur Yürek · Mel Gibson|Mel Gibson
+Hannibal Lecter|Kuzuların Sessizliği · Anthony Hopkins|Anthony Hopkins
+Ethan Hunt|Görevimiz Tehlike · Tom Cruise|Tom Cruise
+Dominic Toretto|Hızlı ve Öfkeli · Vin Diesel|Vin Diesel
+Lucifer Morningstar|Lucifer · Tom Ellis|Tom Ellis (actor)
+Harvey Specter|Suits · Gabriel Macht|Gabriel Macht
+Damon Salvatore|The Vampire Diaries · Ian Somerhalder|Ian Somerhalder
+Tony Soprano|The Sopranos · James Gandolfini|James Gandolfini
+Beth Harmon|The Queen's Gambit · Anya Taylor-Joy|Anya Taylor-Joy
+Seong Gi-hun|Squid Game · Lee Jung-jae|Lee Jung-jae
+Harley Quinn|Suicide Squad · Margot Robbie|Margot Robbie

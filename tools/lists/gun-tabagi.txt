@@ -1,0 +1,71 @@
+id: gun-tabagi
+title: Gün Tabağı
+noun: gün lezzeti
+question: Gün tabağına hangisi girsin?
+intro: Kabul günlerinin vazgeçilmezleri: börekler, poğaçalar, salatalar, zeytinyağlılar ve tatlılar. Her eşleşmede birini ele, gün tabağının yıldızı kalana kadar devam et.
+cover: sigara-boregi
+---
+Sigara böreği|Börek|Sigara böreği
+Poğaça|Hamur işi|Poğaça
+Su böreği|Börek|Su böreği
+Kısır|Salata|Kısır (yemek)
+Mercimek köftesi|Zeytinyağlı|Mercimek köftesi
+Yaprak sarma|Zeytinyağlı|Yaprak sarma
+Patates salatası|Salata|en:Potato salad
+Rus salatası|Salata|en:Olivier salad
+Baklava|Tatlı|Baklava
+Profiterol|Tatlı|Profiterol
+Tiramisu|Tatlı|Tiramisu
+Çiğ köfte|Meze|Çiğ köfte
+Haydari|Meze|Haydari
+Simit|Hamur işi|Simit
+Açma|Hamur işi|Açma
+Pişi|Hamur işi|Pişi
+Paçanga böreği|Börek|Paçanga böreği
+Kol böreği|Börek|Kol böreği
+Çiğ börek|Börek|Çiğ börek
+Revani|Tatlı|Revani (tatlı)
+Cheesecake|Tatlı|en:Cheesecake
+Brownie|Tatlı|en:Chocolate brownie
+Supangle|Tatlı|Supangle
+Mozaik pasta|Tatlı|en:Chocolate biscuit cake
+Sütlaç|Tatlı|Sütlaç
+Kazandibi|Tatlı|Kazandibi
+Şekerpare|Tatlı|Şekerpare
+İrmik helvası|Tatlı|İrmik helvası
+Lokma|Tatlı|Lokma
+Trileçe|Tatlı|Trileçe
+Havuçlu kek|Tatlı|en:Carrot cake
+Mermer kek|Tatlı|en:Marble cake
+Elmalı turta|Tatlı|en:Apple pie
+Muffin|Tatlı|en:Muffin
+Ekler|Tatlı|en:Éclair
+Rulo pasta|Tatlı|en:Swiss roll
+Kurabiye|Tatlı|Kurabiye
+Acıbadem kurabiyesi|Tatlı|Acıbadem kurabiyesi
+Kalburabastı|Tatlı|Kalburabastı
+Tulumba tatlısı|Tatlı|Tulumba tatlısı
+Kadayıf|Tatlı|Kadayıf
+Muhallebi|Tatlı|Muhallebi
+Tavukgöğsü|Tatlı|Tavukgöğsü
+Kabak tatlısı|Tatlı|Kabak tatlısı
+Ayva tatlısı|Tatlı|Ayva tatlısı
+Aşure|Tatlı|Aşure
+İmambayıldı|Zeytinyağlı|İmambayıldı
+Biber dolması|Zeytinyağlı|Biber dolması
+Cacık|Meze|Cacık
+Piyaz|Salata|Piyaz
+Çoban salatası|Salata|Çoban salatası
+Makarna salatası|Salata|en:Pasta salad
+Babagannuş|Meze|Babagannuş
+Muhammara|Meze|Muhammara
+İçli köfte|Meze|İçli köfte
+Midye dolma|Meze|Midye dolma
+Krep|Tatlı|en:Crêpe
+Kruvasan|Hamur işi|en:Croissant
+Türk çayı|İçecek|Türk çayı
+Türk kahvesi|İçecek|Türk kahvesi
+Limonata|İçecek|en:Lemonade
+Gavurdağı salatası|Salata|Gavurdağı salatası
+Humus|Meze|en:Hummus
+Gözleme|Hamur işi|Gözleme

@@ -139,7 +139,7 @@
   function setPhoto(box, item, catId = cat.id) {
     const img = $("img", box);
     const url = photoUrl(catId, item);
-    const poster = !!CAT_BY_ID[catId]?.poster;
+    const poster = !!CAT_BY_ID[catId]?.poster && !url; // fotoğrafı olmayan dizi/film: yazılı kart
     box.classList.toggle("is-poster", poster);
     box.style.setProperty("--h", hue(item.id));
     $(".initials", box).textContent = poster ? item.name : initials(item.name);
@@ -183,7 +183,7 @@
         </div>`;
       const cover = c.items.find((it) => it.id === c.cover) || c.items[0];
       setPhoto($(".photo", btn), cover, c.id);
-      if (c.poster) {
+      if (c.poster && !photoUrl(c.id, cover)) {
         $(".photo", btn).classList.replace("is-poster", "is-icon");
         $(".initials", btn).textContent = c.icon || "🎬";
       }

@@ -1,0 +1,138 @@
+id: super-kahramanlar
+title: Süper Güçler & Kahramanlar
+noun: süper karakter
+question: Hangisinin gücünü isterdin?
+intro: Süper kahramanlar, kötüler ve olağanüstü güçleri olan karakterler. Her eşleşmede birini ele, en sevdiğin süper karakter kalana kadar devam et.
+cover: superman
+poster: true
+icon: 🦸
+lang: en
+---
+Süperman|Uçma, çelik vücut · Henry Cavill|Henry Cavill
+Batman|Zekâ ve teknoloji · Christian Bale|Christian Bale
+Örümcek-Adam|Örümcek hissi, ağ atma · Tom Holland|Tom Holland
+Iron Man|Teknolojik zırh · Robert Downey Jr.|Robert Downey Jr.
+Hulk|Sınırsız güç · Mark Ruffalo|Mark Ruffalo
+Thor|Şimşek ve çekiç · Chris Hemsworth|Chris Hemsworth
+Kaptan Amerika|Süper asker · Chris Evans|Chris Evans (actor)
+Wonder Woman|Amazon savaşçısı · Gal Gadot|Gal Gadot
+Flash|Süper hız · Grant Gustin|Grant Gustin
+Wolverine|Pençeler, kendini iyileştirme · Hugh Jackman|Hugh Jackman
+Joker|Kaos ve delilik · Joaquin Phoenix|Joaquin Phoenix
+Goku|Kamehameha, Süper Saiyan · cosplay|Goku|Japan Expo 2016 - Goku cosplay (28001497560).jpg
+Thanos|Sonsuzluk Eldiveni · Josh Brolin|Josh Brolin
+Harry Potter|Büyücülük · Daniel Radcliffe|Daniel Radcliffe
+Black Panther|Vibranyum zırh · Chadwick Boseman|Chadwick Boseman
+Doctor Strange|Büyü ve zaman taşı · Benedict Cumberbatch|Benedict Cumberbatch
+Deadpool|Ölümsüzlük · Ryan Reynolds|Ryan Reynolds
+Naruto|Ninja, Rasengan · cosplay|Naruto Uzumaki|Cosplay of Naruto Uzumaki at Florida Supercon 2013 (9361352636).jpg
+Black Widow|Casus ve dövüşçü · Scarlett Johansson|Scarlett Johansson
+Aquaman|Denizlere hükmetme · Jason Momoa|Jason Momoa
+Loki|Yanılsama ve şekil değiştirme · Tom Hiddleston|Tom Hiddleston
+Eleven|Telekinezi · Millie Bobby Brown|Millie Bobby Brown
+Scarlet Witch|Kaos büyüsü · Elizabeth Olsen|Elizabeth Olsen
+Elsa|Buz ve kar gücü · cosplay|Elsa (Frozen)|Frozen cosplay, Elsa walking in the city.jpg
+Neo|Matrix'i bükme · Keanu Reeves|Keanu Reeves
+Magneto|Manyetizma · Ian McKellen|Ian McKellen
+Profesör X|Telepati · Patrick Stewart|Patrick Stewart
+Venom|Simbiyot · Tom Hardy|Tom Hardy
+Luke Skywalker|Güç (Force) · Mark Hamill|Mark Hamill
+Darth Vader|Karanlık taraf · Hayden Christensen|Hayden Christensen
+Voldemort|Karanlık büyü · Ralph Fiennes|Ralph Fiennes
+Ant-Man|Küçülme ve büyüme · Paul Rudd|Paul Rudd
+Harley Quinn|Akrobasi ve delilik · Margot Robbie|Margot Robbie
+Captain Marvel|Kozmik enerji · Brie Larson|Brie Larson
+Storm|Hava kontrolü · Halle Berry|Halle Berry
+Monkey D. Luffy|Lastik vücut · Iñaki Godoy|Iñaki Godoy
+Hawkeye|Kusursuz nişancı · Jeremy Renner|Jeremy Renner
+Catwoman|Kedi çevikliği · Anne Hathaway|Anne Hathaway
+Groot|Ağaç vücut · Vin Diesel|Vin Diesel
+Star-Lord|Galaksi kahramanı · Chris Pratt|Chris Pratt
+Mystique|Şekil değiştirme · Jennifer Lawrence|Jennifer Lawrence
+Jean Grey|Telekinezi, Phoenix · Sophie Turner|Sophie Turner
+Green Lantern|Güç yüzüğü · cosplay|Green Lantern|Green Lantern Deadpool Cosplay Fan Expo Canada 2012.jpg
+Vision|Sentetik zihin · Paul Bettany|Paul Bettany
+Saitama|Tek yumruk · cosplay|Saitama (One-Punch Man)|Cosplay of Saitama at Cosplay Mega Gathering 2022.jpg
+Shazam|Sihirli kelime · Zachary Levi|Zachary Levi
+Lex Luthor|Dahi kötü · Jesse Eisenberg|Jesse Eisenberg
+Ghost Rider|Cehennem ateşi · Nicolas Cage|Nicolas Cage
+Doctor Octopus|Mekanik kollar · Alfred Molina|Alfred Molina
+Green Goblin|Planör ve bombalar · Willem Dafoe|Willem Dafoe
+The Mask|Çizgi film gücü · Jim Carrey|Jim Carrey
+Hancock|Uçma ve güç · Will Smith|Will Smith
+Gamora|Suikastçı · Zoe Saldaña|Zoe Saldaña
+Rocket|Silah dehası · Bradley Cooper|Bradley Cooper
+Nick Fury|Casus şefi · Samuel L. Jackson|Samuel L. Jackson
+Bane|Güç serumu · cosplay|Bane (DC Comics)|Wondercon 2016 - Bane Cosplay (25476143024).jpg
+Daredevil|Süper duyular · Charlie Cox|Charlie Cox
+Punisher|Kusursuz nişan · Jon Bernthal|Jon Bernthal
+Blade|Vampir avcısı · Wesley Snipes|Wesley Snipes
+Hellboy|Taş el · Ron Perlman|Ron Perlman
+Silver Surfer|Kozmik güç · cosplay|Silver Surfer|The Silver Surfer (4836179419).jpg
+Ultron|Yapay zekâ · James Spader|James Spader
+Hela|Ölüm tanrıçası · Cate Blanchett|Cate Blanchett
+Killmonger|Savaşçı · Michael B. Jordan|Michael B. Jordan
+Mysterio|Yanılsama · Jake Gyllenhaal|Jake Gyllenhaal
+Electro|Elektrik · Jamie Foxx|Jamie Foxx
+Winter Soldier|Metal kol · Sebastian Stan|Sebastian Stan
+Falcon|Kanatlı zırh · Anthony Mackie|Anthony Mackie
+Supergirl|Uçma, çelik vücut · Melissa Benoist|Melissa Benoist
+Mr. Incredible|Süper güç · cosplay|Mr. Incredible|2014 Dragon Con Cosplay - Mr Incredible (15123668502).jpg
+Elastigirl|Esneme · cosplay|Elastigirl|Supanova 2022 Cosplay The Incredibles Elastigirl 2.jpg
+Quicksilver|Süper hız · Evan Peters|Evan Peters
+Rogue|Güç emme · Anna Paquin|Anna Paquin
+Gambit|Kinetik kartlar · Taylor Kitsch|Taylor Kitsch
+Nightcrawler|Işınlanma · Alan Cumming|Alan Cumming
+Beast|Hayvansı güç · Nicholas Hoult|Nicholas Hoult
+Iceman|Buz · Shawn Ashmore|Shawn Ashmore
+Cyclops|Göz ışını · James Marsden|James Marsden
+Doctor Doom|Büyü ve zırh · cosplay|Doctor Doom|Cosplay of Doctor Doom at Florida Supercon 2013 (9359723545).jpg
+Invisible Woman|Görünmezlik · Jessica Alba|Jessica Alba
+Mister Fantastic|Esneme · Ioan Gruffudd|Ioan Gruffudd
+The Thing|Taş vücut · Michael Chiklis|Michael Chiklis
+Human Torch|Ateş ve uçma · cosplay|Human Torch|Dragon Con 2013 - Human Torch (9694709273).jpg
+Black Adam|Antik güç · Dwayne Johnson|Dwayne Johnson
+General Zod|Kryptonlu güç · Michael Shannon|Michael Shannon
+Poison Ivy|Bitki kontrolü · Uma Thurman|Uma Thurman
+Mr. Freeze|Buz silahı · Arnold Schwarzenegger|Arnold Schwarzenegger
+Penguen|Suç lordu · Colin Farrell|Colin Farrell
+Riddler|Bilmeceler · Paul Dano|Paul Dano
+Two-Face|İkili kişilik · Aaron Eckhart|Aaron Eckhart
+Scarecrow|Korku gazı · Cillian Murphy|Cillian Murphy
+Edward Cullen|Vampir · Robert Pattinson|Robert Pattinson
+Jacob Black|Kurt adam · Taylor Lautner|Taylor Lautner
+Aang|Element bükme · cosplay|Aang|Wizard World Anaheim 2011 - Aang, the Last Airbender (5674469771).jpg
+Kingpin|Suç imparatoru · Vincent D'Onofrio|Vincent D'Onofrio
+Elektra|Ninja · Jennifer Garner|Jennifer Garner
+Wasp|Küçülme ve uçma · Evangeline Lilly|Evangeline Lilly
+War Machine|Silahlı zırh · Don Cheadle|Don Cheadle
+Valkyrie|Asgardlı savaşçı · Tessa Thompson|Tessa Thompson
+Okoye|Dora Milaje savaşçısı · Danai Gurira|Danai Gurira
+Shang-Chi|On Halka · Simu Liu|Simu Liu
+Moon Knight|Ay tanrısının gücü · Oscar Isaac|Oscar Isaac
+She-Hulk|Dev güç · Tatiana Maslany|Tatiana Maslany
+Nebula|Siborg suikastçı · Karen Gillan|Karen Gillan
+Drax|Yok edici · Dave Bautista|Dave Bautista
+Mantis|Empati · Pom Klementieff|Pom Klementieff
+Yoda|Güç ustası · cosplay|Yoda|SWCE - Costume Pageant Little Yoda (811295026).jpg
+Martian Manhunter|Telepati ve şekil değiştirme · cosplay|Martian Manhunter|Dragon Con 2013 - Martian Manhunter (9661398421).jpg
+Nightwing|Akrobasi · cosplay|Nightwing|Cosplay of Nightwing at Florida Supercon 2013 (9358537945).jpg
+Homelander|Uçma, lazer göz · Antony Starr|Antony Starr
+Starlight|Işık enerjisi · Erin Moriarty|Erin Moriarty
+Peacemaker|Barış savaşçısı · John Cena|John Cena
+Hit-Girl|Dövüş · Chloë Grace Moretz|Chloë Grace Moretz
+Dr. Manhattan|Atom gücü · Billy Crudup|Billy Crudup
+Spawn|Cehennem zırhı · Michael Jai White|Michael Jai White
+RoboCop|Siborg polis · Peter Weller|Peter Weller
+Claire Bennet|Ölümsüzlük · Hayden Panettiere|Hayden Panettiere
+Sylar|Güç çalma · Zachary Quinto|Zachary Quinto
+Sabrina|Cadılık · Melissa Joan Hart|Melissa Joan Hart
+Green Arrow|Okçu · Stephen Amell|Stephen Amell
+Captain Cold|Dondurucu silah · Wentworth Miller|Wentworth Miller
+Reverse-Flash|Süper hız · Tom Cavanagh|Tom Cavanagh
+Atom|Küçülme · Brandon Routh|Brandon Routh
+Batwoman|Dövüş · Ruby Rose|Ruby Rose
+Black Canary|Ses çığlığı · Jurnee Smollett|Jurnee Smollett
+Blue Beetle|Uzaylı zırh · Xolo Maridueña|Xolo Maridueña
+Starfire|Yıldız enerjisi · Anna Diop|Anna Diop
+Beast Boy|Hayvana dönüşme · Ryan Potter|Ryan Potter

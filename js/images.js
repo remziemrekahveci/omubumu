@@ -31,6 +31,12 @@ window.IMAGES = {
    "author": "Tacirci",
    "license": "CC BY 3.0"
   },
+  "muslum-gurses": {
+   "src": "img/sanatcilar/muslum-gurses.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Muslum_Gurses.jpg",
+   "author": "Jwslubbock",
+   "license": "CC BY-SA 3.0"
+  },
   "zeki-muren": {
    "src": "img/sanatcilar/zeki-muren.jpg",
    "page": "https://commons.wikimedia.org/wiki/File:Zeki_M%C3%BCren_cropped.jpg",
@@ -13075,6 +13081,3474 @@ window.IMAGES = {
    "src": "img/turk-futbolcular/fatih-tekke.jpg",
    "page": "https://commons.wikimedia.org/wiki/File:FTekke.JPG",
    "author": "Mikhail Slain",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ "turk-dizi-film": {
+  "ask-i-memnu": {
+   "src": "img/turk-dizi-film/ask-i-memnu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kivanc-viki,.jpg",
+   "author": "Mavi jeans",
+   "license": "CC BY-SA 4.0"
+  },
+  "g-o-r-a": {
+   "src": "img/turk-dizi-film/g-o-r-a.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Cem_Y%C4%B1lmaz_2019_03.png",
+   "author": "Magazin Burada",
+   "license": "CC BY 3.0"
+  },
+  "muhtesem-yuzyil": {
+   "src": "img/turk-dizi-film/muhtesem-yuzyil.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Halit_Ergen%C3%A7.jpg",
+   "author": "Halit_Ergenç_024.jpg: http://picasaweb.google.com/yakarspor derivative work: Mat",
+   "license": "CC BY-SA 3.0"
+  },
+  "hababam-sinifi": {
+   "src": "img/turk-dizi-film/hababam-sinifi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:AdileNasit.jpg",
+   "author": "Grizlyy",
+   "license": "CC BY-SA 4.0"
+  },
+  "ezel": {
+   "src": "img/turk-dizi-film/ezel.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kenan_%C4%B0mirzal%C4%B1o%C4%9Flu.jpg",
+   "author": "This photo is available from Serkan Yakın and https://www.sekoloji.com/detay/. T",
+   "license": "CC BY 3.0"
+  },
+  "eskiya": {
+   "src": "img/turk-dizi-film/eskiya.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C5%9Eener_%C5%9Een.jpg",
+   "author": "Serkan Yakın",
+   "license": "CC BY-SA 3.0"
+  },
+  "kurtlar-vadisi": {
+   "src": "img/turk-dizi-film/kurtlar-vadisi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:G%C3%BCrkan_Uygun_portresi.jpg",
+   "author": "Eseleichhornchen",
+   "license": "CC BY-SA 4.0"
+  },
+  "babam-ve-oglum": {
+   "src": "img/turk-dizi-film/babam-ve-oglum.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C5%9Eerif_Sezer_(cropped).jpg",
+   "author": "Yıldız Yazıcıoğlu (VOA)",
+   "license": "Public domain"
+  },
+  "cukur": {
+   "src": "img/turk-dizi-film/cukur.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aras_Bulut_%C4%B0ynemli.jpg",
+   "author": "7. Koğuştaki Mucize",
+   "license": "CC BY 3.0"
+  },
+  "vizontele": {
+   "src": "img/turk-dizi-film/vizontele.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Y%C4%B1lmaz_Erdo%C4%9Fan.jpg",
+   "author": "25 Film",
+   "license": "CC BY 3.0"
+  },
+  "behzat-c": {
+   "src": "img/turk-dizi-film/behzat-c.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Erdal_Be%C5%9Fik%C3%A7io%C4%9Flu_a%C3%A7%C4%B1klama_yaparken_(cropped)_1.jpg",
+   "author": "VOA",
+   "license": "Public domain"
+  },
+  "recep-ivedik": {
+   "src": "img/turk-dizi-film/recep-ivedik.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sahantogangokbakar_(3x4).jpg",
+   "author": "Neverxisted",
+   "license": "CC BY-SA 4.0"
+  },
+  "leyla-ile-mecnun": {
+   "src": "img/turk-dizi-film/leyla-ile-mecnun.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Aliatay.png",
+   "author": "Semicelik",
+   "license": "CC BY-SA 3.0"
+  },
+  "yedinci-kogustaki-mucize": {
+   "src": "img/turk-dizi-film/yedinci-kogustaki-mucize.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aras_Bulut_%C4%B0ynemli.jpg",
+   "author": "7. Koğuştaki Mucize",
+   "license": "CC BY 3.0"
+  },
+  "yali-capkini": {
+   "src": "img/turk-dizi-film/yali-capkini.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Afra_Sara%C3%A7o%C4%9Flu_in_2019.png",
+   "author": "Magazin Burada",
+   "license": "CC BY 3.0"
+  },
+  "arif-v-216": {
+   "src": "img/turk-dizi-film/arif-v-216.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Cem_Y%C4%B1lmaz_2019_03.png",
+   "author": "Magazin Burada",
+   "license": "CC BY 3.0"
+  },
+  "kara-sevda": {
+   "src": "img/turk-dizi-film/kara-sevda.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Burak_%C3%96z%C3%A7ivit_2023.jpg",
+   "author": "Wikilife77",
+   "license": "CC0"
+  },
+  "organize-isler": {
+   "src": "img/turk-dizi-film/organize-isler.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Y%C4%B1lmaz_Erdo%C4%9Fan.jpg",
+   "author": "25 Film",
+   "license": "CC BY 3.0"
+  },
+  "fatmagul-un-sucu-ne": {
+   "src": "img/turk-dizi-film/fatmagul-un-sucu-ne.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Beren_Saat_2024_02_(cropped).png",
+   "author": "Magazin Burada",
+   "license": "CC BY 3.0"
+  },
+  "ayla": {
+   "src": "img/turk-dizi-film/ayla.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C4%B0smail_Hac%C4%B1o%C4%9Flu.jpg",
+   "author": "AT Yapım",
+   "license": "CC BY 3.0"
+  },
+  "avrupa-yakasi": {
+   "src": "img/turk-dizi-film/avrupa-yakasi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:G%C3%BClse_Birsel_2017.jpg",
+   "author": "BSRF",
+   "license": "CC BY-SA 4.0"
+  },
+  "muslum": {
+   "src": "img/turk-dizi-film/muslum.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ErkanCan.jpg",
+   "author": "Serkan Yakın",
+   "license": "CC BY-SA 3.0"
+  },
+  "yaprak-dokumu": {
+   "src": "img/turk-dizi-film/yaprak-dokumu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Halil_Erg%C3%BCn_cropped_19.12.2023.jpg",
+   "author": "YaprakDökümüLeyla",
+   "license": "CC BY-SA 4.0"
+  },
+  "yahsi-bati": {
+   "src": "img/turk-dizi-film/yahsi-bati.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Cem_Y%C4%B1lmaz_2019_03.png",
+   "author": "Magazin Burada",
+   "license": "CC BY 3.0"
+  },
+  "bir-zamanlar-cukurova": {
+   "src": "img/turk-dizi-film/bir-zamanlar-cukurova.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Hilal_Alt%C4%B1nbilek_m2020_02.png",
+   "author": "Magazin Burada",
+   "license": "CC BY 3.0"
+  },
+  "kurtlar-vadisi-irak": {
+   "src": "img/turk-dizi-film/kurtlar-vadisi-irak.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Billy_Zane_Photo_Op_GalaxyCon_Raleigh_2025_(cropped).jpg",
+   "author": "Bilinmiyor",
+   "license": "CC BY 4.0"
+  },
+  "dirilis-ertugrul": {
+   "src": "img/turk-dizi-film/dirilis-ertugrul.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Engin_Altan_D%C3%BCzyatan_%C4%B0zmir_01_(cropped).jpg",
+   "author": "Lubunya",
+   "license": "CC BY-SA 3.0"
+  },
+  "selvi-boylum-al-yazmalim": {
+   "src": "img/turk-dizi-film/selvi-boylum-al-yazmalim.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Turkan_Soray_1310395.jpg",
+   "author": "Nevit Dilmen (talk)",
+   "license": "CC BY-SA 3.0"
+  },
+  "kurulus-osman": {
+   "src": "img/turk-dizi-film/kurulus-osman.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Burak_%C3%96z%C3%A7ivit_2023.jpg",
+   "author": "Wikilife77",
+   "license": "CC0"
+  },
+  "tosun-pasa": {
+   "src": "img/turk-dizi-film/tosun-pasa.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C5%9Eener_%C5%9Een.jpg",
+   "author": "Serkan Yakın",
+   "license": "CC BY-SA 3.0"
+  },
+  "sen-cal-kapimi": {
+   "src": "img/turk-dizi-film/sen-cal-kapimi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hande_Er%C3%A7el.jpg",
+   "author": "Magazin Burada",
+   "license": "CC BY 3.0"
+  },
+  "sut-kardesler": {
+   "src": "img/turk-dizi-film/sut-kardesler.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Halit_Ak%C3%A7atepe.jpg",
+   "author": "Serkan Yakın",
+   "license": "CC BY-SA 3.0"
+  },
+  "erkenci-kus": {
+   "src": "img/turk-dizi-film/erkenci-kus.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Can_Yaman_Margherita_di_Savoia_2023-04-27_(1).jpg",
+   "author": "Istituto Comprensivo Statale \"Giovanni XXIII - Pascoli\", Margherita di Savoia",
+   "license": "CC BY 3.0 it"
+  },
+  "neseli-gunler": {
+   "src": "img/turk-dizi-film/neseli-gunler.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:AdileNasit.jpg",
+   "author": "Grizlyy",
+   "license": "CC BY-SA 4.0"
+  },
+  "kiralik-ask": {
+   "src": "img/turk-dizi-film/kiralik-ask.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:El%C3%A7in_Sangu_2017_October_(6).jpg",
+   "author": "Sakhalinio",
+   "license": "CC BY-SA 4.0"
+  },
+  "kibar-feyzo": {
+   "src": "img/turk-dizi-film/kibar-feyzo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C5%9Eener_%C5%9Een.jpg",
+   "author": "Serkan Yakın",
+   "license": "CC BY-SA 3.0"
+  },
+  "medcezir": {
+   "src": "img/turk-dizi-film/medcezir.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Serenay_Sar%C4%B1kaya_2019.png",
+   "author": "Magazin Burada",
+   "license": "CC BY 3.0"
+  },
+  "hokkabaz": {
+   "src": "img/turk-dizi-film/hokkabaz.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Cem_Y%C4%B1lmaz_2019_03.png",
+   "author": "Magazin Burada",
+   "license": "CC BY 3.0"
+  },
+  "kuzey-guney": {
+   "src": "img/turk-dizi-film/kuzey-guney.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kivanc-viki,.jpg",
+   "author": "Mavi jeans",
+   "license": "CC BY-SA 4.0"
+  },
+  "dugun-dernek": {
+   "src": "img/turk-dizi-film/dugun-dernek.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ahmet_Kural_(cropped).jpg",
+   "author": "Sabri76",
+   "license": "CC0"
+  },
+  "gumus": {
+   "src": "img/turk-dizi-film/gumus.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Song%C3%BCl_%C3%96den.jpg",
+   "author": "daly3d abd",
+   "license": "CC BY 2.0"
+  },
+  "eyyvah-eyvah": {
+   "src": "img/turk-dizi-film/eyyvah-eyvah.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ata_Demirer_01.jpg",
+   "author": "Lycentiex",
+   "license": "Public domain"
+  },
+  "icerde": {
+   "src": "img/turk-dizi-film/icerde.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cagatay_ulusoy.jpg",
+   "author": "LospollosRomania",
+   "license": "CC BY-SA 2.0"
+  },
+  "kis-uykusu": {
+   "src": "img/turk-dizi-film/kis-uykusu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Haluk_Bilginer2022.jpg",
+   "author": "Serkan Yakın",
+   "license": "CC BY-SA 3.0"
+  },
+  "yargi": {
+   "src": "img/turk-dizi-film/yargi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P%C4%B1nar_Deniz_2019_04.jpg",
+   "author": "Magazin Burada",
+   "license": "CC BY 3.0"
+  },
+  "olumlu-dunya": {
+   "src": "img/turk-dizi-film/olumlu-dunya.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ezgi_Mola_(cropped).jpg",
+   "author": "Gulcanhacilar",
+   "license": "CC BY-SA 4.0"
+  },
+  "poyraz-karayel": {
+   "src": "img/turk-dizi-film/poyraz-karayel.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C4%B0lker_Kaleli.jpg",
+   "author": "Serkan Yakın",
+   "license": "CC BY-SA 3.0"
+  },
+  "ask-tesadufleri-sever": {
+   "src": "img/turk-dizi-film/ask-tesadufleri-sever.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mehmet_G%C3%BCns%C3%BCr.jpg",
+   "author": "LAU TV",
+   "license": "CC BY 3.0"
+  },
+  "hercai": {
+   "src": "img/turk-dizi-film/hercai.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ebru_%C5%9Eahin_20251127.jpg",
+   "author": "Zafer",
+   "license": "CC BY 4.0"
+  },
+  "fetih-1453": {
+   "src": "img/turk-dizi-film/fetih-1453.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cengiz_Coskun_2016_Royal_Hotel_%C4%B0neg%C3%B6l.jpg",
+   "author": "OmerFarukDemir",
+   "license": "CC BY-SA 4.0"
+  },
+  "kadin": {
+   "src": "img/turk-dizi-film/kadin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C3%96zge-%C3%96zpirin%C3%A7ci_2016.jpg",
+   "author": "BanaBak",
+   "license": "CC BY 3.0"
+  },
+  "kelebegin-ruyasi": {
+   "src": "img/turk-dizi-film/kelebegin-ruyasi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kivanc-viki,.jpg",
+   "author": "Mavi jeans",
+   "license": "CC BY-SA 4.0"
+  },
+  "kizilcik-serbeti": {
+   "src": "img/turk-dizi-film/kizilcik-serbeti.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bar%C4%B1%C5%9F_K%C4%B1l%C4%B1%C3%A7.jpg",
+   "author": "Serkan Yakın",
+   "license": "CC BY-SA 3.0"
+  },
+  "bir-zamanlar-anadolu-da": {
+   "src": "img/turk-dizi-film/bir-zamanlar-anadolu-da.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Y%C4%B1lmaz_Erdo%C4%9Fan.jpg",
+   "author": "25 Film",
+   "license": "CC BY 3.0"
+  },
+  "masumlar-apartmani": {
+   "src": "img/turk-dizi-film/masumlar-apartmani.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ezgi_Mola_(cropped).jpg",
+   "author": "Gulcanhacilar",
+   "license": "CC BY-SA 4.0"
+  },
+  "ahlat-agaci": {
+   "src": "img/turk-dizi-film/ahlat-agaci.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Murat_Cemcir.jpg",
+   "author": "Sabri76",
+   "license": "CC BY-SA 3.0"
+  },
+  "asmali-konak": {
+   "src": "img/turk-dizi-film/asmali-konak.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nurg%C3%BCl_Ye%C5%9Fil%C3%A7ay.jpg",
+   "author": "Tims Prodüksiyon Film",
+   "license": "CC BY 4.0"
+  },
+  "kocan-kadar-konus": {
+   "src": "img/turk-dizi-film/kocan-kadar-konus.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ezgi_Mola_(cropped).jpg",
+   "author": "Gulcanhacilar",
+   "license": "CC BY-SA 4.0"
+  },
+  "sahsiyet": {
+   "src": "img/turk-dizi-film/sahsiyet.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Haluk_Bilginer2022.jpg",
+   "author": "Serkan Yakın",
+   "license": "CC BY-SA 3.0"
+  },
+  "aile-arasinda": {
+   "src": "img/turk-dizi-film/aile-arasinda.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:DEMET_AKBA%C4%9E_(6850020242)_(cropped).jpg",
+   "author": "Küçükçekmece",
+   "license": "CC BY-SA 2.0"
+  },
+  "kardes-payi": {
+   "src": "img/turk-dizi-film/kardes-payi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emre_Karayel_2024.jpg",
+   "author": "This photo is available from Serkan Yakın and https://www.sekoloji.com/detay/. T",
+   "license": "CC BY 3.0"
+  },
+  "dedemin-insanlari": {
+   "src": "img/turk-dizi-film/dedemin-insanlari.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yi%C4%9Fit_%C3%96z%C5%9Fener,_2025.jpg",
+   "author": "Pragdon",
+   "license": "CC0"
+  },
+  "seksenler": {
+   "src": "img/turk-dizi-film/seksenler.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rasim_%C3%96ztekin,_2021.jpg",
+   "author": "KAMUVIDEO",
+   "license": "CC BY-SA 4.0"
+  },
+  "av-mevsimi": {
+   "src": "img/turk-dizi-film/av-mevsimi.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Cem_Y%C4%B1lmaz_2019_03.png",
+   "author": "Magazin Burada",
+   "license": "CC BY 3.0"
+  },
+  "bizimkiler": {
+   "src": "img/turk-dizi-film/bizimkiler.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Erdal_%C3%96zya%C4%9Fc%C4%B1lar.jpg",
+   "author": "Serkan Yakın",
+   "license": "CC BY-SA 3.0"
+  },
+  "calikusu": {
+   "src": "img/turk-dizi-film/calikusu.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Fahriye_Evcen_2017.png",
+   "author": "Georges Hobeika",
+   "license": "CC BY 3.0"
+  },
+  "cocuklar-duymasin": {
+   "src": "img/turk-dizi-film/cocuklar-duymasin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tamer_Karada%C4%9Fl%C4%B1.jpg",
+   "author": "Serkan Yakın",
+   "license": "CC BY-SA 3.0"
+  },
+  "calgi-cengi": {
+   "src": "img/turk-dizi-film/calgi-cengi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ahmet_Kural_(cropped).jpg",
+   "author": "Sabri76",
+   "license": "CC0"
+  },
+  "susuz-yaz": {
+   "src": "img/turk-dizi-film/susuz-yaz.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:H%C3%BClya_Ko%C3%A7yi%C4%9Fit_1964.jpg",
+   "author": "Broers, F.N. / Anefo",
+   "license": "CC BY-SA 3.0 nl"
+  },
+  "mucize": {
+   "src": "img/turk-dizi-film/mucize.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Talat_Bulut.jpg",
+   "author": "Serkan Yakın",
+   "license": "CC BY-SA 3.0"
+  },
+  "sihirli-annem": {
+   "src": "img/turk-dizi-film/sihirli-annem.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:H%C3%BCmeyra.jpg",
+   "author": "Magazin Burada",
+   "license": "CC BY 4.0"
+  },
+  "gonul-yarasi": {
+   "src": "img/turk-dizi-film/gonul-yarasi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C5%9Eener_%C5%9Een.jpg",
+   "author": "Serkan Yakın",
+   "license": "CC BY-SA 3.0"
+  },
+  "kiraz-mevsimi": {
+   "src": "img/turk-dizi-film/kiraz-mevsimi.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Serkan_%C3%87ayo%C4%9Flu_2019.png",
+   "author": "Magazin Burada",
+   "license": "CC BY 3.0"
+  },
+  "uzak": {
+   "src": "img/turk-dizi-film/uzak.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nazan_Kesal.jpg",
+   "author": "Serkan Yakın",
+   "license": "CC BY-SA 3.0"
+  },
+  "asi": {
+   "src": "img/turk-dizi-film/asi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Murat_Y%C4%B1ld%C4%B1r%C4%B1m_(actor).jpg",
+   "author": "Sabri76",
+   "license": "CC0"
+  },
+  "yol": {
+   "src": "img/turk-dizi-film/yol.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tar%C4%B1k_Akan.jpg",
+   "author": "Ozgur Poyrazoglu",
+   "license": "CC BY-SA 2.0"
+  },
+  "binbir-gece": {
+   "src": "img/turk-dizi-film/binbir-gece.webp",
+   "page": "https://commons.wikimedia.org/wiki/File:94mq389luGnWLjcMIzWeJsLPGto.webp",
+   "author": "Cankee123123123",
+   "license": "CC0"
+  },
+  "suru": {
+   "src": "img/turk-dizi-film/suru.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tar%C4%B1k_Akan.jpg",
+   "author": "Ozgur Poyrazoglu",
+   "license": "CC BY-SA 2.0"
+  },
+  "adini-feriha-koydum": {
+   "src": "img/turk-dizi-film/adini-feriha-koydum.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hazal_Kaya.jpg",
+   "author": "Serkan Yakın",
+   "license": "CC BY-SA 3.0"
+  },
+  "cicek-abbas": {
+   "src": "img/turk-dizi-film/cicek-abbas.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C4%B0lyas_Salman,_2026_04.jpg",
+   "author": "Koray",
+   "license": "CC BY-SA 4.0"
+  },
+  "oyle-bir-gecer-zaman-ki": {
+   "src": "img/turk-dizi-film/oyle-bir-gecer-zaman-ki.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Erkan_Petekkaya_Letafet_Elekberova_Turkiye_(cropped).jpg",
+   "author": "Lətafət Ələkbərova",
+   "license": "CC BY-SA 4.0"
+  },
+  "bizim-aile": {
+   "src": "img/turk-dizi-film/bizim-aile.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:AdileNasit.jpg",
+   "author": "Grizlyy",
+   "license": "CC BY-SA 4.0"
+  },
+  "karadayi": {
+   "src": "img/turk-dizi-film/karadayi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kenan_%C4%B0mirzal%C4%B1o%C4%9Flu.jpg",
+   "author": "This photo is available from Serkan Yakın and https://www.sekoloji.com/detay/. T",
+   "license": "CC BY 3.0"
+  },
+  "hababam-sinifi-sinifta-kaldi": {
+   "src": "img/turk-dizi-film/hababam-sinifi-sinifta-kaldi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tar%C4%B1k_Akan.jpg",
+   "author": "Ozgur Poyrazoglu",
+   "license": "CC BY-SA 2.0"
+  },
+  "ramo": {
+   "src": "img/turk-dizi-film/ramo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Murat_Y%C4%B1ld%C4%B1r%C4%B1m_(actor).jpg",
+   "author": "Sabri76",
+   "license": "CC0"
+  },
+  "kahpe-bizans": {
+   "src": "img/turk-dizi-film/kahpe-bizans.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cengiz_K%C3%BC%C3%A7%C3%BCkayvaz.jpg",
+   "author": "Serkan Yakın",
+   "license": "CC BY-SA 3.0"
+  },
+  "soz": {
+   "src": "img/turk-dizi-film/soz.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tolga_Sar%C4%B1ta%C5%9F_PP.jpg",
+   "author": "Dodo1989",
+   "license": "CC BY-SA 4.0"
+  },
+  "seref-meselesi": {
+   "src": "img/turk-dizi-film/seref-meselesi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Festival_de_M%C3%A1laga_2024_-_Kerem_B%C3%BCrsin_(cropped).jpg",
+   "author": "Pedro J Pacheco",
+   "license": "CC BY-SA 4.0"
+  },
+  "ufak-tefek-cinayetler": {
+   "src": "img/turk-dizi-film/ufak-tefek-cinayetler.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:T%C3%BClin_%C3%96zen_1518309.jpg",
+   "author": "Gérald Garitan",
+   "license": "CC BY-SA 4.0"
+  },
+  "afili-ask": {
+   "src": "img/turk-dizi-film/afili-ask.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Burcu_%C3%96zberk.jpg",
+   "author": "Nadoworks Media",
+   "license": "CC BY 3.0"
+  },
+  "kardesim-benim": {
+   "src": "img/turk-dizi-film/kardesim-benim.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Murat_Boz_Ekim_2011_(1)_-_Cropped.jpg",
+   "author": "Hakki Topcu",
+   "license": "CC BY 2.0"
+  },
+  "bizim-hikaye": {
+   "src": "img/turk-dizi-film/bizim-hikaye.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hazal_Kaya.jpg",
+   "author": "Serkan Yakın",
+   "license": "CC BY-SA 3.0"
+  },
+  "ihlamurlar-altinda": {
+   "src": "img/turk-dizi-film/ihlamurlar-altinda.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tuba_B%C3%BCy%C3%BCk%C3%BCst%C3%BCn.jpg",
+   "author": "http://www.yaseminozbudun.com",
+   "license": "GFDL"
+  },
+  "hatirla-sevgili": {
+   "src": "img/turk-dizi-film/hatirla-sevgili.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Beren_Saat_2024_02_(cropped).png",
+   "author": "Magazin Burada",
+   "license": "CC BY 3.0"
+  },
+  "deli-yurek": {
+   "src": "img/turk-dizi-film/deli-yurek.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kenan_%C4%B0mirzal%C4%B1o%C4%9Flu.jpg",
+   "author": "This photo is available from Serkan Yakın and https://www.sekoloji.com/detay/. T",
+   "license": "CC BY 3.0"
+  },
+  "dogdugun-ev-kaderindir": {
+   "src": "img/turk-dizi-film/dogdugun-ev-kaderindir.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Demet_%C3%96zdemir_on_Tolgshow.jpg",
+   "author": "Tolga Çevik",
+   "license": "CC BY 3.0"
+  },
+  "tatli-hayat": {
+   "src": "img/turk-dizi-film/tatli-hayat.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gamze_ozcelik.jpg",
+   "author": "HakanIST",
+   "license": "CC BY-SA 4.0"
+  },
+  "cennet-mahallesi": {
+   "src": "img/turk-dizi-film/cennet-mahallesi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C3%96zkan_U%C4%9Fur_(Arif_V_216_%C4%B0zmir_galas%C4%B1).jpg",
+   "author": "BSRF",
+   "license": "CC BY-SA 4.0"
+  },
+  "vatanim-sensin": {
+   "src": "img/turk-dizi-film/vatanim-sensin.webp",
+   "page": "https://commons.wikimedia.org/wiki/File:94mq389luGnWLjcMIzWeJsLPGto.webp",
+   "author": "Cankee123123123",
+   "license": "CC0"
+  },
+  "ask-laftan-anlamaz": {
+   "src": "img/turk-dizi-film/ask-laftan-anlamaz.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hande_Er%C3%A7el.jpg",
+   "author": "Magazin Burada",
+   "license": "CC BY 3.0"
+  },
+  "dolunay": {
+   "src": "img/turk-dizi-film/dolunay.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Can_Yaman_Margherita_di_Savoia_2023-04-27_(1).jpg",
+   "author": "Istituto Comprensivo Statale \"Giovanni XXIII - Pascoli\", Margherita di Savoia",
+   "license": "CC BY 3.0 it"
+  },
+  "kuzgun": {
+   "src": "img/turk-dizi-film/kuzgun.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Burcu_Biricik_2017.jpg",
+   "author": "Magazin Burada",
+   "license": "CC BY 3.0"
+  },
+  "eskiya-dunyaya-hukumdar-olmaz": {
+   "src": "img/turk-dizi-film/eskiya-dunyaya-hukumdar-olmaz.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Oktay_Kaynarca_2019_01.png",
+   "author": "Elif Aysel Nazim",
+   "license": "CC BY 3.0"
+  },
+  "aldatmak": {
+   "src": "img/turk-dizi-film/aldatmak.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ercan_Kesal_1310231.JPG",
+   "author": "Nevit Dilmen (talk)",
+   "license": "CC BY-SA 3.0"
+  },
+  "teskilat": {
+   "src": "img/turk-dizi-film/teskilat.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Deniz_Baysal_3_-_7._Ko%C4%9Fu%C5%9Ftaki_Mucize.jpg",
+   "author": "7. Koğuştaki Mucize",
+   "license": "CC BY 3.0"
+  },
+  "muhtesem-yuzyil-kosem": {
+   "src": "img/turk-dizi-film/muhtesem-yuzyil-kosem.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Beren_Saat_2024_02_(cropped).png",
+   "author": "Magazin Burada",
+   "license": "CC BY 3.0"
+  },
+  "camdaki-kiz": {
+   "src": "img/turk-dizi-film/camdaki-kiz.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Burcu_Biricik_2017.jpg",
+   "author": "Magazin Burada",
+   "license": "CC BY 3.0"
+  },
+  "anne": {
+   "src": "img/turk-dizi-film/anne.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cansu_Dere-smiling.jpg",
+   "author": "Ali Vatansever",
+   "license": "CC BY-SA 3.0"
+  },
+  "sadakatsiz": {
+   "src": "img/turk-dizi-film/sadakatsiz.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cansu_Dere-smiling.jpg",
+   "author": "Ali Vatansever",
+   "license": "CC BY-SA 3.0"
+  },
+  "fi": {
+   "src": "img/turk-dizi-film/fi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Birkan_Sokullu_(cropped).jpg",
+   "author": "Kingbjelica",
+   "license": "CC BY-SA 4.0"
+  },
+  "yalan-dunya": {
+   "src": "img/turk-dizi-film/yalan-dunya.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:G%C3%BClse_Birsel_2017.jpg",
+   "author": "BSRF",
+   "license": "CC BY-SA 4.0"
+  },
+  "atiye": {
+   "src": "img/turk-dizi-film/atiye.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Beren_Saat_2024_02_(cropped).png",
+   "author": "Magazin Burada",
+   "license": "CC BY 3.0"
+  },
+  "hakan-muhafiz": {
+   "src": "img/turk-dizi-film/hakan-muhafiz.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cagatay_ulusoy.jpg",
+   "author": "LospollosRomania",
+   "license": "CC BY-SA 2.0"
+  },
+  "kulup": {
+   "src": "img/turk-dizi-film/kulup.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Salih_Bademci_20170907.jpg",
+   "author": "Sakhalinio",
+   "license": "CC BY-SA 4.0"
+  },
+  "kizim": {
+   "src": "img/turk-dizi-film/kizim.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Beren_G%C3%B6ky%C4%B1ld%C4%B1z.jpg",
+   "author": "67kl",
+   "license": "CC BY-SA 4.0"
+  },
+  "mucize-doktor": {
+   "src": "img/turk-dizi-film/mucize-doktor.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Reha_%C3%96zcan.jpg",
+   "author": "Serkan Yakın",
+   "license": "CC BY-SA 3.0"
+  },
+  "siyah-beyaz-ask": {
+   "src": "img/turk-dizi-film/siyah-beyaz-ask.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Birce_Akalay,_February_2020_(cropped).jpg",
+   "author": "Vedat Arık",
+   "license": "CC BY-SA 4.0"
+  },
+  "sahmaran": {
+   "src": "img/turk-dizi-film/sahmaran.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Serenay_Sar%C4%B1kaya_2019.png",
+   "author": "Magazin Burada",
+   "license": "CC BY 3.0"
+  },
+  "sultan": {
+   "src": "img/turk-dizi-film/sultan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Turkan_Soray_1310395.jpg",
+   "author": "Nevit Dilmen (talk)",
+   "license": "CC BY-SA 3.0"
+  },
+  "yesilcam": {
+   "src": "img/turk-dizi-film/yesilcam.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Cem_Y%C4%B1lmaz_2019_03.png",
+   "author": "Magazin Burada",
+   "license": "CC BY 3.0"
+  },
+  "bay-yanlis": {
+   "src": "img/turk-dizi-film/bay-yanlis.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Can_Yaman_Margherita_di_Savoia_2023-04-27_(1).jpg",
+   "author": "Istituto Comprensivo Statale \"Giovanni XXIII - Pascoli\", Margherita di Savoia",
+   "license": "CC BY 3.0 it"
+  },
+  "esref-ruya": {
+   "src": "img/turk-dizi-film/esref-ruya.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cagatay_ulusoy.jpg",
+   "author": "LospollosRomania",
+   "license": "CC BY-SA 2.0"
+  },
+  "aile": {
+   "src": "img/turk-dizi-film/aile.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kivanc-viki,.jpg",
+   "author": "Mavi jeans",
+   "license": "CC BY-SA 4.0"
+  },
+  "ersan-kuneri": {
+   "src": "img/turk-dizi-film/ersan-kuneri.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Cem_Y%C4%B1lmaz_2019_03.png",
+   "author": "Magazin Burada",
+   "license": "CC BY 3.0"
+  },
+  "issiz-adam": {
+   "src": "img/turk-dizi-film/issiz-adam.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cemal_H%C3%BCnal.jpg",
+   "author": "Serkan Yakın",
+   "license": "CC BY-SA 3.0"
+  },
+  "kirmizi-oda": {
+   "src": "img/turk-dizi-film/kirmizi-oda.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Binnur_Kaya_on_Tolgshow.jpg",
+   "author": "Tolga Çevik",
+   "license": "CC BY 3.0"
+  },
+  "cagri": {
+   "src": "img/turk-dizi-film/cagri.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Anthony_Quinn_around_the_1960s.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain"
+  },
+  "masum": {
+   "src": "img/turk-dizi-film/masum.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Haluk_Bilginer2022.jpg",
+   "author": "Serkan Yakın",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ "yabanci-dizi-film": {
+  "breaking-bad": {
+   "src": "img/yabanci-dizi-film/breaking-bad.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BryanCranston-byPhilipRomano_(cropped).jpg",
+   "author": "PhilipRomano",
+   "license": "CC BY-SA 4.0"
+  },
+  "titanik": {
+   "src": "img/yabanci-dizi-film/titanik.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:LeoPTABFI191125-28_(cropped).jpg",
+   "author": "Raph_PH",
+   "license": "CC BY 4.0"
+  },
+  "game-of-thrones": {
+   "src": "img/yabanci-dizi-film/game-of-thrones.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emilia_Clarke_at_the_2023_Harper%27s_Bazaar_Women_of_the_Year_Awards.jpg",
+   "author": "Vengerb3rg",
+   "license": "CC0"
+  },
+  "baba": {
+   "src": "img/yabanci-dizi-film/baba.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Marlon_Brando_publicity_for_One-Eyed_Jacks.png",
+   "author": "None visible/Paramount Pictures",
+   "license": "Public domain"
+  },
+  "la-casa-de-papel": {
+   "src": "img/yabanci-dizi-film/la-casa-de-papel.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C3%9Arsula_Corber%C3%B3-65339.jpg",
+   "author": "Harald Krichel",
+   "license": "CC BY-SA 4.0"
+  },
+  "esaretin-bedeli": {
+   "src": "img/yabanci-dizi-film/esaretin-bedeli.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Morgan_Freeman_at_The_Pentagon_on_2_August_2023_-_230802-D-PM193-3363_(cropped).jpg",
+   "author": "U.S. Secretary of Defense",
+   "license": "Public domain"
+  },
+  "prison-break": {
+   "src": "img/yabanci-dizi-film/prison-break.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wentworth_Miller_by_Gage_Skidmore.jpg",
+   "author": "Gage Skidmore",
+   "license": "CC BY-SA 3.0"
+  },
+  "yuzuklerin-efendisi": {
+   "src": "img/yabanci-dizi-film/yuzuklerin-efendisi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Elijah_Wood_(55223197178)_(cropped).jpg",
+   "author": "Miguel Discart &amp; Kiri Karma",
+   "license": "CC BY-SA 4.0"
+  },
+  "friends": {
+   "src": "img/yabanci-dizi-film/friends.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:JenniferAnistonHWoFFeb2012.jpg",
+   "author": "Angela George",
+   "license": "CC BY-SA 3.0"
+  },
+  "harry-potter": {
+   "src": "img/yabanci-dizi-film/harry-potter.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:DanielRadcliffe-byPhilipRomano.jpg",
+   "author": "PhilipRomano",
+   "license": "CC BY-SA 4.0"
+  },
+  "peaky-blinders": {
+   "src": "img/yabanci-dizi-film/peaky-blinders.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cillian_Murphy_at_the_London_premier_of_Steve_in_September_2025_(cropped).jpg",
+   "author": "Netflix",
+   "license": "CC BY-SA 4.0"
+  },
+  "forrest-gump": {
+   "src": "img/yabanci-dizi-film/forrest-gump.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:TomHanksPrincEdw031223_(11_of_41)_(cropped).jpg",
+   "author": "Raph_PH",
+   "license": "CC BY 2.0"
+  },
+  "stranger-things": {
+   "src": "img/yabanci-dizi-film/stranger-things.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Millie_Bobby_Brown_2025_(1).png",
+   "author": "TheWrap",
+   "license": "CC BY 3.0"
+  },
+  "matrix": {
+   "src": "img/yabanci-dizi-film/matrix.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Laurence_Fishburne_at_53rd_Saturn_Awards_2026.jpg",
+   "author": "Kevin Paul",
+   "license": "CC BY 4.0"
+  },
+  "squid-game": {
+   "src": "img/yabanci-dizi-film/squid-game.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:240305_Lee_Jung-jae_(cropped).jpg",
+   "author": "K-POPIT 케이팝잇",
+   "license": "CC BY 3.0"
+  },
+  "kara-sovalye": {
+   "src": "img/yabanci-dizi-film/kara-sovalye.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Heath_Ledger_(2).jpg",
+   "author": "Howie",
+   "license": "CC BY-SA 2.0"
+  },
+  "the-walking-dead": {
+   "src": "img/yabanci-dizi-film/the-walking-dead.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andrew_Lincoln_(42749683025)_(cropped).jpg",
+   "author": "Gage Skidmore from Peoria, AZ, United States of America",
+   "license": "CC BY-SA 2.0"
+  },
+  "baslangic": {
+   "src": "img/yabanci-dizi-film/baslangic.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joseph_Gordon_Levitt_Sundance_Film_Festival_2026_(cropped).jpg",
+   "author": "Colleen Sturtevant",
+   "license": "CC BY 4.0"
+  },
+  "dark": {
+   "src": "img/yabanci-dizi-film/dark.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Louis_Hofmann_at_79th_Locarno_Film_Festival_2026_Red_Carpet-14_(cropped).jpg",
+   "author": "LucaFazPhoto",
+   "license": "CC BY-SA 4.0"
+  },
+  "yildizlararasi": {
+   "src": "img/yabanci-dizi-film/yildizlararasi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Matthew_McConaughey_at_the_2025_Toronto_Film_Festival_(Cropped).jpg",
+   "author": "Gabriel Hutchinson",
+   "license": "CC BY-SA 4.0"
+  },
+  "wednesday": {
+   "src": "img/yabanci-dizi-film/wednesday.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jenna_Ortega-63799_(cropped).jpg",
+   "author": "Harald Krichel",
+   "license": "CC BY-SA 4.0"
+  },
+  "avatar": {
+   "src": "img/yabanci-dizi-film/avatar.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zoe_Salda%C3%B1a_at_the_2024_Toronto_International_Film_Festival_(cropped).jpg",
+   "author": "Kevin Payravi",
+   "license": "CC BY-SA 4.0"
+  },
+  "sherlock": {
+   "src": "img/yabanci-dizi-film/sherlock.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Benedict_Cumberbatch-67555.jpg",
+   "author": "Harald Krichel",
+   "license": "CC BY-SA 4.0"
+  },
+  "joker": {
+   "src": "img/yabanci-dizi-film/joker.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joaquin_Phoenix-64908_(cropped).jpg",
+   "author": "Harald Krichel",
+   "license": "CC BY-SA 4.0"
+  },
+  "how-i-met-your-mother": {
+   "src": "img/yabanci-dizi-film/how-i-met-your-mother.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:NeilPatrickHarris-byPhilipRomano2.jpg",
+   "author": "PhilipRomano",
+   "license": "CC BY-SA 4.0"
+  },
+  "yenilmezler-oyunun-sonu": {
+   "src": "img/yabanci-dizi-film/yenilmezler-oyunun-sonu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:RobertDowneyJr-byPhilipRomano7_(cropped).jpg",
+   "author": "PhilipRomano",
+   "license": "CC BY-SA 4.0"
+  },
+  "the-big-bang-theory": {
+   "src": "img/yabanci-dizi-film/the-big-bang-theory.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:JimParsons-byPhilipRomano.jpg",
+   "author": "PhilipRomanoPhoto",
+   "license": "CC BY 4.0"
+  },
+  "dovus-kulubu": {
+   "src": "img/yabanci-dizi-film/dovus-kulubu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Brad_Pitt-69858.jpg",
+   "author": "Harald Krichel",
+   "license": "CC BY-SA 4.0"
+  },
+  "the-witcher": {
+   "src": "img/yabanci-dizi-film/the-witcher.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Henry_Cavill_(48417913146)_(cropped).jpg",
+   "author": "Gage Skidmore from Peoria, AZ, United States of America",
+   "license": "CC BY-SA 2.0"
+  },
+  "gladyator": {
+   "src": "img/yabanci-dizi-film/gladyator.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Russell_Crowe_Venice_2026.jpg",
+   "author": "Colleen Sturtevant",
+   "license": "CC BY-SA 4.0"
+  },
+  "vikings": {
+   "src": "img/yabanci-dizi-film/vikings.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Travis_Fimmel_by_Gage_Skidmore.jpg",
+   "author": "Gage Skidmore",
+   "license": "CC BY-SA 3.0"
+  },
+  "karayip-korsanlari": {
+   "src": "img/yabanci-dizi-film/karayip-korsanlari.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Johnny_Depp_2020.jpg",
+   "author": "Harald Krichel",
+   "license": "CC BY-SA 3.0"
+  },
+  "the-office": {
+   "src": "img/yabanci-dizi-film/the-office.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Steve_Carell_-_The_40-Year-Old-Virgin.jpg",
+   "author": "Kevin Paul",
+   "license": "CC BY 4.0"
+  },
+  "hizli-ve-ofkeli": {
+   "src": "img/yabanci-dizi-film/hizli-ve-ofkeli.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vin_Diesel_by_Gage_Skidmore_2.jpg",
+   "author": "Gage Skidmore",
+   "license": "CC BY-SA 3.0"
+  },
+  "lost": {
+   "src": "img/yabanci-dizi-film/lost.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Evangeline_Lilly_(53390939662).jpg",
+   "author": "Super Festivals from Ft. Lauderdale, USA",
+   "license": "CC BY 2.0"
+  },
+  "aslan-kral": {
+   "src": "img/yabanci-dizi-film/aslan-kral.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:James_Earl_Jones_Baltimore.jpg",
+   "author": "Kingkongphoto &amp; www.celebrity-photos.com from Laurel",
+   "license": "CC BY-SA 2.0"
+  },
+  "dexter": {
+   "src": "img/yabanci-dizi-film/dexter.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Michael_C._Hall_2011.jpg",
+   "author": "Keith McDuffee",
+   "license": "CC BY 2.0"
+  },
+  "ucuz-roman": {
+   "src": "img/yabanci-dizi-film/ucuz-roman.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:John_Travolta_in_2024_(cropped).jpg",
+   "author": "RON RAFFETY",
+   "license": "CC BY-SA 2.0"
+  },
+  "the-boys": {
+   "src": "img/yabanci-dizi-film/the-boys.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Karl_Urban_by_Gage_Skidmore_3.jpg",
+   "author": "Gage Skidmore",
+   "license": "CC BY-SA 3.0"
+  },
+  "yesil-yol": {
+   "src": "img/yabanci-dizi-film/yesil-yol.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:MClarkeDuncan021109-R106_(50094589037).jpg",
+   "author": "Movieguide®",
+   "license": "CC BY-SA 2.0"
+  },
+  "house-of-the-dragon": {
+   "src": "img/yabanci-dizi-film/house-of-the-dragon.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Matt_Smith_at_BAFTAs_2026_04.jpg",
+   "author": "JaceMerlyn",
+   "license": "CC BY-SA 4.0"
+  },
+  "kuzularin-sessizligi": {
+   "src": "img/yabanci-dizi-film/kuzularin-sessizligi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jodie_Foster_Taxi_Driver_Tribeca_Festival_2026-20_(cropped).jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0"
+  },
+  "the-last-of-us": {
+   "src": "img/yabanci-dizi-film/the-last-of-us.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pedro_Pascal_at_the_2026_New_York_Film_Festival-042.jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0"
+  },
+  "jurassic-park": {
+   "src": "img/yabanci-dizi-film/jurassic-park.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jeff_Goldblum_by_Gage_Skidmore_3.jpg",
+   "author": "Gage Skidmore",
+   "license": "CC BY-SA 3.0"
+  },
+  "better-call-saul": {
+   "src": "img/yabanci-dizi-film/better-call-saul.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bob_Odenkirk_at_53rd_Saturn_Awards_2026-02.jpg",
+   "author": "Kevin Paul",
+   "license": "CC BY 4.0"
+  },
+  "terminator-2": {
+   "src": "img/yabanci-dizi-film/terminator-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Arnold_Schwarzenegger_-_Austrian_World_Summit_2026_BHO-2906.jpg",
+   "author": "Bernhard Holub",
+   "license": "CC BY-SA 4.0"
+  },
+  "narcos": {
+   "src": "img/yabanci-dizi-film/narcos.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wagner_Moura-6546_(3x4).jpg",
+   "author": "Harald Krichel",
+   "license": "CC BY-SA 4.0"
+  },
+  "yildiz-savaslari": {
+   "src": "img/yabanci-dizi-film/yildiz-savaslari.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Harrison_Ford_-_Televerse_2025-03.jpg",
+   "author": "Kevin Paul",
+   "license": "CC BY 4.0"
+  },
+  "black-mirror": {
+   "src": "img/yabanci-dizi-film/black-mirror.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Charlie_Brooker.png",
+   "author": "MTV UK",
+   "license": "CC BY 3.0"
+  },
+  "gelecege-donus": {
+   "src": "img/yabanci-dizi-film/gelecege-donus.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Michael_J_Fox_2020.jpg",
+   "author": "Chuck Kennedy (Pete for America)",
+   "license": "Public domain"
+  },
+  "dr-house": {
+   "src": "img/yabanci-dizi-film/dr-house.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hugh_Laurie,_from_a_bit_of_Fry_%26_Laurie,_http---en.wikipedia.org-wiki-Hugh_laurie_(9450843901)_(cropped).jpg",
+   "author": "Jeroen Komen from Utrecht, Netherlands",
+   "license": "CC BY-SA 2.0"
+  },
+  "cesur-yurek": {
+   "src": "img/yabanci-dizi-film/cesur-yurek.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mel_Gibson_Cannes_2016_2.jpg",
+   "author": "Georges Biard",
+   "license": "CC BY-SA 3.0"
+  },
+  "chernobyl": {
+   "src": "img/yabanci-dizi-film/chernobyl.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jared_Harris_A_House_of_Dynamite-08_(cropped).jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0"
+  },
+  "er-ryan-i-kurtarmak": {
+   "src": "img/yabanci-dizi-film/er-ryan-i-kurtarmak.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:MattDamon-byPhilipRomano2.jpg",
+   "author": "PhilipRomano",
+   "license": "CC BY-SA 4.0"
+  },
+  "the-crown": {
+   "src": "img/yabanci-dizi-film/the-crown.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Claire_Foy_at_83rd_Venice_International_Film_Festival-3_(cropped).jpg",
+   "author": "LucaFazPhoto",
+   "license": "CC BY-SA 4.0"
+  },
+  "schindler-in-listesi": {
+   "src": "img/yabanci-dizi-film/schindler-in-listesi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Liam_Neeson_Deauville_2012_2.jpg",
+   "author": "Georges Biard",
+   "license": "CC BY-SA 3.0"
+  },
+  "lupin": {
+   "src": "img/yabanci-dizi-film/lupin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Omar_Sy_(2020).jpg",
+   "author": "Harald Krichel",
+   "license": "CC BY-SA 3.0"
+  },
+  "shrek": {
+   "src": "img/yabanci-dizi-film/shrek.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:MikeMyers-byPhilipRomano.jpg",
+   "author": "PhilipRomano",
+   "license": "CC BY-SA 4.0"
+  },
+  "the-simpsons": {
+   "src": "img/yabanci-dizi-film/the-simpsons.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:MattGroening-byPhilipRomano.jpg",
+   "author": "PhilipRomanoPhoto",
+   "license": "CC BY 4.0"
+  },
+  "buz-devri": {
+   "src": "img/yabanci-dizi-film/buz-devri.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ray_Romano_2014.jpg",
+   "author": "SAMHSA",
+   "license": "Public domain"
+  },
+  "rick-and-morty": {
+   "src": "img/yabanci-dizi-film/rick-and-morty.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dan_Harmon_(27931105063)_cropped.jpg",
+   "author": "Gage Skidmore from Peoria, AZ, United States of America",
+   "license": "CC BY-SA 2.0"
+  },
+  "oyuncak-hikayesi": {
+   "src": "img/yabanci-dizi-film/oyuncak-hikayesi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tim_Allen_2012.jpg",
+   "author": "MingleMediaTVNetwork",
+   "license": "CC BY-SA 2.0"
+  },
+  "suits": {
+   "src": "img/yabanci-dizi-film/suits.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gabriel_Macht_3241.jpg",
+   "author": "Genevieve derivative work: CennoxX (talk)",
+   "license": "CC BY 2.0"
+  },
+  "kayip-balik-nemo": {
+   "src": "img/yabanci-dizi-film/kayip-balik-nemo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ellen_DeGeneres_2011.jpg",
+   "author": "Toglenn",
+   "license": "CC BY-SA 4.0"
+  },
+  "lucifer": {
+   "src": "img/yabanci-dizi-film/lucifer.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom_Ellis_-_IGN_Live_2024.jpg",
+   "author": "Kevin Paul",
+   "license": "CC BY 4.0"
+  },
+  "rocky": {
+   "src": "img/yabanci-dizi-film/rocky.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P20251206DT-0472_(3x4_cropped_on_Stallone_with_moderate_headroom).jpg",
+   "author": "The White House",
+   "license": "Public domain"
+  },
+  "grey-s-anatomy": {
+   "src": "img/yabanci-dizi-film/grey-s-anatomy.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ellen_Pompeo_LF.JPG",
+   "author": "lukeford.net",
+   "license": "CC BY-SA 2.5"
+  },
+  "kill-bill": {
+   "src": "img/yabanci-dizi-film/kill-bill.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:UmaThurman-byPhilipRomano.jpg",
+   "author": "PhilipRomanoPhoto",
+   "license": "CC BY 4.0"
+  },
+  "supernatural": {
+   "src": "img/yabanci-dizi-film/supernatural.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jensen_Ackles_at_Creation_Entertainment_in_Orlando_2026-2.jpg",
+   "author": "Mandilea16",
+   "license": "CC BY 4.0"
+  },
+  "john-wick": {
+   "src": "img/yabanci-dizi-film/john-wick.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Keanu_Reeves_at_TIFF_2025_02_(Cropped).jpg",
+   "author": "Gabriel Hutchinson",
+   "license": "CC BY-SA 4.0"
+  },
+  "the-sopranos": {
+   "src": "img/yabanci-dizi-film/the-sopranos.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:James_Gandolfini_@_Toronto_International_Film_Festival_2011.jpg",
+   "author": "gdcgraphics",
+   "license": "CC BY-SA 2.0"
+  },
+  "gorevimiz-tehlike": {
+   "src": "img/yabanci-dizi-film/gorevimiz-tehlike.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom_Cruise_at_53rd_Saturn_Awards_2026-01.jpg",
+   "author": "Kevin Paul",
+   "license": "CC BY 4.0"
+  },
+  "mr-robot": {
+   "src": "img/yabanci-dizi-film/mr-robot.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rami_Malek_at_the_2026_Cannes_Film_Festival-69448.jpg",
+   "author": "Harald Krichel",
+   "license": "CC BY-SA 4.0"
+  },
+  "orumcek-adam": {
+   "src": "img/yabanci-dizi-film/orumcek-adam.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:TomHolland-byPhilipRomano.jpg",
+   "author": "PhilipRomano",
+   "license": "CC BY-SA 4.0"
+  },
+  "westworld": {
+   "src": "img/yabanci-dizi-film/westworld.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Evan_Rachel_Wood_(3x4_cropped).jpg",
+   "author": "Philip Romano",
+   "license": "CC BY-SA 4.0"
+  },
+  "barbie": {
+   "src": "img/yabanci-dizi-film/barbie.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Margot_Robbie_Wuthering_Heights_premiere_(cropped).jpg",
+   "author": "Ondine Goat",
+   "license": "CC0"
+  },
+  "true-detective": {
+   "src": "img/yabanci-dizi-film/true-detective.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Woody_Harrelson_191020-N-NU281-1028_(cropped).jpg",
+   "author": "Mass Communication Specialist 2nd Class Justin R. Pacheco",
+   "license": "Public domain"
+  },
+  "oppenheimer": {
+   "src": "img/yabanci-dizi-film/oppenheimer.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emily_Blunt_at_WWD_Style_Awards_2026-02.jpg",
+   "author": "Kevin Paul",
+   "license": "CC BY 4.0"
+  },
+  "euphoria": {
+   "src": "img/yabanci-dizi-film/euphoria.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zendaya-byPhilipRomano.jpg",
+   "author": "PhilipRomano",
+   "license": "CC BY-SA 4.0"
+  },
+  "dune": {
+   "src": "img/yabanci-dizi-film/dune.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Timoth%C3%A9e_Chalamet-63482_(cropped).jpg",
+   "author": "Harald Krichel",
+   "license": "CC BY-SA 4.0"
+  },
+  "elite": {
+   "src": "img/yabanci-dizi-film/elite.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Danna_Paola_en_Gala_de_los_Latin_Grammy,_37_(cropped).jpg",
+   "author": "Junta de Andalucía",
+   "license": "CC BY-SA 2.0"
+  },
+  "karlar-ulkesi": {
+   "src": "img/yabanci-dizi-film/karlar-ulkesi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:IdinaMenzel-byPhilipRomano.jpg",
+   "author": "PhilipRomanoPhoto",
+   "license": "CC BY-SA 4.0"
+  },
+  "you": {
+   "src": "img/yabanci-dizi-film/you.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Penn_Badgley_TIFF_2012.jpg",
+   "author": "Gordon Correll",
+   "license": "CC BY-SA 2.0"
+  },
+  "kung-fu-panda": {
+   "src": "img/yabanci-dizi-film/kung-fu-panda.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:TenaciousDO2160623_(38_of_62)_Jack_Black.jpg",
+   "author": "Raph_PH",
+   "license": "CC BY 2.0"
+  },
+  "the-mandalorian": {
+   "src": "img/yabanci-dizi-film/the-mandalorian.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jon_Favreau_2016.jpeg",
+   "author": "Eva Rinaldi(Uploader: Musa Raza)",
+   "license": "CC BY-SA 2.0"
+  },
+  "yukari-bak": {
+   "src": "img/yabanci-dizi-film/yukari-bak.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ed_Asner_1977.JPG",
+   "author": "CBS Television",
+   "license": "Public domain"
+  },
+  "arcane": {
+   "src": "img/yabanci-dizi-film/arcane.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hailee_Steinfeld_by_Gage_Skidmore.jpg",
+   "author": "Gage Skidmore",
+   "license": "CC BY-SA 3.0"
+  },
+  "ratatouille": {
+   "src": "img/yabanci-dizi-film/ratatouille.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Brad_Bird_2018.jpg",
+   "author": "Boungawa",
+   "license": "CC BY-SA 4.0"
+  },
+  "bridgerton": {
+   "src": "img/yabanci-dizi-film/bridgerton.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Reg%C3%A9-Jean_Page,_Jura_Watches_Aug_9,_2023.jpg",
+   "author": "Jura Watches",
+   "license": "CC BY 3.0"
+  },
+  "cilgin-hirsiz": {
+   "src": "img/yabanci-dizi-film/cilgin-hirsiz.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pierre_Coffin_2017.jpg",
+   "author": "Boungawa",
+   "license": "CC BY-SA 4.0"
+  },
+  "emily-in-paris": {
+   "src": "img/yabanci-dizi-film/emily-in-paris.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lily_Collins_Emily_in_Paris.jpg",
+   "author": "Colleen Sturtevant",
+   "license": "CC BY-SA 4.0"
+  },
+  "ters-yuz": {
+   "src": "img/yabanci-dizi-film/ters-yuz.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pete_Docter_Cannes_2015.jpg",
+   "author": "Georges Biard",
+   "license": "CC BY-SA 3.0"
+  },
+  "gossip-girl": {
+   "src": "img/yabanci-dizi-film/gossip-girl.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Guests_at_the_2026_Met_Gala_435_(Blake_Lively).jpg",
+   "author": "SWinxy",
+   "license": "CC BY 4.0"
+  },
+  "coco": {
+   "src": "img/yabanci-dizi-film/coco.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lee_Unkrich_cropped_2009.jpg",
+   "author": "nicolas genin from Paris, France",
+   "license": "CC BY-SA 2.0"
+  },
+  "the-vampire-diaries": {
+   "src": "img/yabanci-dizi-film/the-vampire-diaries.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ian_Somerhalder_GalaxyCon_San_Jose_August-30-2026_761.jpg",
+   "author": "John Manard",
+   "license": "CC BY-SA 4.0"
+  },
+  "madagaskar": {
+   "src": "img/yabanci-dizi-film/madagaskar.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ben_Stiller_2026.jpg",
+   "author": "Colleen Sturtevant",
+   "license": "CC BY-SA 4.0"
+  },
+  "13-reasons-why": {
+   "src": "img/yabanci-dizi-film/13-reasons-why.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dylan_Minnette_3_(cropped).jpg",
+   "author": "MTV International",
+   "license": "CC BY 3.0"
+  },
+  "hayat-guzeldir": {
+   "src": "img/yabanci-dizi-film/hayat-guzeldir.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Roberto_Benigni-5274.jpg",
+   "author": "Harald Krichel",
+   "license": "CC BY-SA 3.0"
+  },
+  "two-and-a-half-men": {
+   "src": "img/yabanci-dizi-film/two-and-a-half-men.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Charlie_Sheen_March_2009.JPG",
+   "author": "Angela George at https://www.flickr.com/photos/sharongraphics/",
+   "license": "CC BY-SA 3.0"
+  },
+  "parazit": {
+   "src": "img/yabanci-dizi-film/parazit.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Song_Gangho_2016.jpg",
+   "author": "Ministry of Information and Broadcasting",
+   "license": "GODL-India"
+  },
+  "seinfeld": {
+   "src": "img/yabanci-dizi-film/seinfeld.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jerry_Seinfeld_2023.jpg",
+   "author": "Zafrir Keren - צפריר קרן",
+   "license": "CC BY-SA 3.0"
+  },
+  "ruhlarin-kacisi": {
+   "src": "img/yabanci-dizi-film/ruhlarin-kacisi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:HayaoMiyazakiCCJuly09.jpg",
+   "author": "Natasha Baucas at https://www.flickr.com/photos/sdnatasha/",
+   "license": "CC BY 2.0"
+  },
+  "ozark": {
+   "src": "img/yabanci-dizi-film/ozark.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jason_Bateman.jpg",
+   "author": "Colleen Sturtevant",
+   "license": "CC BY-SA 4.0"
+  },
+  "piyanist": {
+   "src": "img/yabanci-dizi-film/piyanist.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:AdrienBrody-byPhilipRomano.jpg",
+   "author": "PhilipRomanoPhoto",
+   "license": "CC BY-SA 4.0"
+  },
+  "the-queen-s-gambit": {
+   "src": "img/yabanci-dizi-film/the-queen-s-gambit.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Anya_Taylor-Joy_at_the_2025_Toronto_International_Film_Festival._07_(cropped).jpg",
+   "author": "Sara Komatsu",
+   "license": "CC BY-SA 4.0"
+  },
+  "leon": {
+   "src": "img/yabanci-dizi-film/leon.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jean_Reno_Cannes_2016.jpg",
+   "author": "Georges Biard",
+   "license": "CC BY-SA 3.0"
+  },
+  "succession": {
+   "src": "img/yabanci-dizi-film/succession.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Brian_Cox_Edinburgh_2025.jpg",
+   "author": "Amy Martin Photography",
+   "license": "CC BY-SA 4.0"
+  },
+  "truman-show": {
+   "src": "img/yabanci-dizi-film/truman-show.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jim_Carrey_2020_cropped.jpg",
+   "author": "SHOWTIME",
+   "license": "CC BY 3.0"
+  },
+  "shogun": {
+   "src": "img/yabanci-dizi-film/shogun.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hiroyuki_Sanada_20240220.jpg",
+   "author": "Embassy of the United States in Japan",
+   "license": "Public domain"
+  },
+  "zindan-adasi": {
+   "src": "img/yabanci-dizi-film/zindan-adasi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mark_Ruffalo_(36201774756)_(cropped).jpg",
+   "author": "Gage Skidmore from Peoria, AZ, United States of America",
+   "license": "CC BY-SA 2.0"
+  },
+  "desperate-housewives": {
+   "src": "img/yabanci-dizi-film/desperate-housewives.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eva_Longoria-1384.jpg",
+   "author": "Harald Krichel",
+   "license": "CC BY-SA 4.0"
+  },
+  "kostebek": {
+   "src": "img/yabanci-dizi-film/kostebek.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jack_Nicholson_2002.jpg",
+   "author": "Georges Biard",
+   "license": "CC BY-SA 3.0"
+  },
+  "fargo": {
+   "src": "img/yabanci-dizi-film/fargo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Billy_Bob_Thornton_2017_(cropped).jpg",
+   "author": "Emmanuelle CHOUSSY",
+   "license": "CC BY-SA 4.0"
+  },
+  "para-avcisi": {
+   "src": "img/yabanci-dizi-film/para-avcisi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jonah_Hill-4939_(cropped)_(cropped).jpg",
+   "author": "Harald Krichel",
+   "license": "CC BY-SA 4.0"
+  },
+  "mindhunter": {
+   "src": "img/yabanci-dizi-film/mindhunter.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jonathan_Groff_77th_Tony_Awards_2024.jpg",
+   "author": "The Tony Awards",
+   "license": "CC BY 3.0"
+  },
+  "prestij": {
+   "src": "img/yabanci-dizi-film/prestij.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hugh_Jackman_Is_This_Thing_On-68_(cropped).jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0"
+  },
+  "yellowstone": {
+   "src": "img/yabanci-dizi-film/yellowstone.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kevin_Costner_at_81st_Venice_Film_Festival_(cropped).jpg",
+   "author": "Ariela Ortiz-Barrantes",
+   "license": "CC BY-SA 4.0"
+  },
+  "akil-defteri": {
+   "src": "img/yabanci-dizi-film/akil-defteri.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Guy_Pearce_at_the_83rd_Venice_FILM_festival-22-2.jpg",
+   "author": "LucaFazPhoto",
+   "license": "CC BY-SA 4.0"
+  },
+  "ted-lasso": {
+   "src": "img/yabanci-dizi-film/ted-lasso.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jason_Sudeikis_-_How_to_Start.jpg",
+   "author": "Kevin Paul",
+   "license": "CC BY 4.0"
+  },
+  "yedi": {
+   "src": "img/yabanci-dizi-film/yedi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gwyneth_Paltrow_-_Marty_Supreme.jpg",
+   "author": "Kevin Paul",
+   "license": "CC BY 4.0"
+  },
+  "attack-on-titan": {
+   "src": "img/yabanci-dizi-film/attack-on-titan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FIBD2023HajimeIsayama_01.jpg",
+   "author": "Selbymay",
+   "license": "CC BY-SA 4.0"
+  },
+  "olagan-supheliler": {
+   "src": "img/yabanci-dizi-film/olagan-supheliler.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gabriel_Byrne_2010.jpg",
+   "author": "Ian Smith from London, England",
+   "license": "CC BY-SA 2.0"
+  },
+  "one-piece": {
+   "src": "img/yabanci-dizi-film/one-piece.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:I%C3%B1aki_Godoy_OP_01.jpg",
+   "author": "Ferfive",
+   "license": "CC BY-SA 4.0"
+  },
+  "zor-olum": {
+   "src": "img/yabanci-dizi-film/zor-olum.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bruce_Willis_by_Gage_Skidmore_3.jpg",
+   "author": "Gage Skidmore",
+   "license": "CC BY-SA 3.0"
+  },
+  "severance": {
+   "src": "img/yabanci-dizi-film/severance.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Adam_Scott_by_Gage_Skidmore_2.jpg",
+   "author": "Gage Skidmore",
+   "license": "CC BY-SA 3.0"
+  },
+  "yagmur-adam": {
+   "src": "img/yabanci-dizi-film/yagmur-adam.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dustin_Hoffman_at_the_2025_Toronto_International_Film_Festival._02_(cropped).jpg",
+   "author": "Sara Komatsu",
+   "license": "CC BY-SA 4.0"
+  },
+  "the-bear": {
+   "src": "img/yabanci-dizi-film/the-bear.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jeremy_Allen_White_Springsteen-33_(cropped).jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0"
+  },
+  "hobbit": {
+   "src": "img/yabanci-dizi-film/hobbit.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Martin_Freeman-5341.jpg",
+   "author": "Harald Krichel",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ "turk-dizi-karakterleri": {
+  "behlul-haznedar": {
+   "src": "img/turk-dizi-karakterleri/behlul-haznedar.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kivanc-viki,.jpg",
+   "author": "Mavi jeans",
+   "license": "CC BY-SA 4.0"
+  },
+  "bihter-ziyagil": {
+   "src": "img/turk-dizi-karakterleri/bihter-ziyagil.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Beren_Saat_2024_02_(cropped).png",
+   "author": "Magazin Burada",
+   "license": "CC BY 3.0"
+  },
+  "ezel-bayraktar": {
+   "src": "img/turk-dizi-karakterleri/ezel-bayraktar.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kenan_%C4%B0mirzal%C4%B1o%C4%9Flu.jpg",
+   "author": "This photo is available from Serkan Yakın and https://www.sekoloji.com/detay/. T",
+   "license": "CC BY 3.0"
+  },
+  "kanuni-sultan-suleyman": {
+   "src": "img/turk-dizi-karakterleri/kanuni-sultan-suleyman.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Halit_Ergen%C3%A7.jpg",
+   "author": "Halit_Ergenç_024.jpg: http://picasaweb.google.com/yakarspor derivative work: Mat",
+   "license": "CC BY-SA 3.0"
+  },
+  "hurrem-sultan": {
+   "src": "img/turk-dizi-karakterleri/hurrem-sultan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Meryem_Sarah_Uzerli.jpg",
+   "author": "A.stwlt",
+   "license": "CC0"
+  },
+  "behzat-c": {
+   "src": "img/turk-dizi-karakterleri/behzat-c.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Erdal_Be%C5%9Fik%C3%A7io%C4%9Flu_a%C3%A7%C4%B1klama_yaparken_(cropped)_1.jpg",
+   "author": "VOA",
+   "license": "Public domain"
+  },
+  "yamac-kocovali": {
+   "src": "img/turk-dizi-karakterleri/yamac-kocovali.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aras_Bulut_%C4%B0ynemli.jpg",
+   "author": "7. Koğuştaki Mucize",
+   "license": "CC BY 3.0"
+  },
+  "arif-isik": {
+   "src": "img/turk-dizi-karakterleri/arif-isik.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Cem_Y%C4%B1lmaz_2019_03.png",
+   "author": "Magazin Burada",
+   "license": "CC BY 3.0"
+  },
+  "recep-ivedik": {
+   "src": "img/turk-dizi-karakterleri/recep-ivedik.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sahantogangokbakar_(3x4).jpg",
+   "author": "Neverxisted",
+   "license": "CC BY-SA 4.0"
+  },
+  "baran": {
+   "src": "img/turk-dizi-karakterleri/baran.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C5%9Eener_%C5%9Een.jpg",
+   "author": "Serkan Yakın",
+   "license": "CC BY-SA 3.0"
+  },
+  "kemal-soydere": {
+   "src": "img/turk-dizi-karakterleri/kemal-soydere.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Burak_%C3%96z%C3%A7ivit_2023.jpg",
+   "author": "Wikilife77",
+   "license": "CC0"
+  },
+  "ertugrul-bey": {
+   "src": "img/turk-dizi-karakterleri/ertugrul-bey.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Engin_Altan_D%C3%BCzyatan_%C4%B0zmir_01_(cropped).jpg",
+   "author": "Lubunya",
+   "license": "CC BY-SA 3.0"
+  },
+  "mecnun-cinar": {
+   "src": "img/turk-dizi-karakterleri/mecnun-cinar.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Aliatay.png",
+   "author": "Semicelik",
+   "license": "CC BY-SA 3.0"
+  },
+  "memati-bas": {
+   "src": "img/turk-dizi-karakterleri/memati-bas.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:G%C3%BCrkan_Uygun_portresi.jpg",
+   "author": "Eseleichhornchen",
+   "license": "CC BY-SA 4.0"
+  },
+  "burhan-altintop": {
+   "src": "img/turk-dizi-karakterleri/burhan-altintop.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ata_Demirer_01.jpg",
+   "author": "Lycentiex",
+   "license": "Public domain"
+  },
+  "seyran-sanli": {
+   "src": "img/turk-dizi-karakterleri/seyran-sanli.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Afra_Sara%C3%A7o%C4%9Flu_in_2019.png",
+   "author": "Magazin Burada",
+   "license": "CC BY 3.0"
+  },
+  "ferit-korhan": {
+   "src": "img/turk-dizi-karakterleri/ferit-korhan.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Mert_Demir_(2023)_(cropped).png",
+   "author": "DİMES Club",
+   "license": "CC BY 3.0"
+  },
+  "eda-yildiz": {
+   "src": "img/turk-dizi-karakterleri/eda-yildiz.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hande_Er%C3%A7el.jpg",
+   "author": "Magazin Burada",
+   "license": "CC BY 3.0"
+  },
+  "serkan-bolat": {
+   "src": "img/turk-dizi-karakterleri/serkan-bolat.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Festival_de_M%C3%A1laga_2024_-_Kerem_B%C3%BCrsin_(cropped).jpg",
+   "author": "Pedro J Pacheco",
+   "license": "CC BY-SA 4.0"
+  },
+  "can-divit": {
+   "src": "img/turk-dizi-karakterleri/can-divit.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Can_Yaman_Margherita_di_Savoia_2023-04-27_(1).jpg",
+   "author": "Istituto Comprensivo Statale \"Giovanni XXIII - Pascoli\", Margherita di Savoia",
+   "license": "CC BY 3.0 it"
+  },
+  "sanem-aydin": {
+   "src": "img/turk-dizi-karakterleri/sanem-aydin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Demet_%C3%96zdemir_on_Tolgshow.jpg",
+   "author": "Tolga Çevik",
+   "license": "CC BY 3.0"
+  },
+  "yaman-koper": {
+   "src": "img/turk-dizi-karakterleri/yaman-koper.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cagatay_ulusoy.jpg",
+   "author": "LospollosRomania",
+   "license": "CC BY-SA 2.0"
+  },
+  "mira-beylice": {
+   "src": "img/turk-dizi-karakterleri/mira-beylice.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Serenay_Sar%C4%B1kaya_2019.png",
+   "author": "Magazin Burada",
+   "license": "CC BY 3.0"
+  },
+  "defne-topaloglu": {
+   "src": "img/turk-dizi-karakterleri/defne-topaloglu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:El%C3%A7in_Sangu_2017_October_(6).jpg",
+   "author": "Sakhalinio",
+   "license": "CC BY-SA 4.0"
+  },
+  "asim-noyan": {
+   "src": "img/turk-dizi-karakterleri/asim-noyan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Y%C4%B1lmaz_Erdo%C4%9Fan.jpg",
+   "author": "25 Film",
+   "license": "CC BY 3.0"
+  },
+  "superman-samet": {
+   "src": "img/turk-dizi-karakterleri/superman-samet.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tolga_%C3%87evik_2017.jpg",
+   "author": "25 Film",
+   "license": "CC BY 3.0"
+  },
+  "asli": {
+   "src": "img/turk-dizi-karakterleri/asli.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:G%C3%BClse_Birsel_2017.jpg",
+   "author": "BSRF",
+   "license": "CC BY-SA 4.0"
+  },
+  "sacit": {
+   "src": "img/turk-dizi-karakterleri/sacit.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Engin_G%C3%BCnayd%C4%B1n.png",
+   "author": "35milimetre",
+   "license": "CC BY-SA 4.0"
+  },
+  "ismail-abi": {
+   "src": "img/turk-dizi-karakterleri/ismail-abi.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Serkan_keskin.png",
+   "author": "Bir Aşk Var İçimde\" channel on YouTube",
+   "license": "CC BY 3.0"
+  },
+  "erdal-bakkal": {
+   "src": "img/turk-dizi-karakterleri/erdal-bakkal.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cengiz_Bozkurt_bc.jpg",
+   "author": "muvidu | video agency",
+   "license": "CC BY-SA 3.0"
+  },
+  "cengiz-atay": {
+   "src": "img/turk-dizi-karakterleri/cengiz-atay.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bar%C4%B1%C5%9F_Falay.jpg",
+   "author": "Serkan Yakın",
+   "license": "CC BY-SA 3.0"
+  },
+  "eysan": {
+   "src": "img/turk-dizi-karakterleri/eysan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cansu_Dere-smiling.jpg",
+   "author": "Ali Vatansever",
+   "license": "CC BY-SA 3.0"
+  },
+  "firdevs-yoreoglu": {
+   "src": "img/turk-dizi-karakterleri/firdevs-yoreoglu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nebahat_%C3%87ehre.jpg",
+   "author": "Bahar",
+   "license": "CC BY-SA 3.0"
+  },
+  "adnan-ziyagil": {
+   "src": "img/turk-dizi-karakterleri/adnan-ziyagil.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sel%C3%A7uk_Y%C3%B6ntem.jpg",
+   "author": "25 Film",
+   "license": "CC BY 3.0"
+  },
+  "sehzade-mustafa": {
+   "src": "img/turk-dizi-karakterleri/sehzade-mustafa.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mehmet_G%C3%BCns%C3%BCr.jpg",
+   "author": "LAU TV",
+   "license": "CC BY 3.0"
+  },
+  "ceylin-erguvan": {
+   "src": "img/turk-dizi-karakterleri/ceylin-erguvan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P%C4%B1nar_Deniz_2019_04.jpg",
+   "author": "Magazin Burada",
+   "license": "CC BY 3.0"
+  },
+  "feriha-yilmaz": {
+   "src": "img/turk-dizi-karakterleri/feriha-yilmaz.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hazal_Kaya.jpg",
+   "author": "Serkan Yakın",
+   "license": "CC BY-SA 3.0"
+  },
+  "elif-denizer": {
+   "src": "img/turk-dizi-karakterleri/elif-denizer.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tuba_B%C3%BCy%C3%BCk%C3%BCst%C3%BCn.jpg",
+   "author": "http://www.yaseminozbudun.com",
+   "license": "GFDL"
+  },
+  "cihan-gurpinar": {
+   "src": "img/turk-dizi-karakterleri/cihan-gurpinar.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Murat_Y%C4%B1ld%C4%B1r%C4%B1m_(actor).jpg",
+   "author": "Sabri76",
+   "license": "CC0"
+  },
+  "agah-beyoglu": {
+   "src": "img/turk-dizi-karakterleri/agah-beyoglu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Haluk_Bilginer2022.jpg",
+   "author": "Serkan Yakın",
+   "license": "CC BY-SA 3.0"
+  },
+  "feride": {
+   "src": "img/turk-dizi-karakterleri/feride.webp",
+   "page": "https://commons.wikimedia.org/wiki/File:94mq389luGnWLjcMIzWeJsLPGto.webp",
+   "author": "Cankee123123123",
+   "license": "CC0"
+  },
+  "zuleyha": {
+   "src": "img/turk-dizi-karakterleri/zuleyha.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Hilal_Alt%C4%B1nbilek_m2020_02.png",
+   "author": "Magazin Burada",
+   "license": "CC BY 3.0"
+  },
+  "demir-yaman": {
+   "src": "img/turk-dizi-karakterleri/demir-yaman.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Murat_%C3%9Cnalm%C4%B1%C5%9F.jpg",
+   "author": "Serkan Yakın",
+   "license": "CC BY-SA 3.0"
+  },
+  "tarkan": {
+   "src": "img/turk-dizi-karakterleri/tarkan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kartal_Tibet.jpg",
+   "author": "Serkan Yakın",
+   "license": "CC BY-SA 3.0"
+  },
+  "asya": {
+   "src": "img/turk-dizi-karakterleri/asya.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Turkan_Soray_1310395.jpg",
+   "author": "Nevit Dilmen (talk)",
+   "license": "CC BY-SA 3.0"
+  },
+  "haluk": {
+   "src": "img/turk-dizi-karakterleri/haluk.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tamer_Karada%C4%9Fl%C4%B1.jpg",
+   "author": "Serkan Yakın",
+   "license": "CC BY-SA 3.0"
+  },
+  "ali-riza-bey": {
+   "src": "img/turk-dizi-karakterleri/ali-riza-bey.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Halil_Erg%C3%BCn_cropped_19.12.2023.jpg",
+   "author": "YaprakDökümüLeyla",
+   "license": "CC BY-SA 4.0"
+  },
+  "efsun": {
+   "src": "img/turk-dizi-karakterleri/efsun.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ezgi_Mola_(cropped).jpg",
+   "author": "Gulcanhacilar",
+   "license": "CC BY-SA 4.0"
+  },
+  "kuzey-tekinoglu": {
+   "src": "img/turk-dizi-karakterleri/kuzey-tekinoglu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kivanc-viki,.jpg",
+   "author": "Mavi jeans",
+   "license": "CC BY-SA 4.0"
+  },
+  "osman-bey": {
+   "src": "img/turk-dizi-karakterleri/osman-bey.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Burak_%C3%96z%C3%A7ivit_2023.jpg",
+   "author": "Wikilife77",
+   "license": "CC0"
+  },
+  "sehrazat": {
+   "src": "img/turk-dizi-karakterleri/sehrazat.webp",
+   "page": "https://commons.wikimedia.org/wiki/File:94mq389luGnWLjcMIzWeJsLPGto.webp",
+   "author": "Cankee123123123",
+   "license": "CC0"
+  },
+  "damat-ferit": {
+   "src": "img/turk-dizi-karakterleri/damat-ferit.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tar%C4%B1k_Akan.jpg",
+   "author": "Ozgur Poyrazoglu",
+   "license": "CC BY-SA 2.0"
+  },
+  "guduk-necmi": {
+   "src": "img/turk-dizi-karakterleri/guduk-necmi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Halit_Ak%C3%A7atepe.jpg",
+   "author": "Serkan Yakın",
+   "license": "CC BY-SA 3.0"
+  },
+  "calikusu-feride": {
+   "src": "img/turk-dizi-karakterleri/calikusu-feride.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Fahriye_Evcen_2017.png",
+   "author": "Georges Hobeika",
+   "license": "CC BY 3.0"
+  },
+  "ilyas": {
+   "src": "img/turk-dizi-karakterleri/ilyas.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kadir_%C4%B0nan%C4%B1r.jpg",
+   "author": "Sabri76",
+   "license": "CC BY-SA 3.0"
+  },
+  "poyraz-karayel": {
+   "src": "img/turk-dizi-karakterleri/poyraz-karayel.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C4%B0lker_Kaleli.jpg",
+   "author": "Serkan Yakın",
+   "license": "CC BY-SA 3.0"
+  },
+  "turgut-alp": {
+   "src": "img/turk-dizi-karakterleri/turgut-alp.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cengiz_Coskun_2016_Royal_Hotel_%C4%B0neg%C3%B6l.jpg",
+   "author": "OmerFarukDemir",
+   "license": "CC BY-SA 4.0"
+  },
+  "hizir-cakirbeyli": {
+   "src": "img/turk-dizi-karakterleri/hizir-cakirbeyli.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Oktay_Kaynarca_2019_01.png",
+   "author": "Elif Aysel Nazim",
+   "license": "CC BY 3.0"
+  },
+  "yavuz-karasu": {
+   "src": "img/turk-dizi-karakterleri/yavuz-karasu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tolga_Sar%C4%B1ta%C5%9F_PP.jpg",
+   "author": "Dodo1989",
+   "license": "CC BY-SA 4.0"
+  },
+  "ali-kaptan": {
+   "src": "img/turk-dizi-karakterleri/ali-kaptan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Erkan_Petekkaya_Letafet_Elekberova_Turkiye_(cropped).jpg",
+   "author": "Lətafət Ələkbərova",
+   "license": "CC BY-SA 4.0"
+  },
+  "nur": {
+   "src": "img/turk-dizi-karakterleri/nur.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Song%C3%BCl_%C3%96den.jpg",
+   "author": "daly3d abd",
+   "license": "CC BY 2.0"
+  },
+  "bahar-cesmeli": {
+   "src": "img/turk-dizi-karakterleri/bahar-cesmeli.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C3%96zge-%C3%96zpirin%C3%A7ci_2016.jpg",
+   "author": "BanaBak",
+   "license": "CC BY 3.0"
+  },
+  "bahar-hanim": {
+   "src": "img/turk-dizi-karakterleri/bahar-hanim.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nurg%C3%BCl_Ye%C5%9Fil%C3%A7ay.jpg",
+   "author": "Tims Prodüksiyon Film",
+   "license": "CC BY 4.0"
+  },
+  "salih": {
+   "src": "img/turk-dizi-karakterleri/salih.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ahmet_Kural_(cropped).jpg",
+   "author": "Sabri76",
+   "license": "CC0"
+  }
+ },
+ "yabanci-karakterler": {
+  "walter-white": {
+   "src": "img/yabanci-karakterler/walter-white.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BryanCranston-byPhilipRomano_(cropped).jpg",
+   "author": "PhilipRomano",
+   "license": "CC BY-SA 4.0"
+  },
+  "jack-sparrow": {
+   "src": "img/yabanci-karakterler/jack-sparrow.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Johnny_Depp_2020.jpg",
+   "author": "Harald Krichel",
+   "license": "CC BY-SA 3.0"
+  },
+  "joker": {
+   "src": "img/yabanci-karakterler/joker.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Heath_Ledger_(2).jpg",
+   "author": "Howie",
+   "license": "CC BY-SA 2.0"
+  },
+  "tony-stark": {
+   "src": "img/yabanci-karakterler/tony-stark.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:RobertDowneyJr-byPhilipRomano7_(cropped).jpg",
+   "author": "PhilipRomano",
+   "license": "CC BY-SA 4.0"
+  },
+  "harry-potter": {
+   "src": "img/yabanci-karakterler/harry-potter.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:DanielRadcliffe-byPhilipRomano.jpg",
+   "author": "PhilipRomano",
+   "license": "CC BY-SA 4.0"
+  },
+  "jon-snow": {
+   "src": "img/yabanci-karakterler/jon-snow.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kit_harrington_by_sachyn_mital_(cropped_2).jpg",
+   "author": "Sachyn",
+   "license": "CC BY-SA 3.0"
+  },
+  "thomas-shelby": {
+   "src": "img/yabanci-karakterler/thomas-shelby.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cillian_Murphy_at_the_London_premier_of_Steve_in_September_2025_(cropped).jpg",
+   "author": "Netflix",
+   "license": "CC BY-SA 4.0"
+  },
+  "profesor": {
+   "src": "img/yabanci-karakterler/profesor.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C3%81lvaro_Morte,_2020_(cropped).jpg",
+   "author": "Pedro J Pacheco",
+   "license": "CC BY-SA 4.0"
+  },
+  "daenerys-targaryen": {
+   "src": "img/yabanci-karakterler/daenerys-targaryen.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emilia_Clarke_at_the_2023_Harper%27s_Bazaar_Women_of_the_Year_Awards.jpg",
+   "author": "Vengerb3rg",
+   "license": "CC0"
+  },
+  "sherlock-holmes": {
+   "src": "img/yabanci-karakterler/sherlock-holmes.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Benedict_Cumberbatch-67555.jpg",
+   "author": "Harald Krichel",
+   "license": "CC BY-SA 4.0"
+  },
+  "michael-scofield": {
+   "src": "img/yabanci-karakterler/michael-scofield.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wentworth_Miller_by_Gage_Skidmore.jpg",
+   "author": "Gage Skidmore",
+   "license": "CC BY-SA 3.0"
+  },
+  "eleven": {
+   "src": "img/yabanci-karakterler/eleven.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Millie_Bobby_Brown_2025_(1).png",
+   "author": "TheWrap",
+   "license": "CC BY 3.0"
+  },
+  "neo": {
+   "src": "img/yabanci-karakterler/neo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Keanu_Reeves_at_TIFF_2025_02_(Cropped).jpg",
+   "author": "Gabriel Hutchinson",
+   "license": "CC BY-SA 4.0"
+  },
+  "vito-corleone": {
+   "src": "img/yabanci-karakterler/vito-corleone.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Marlon_Brando_publicity_for_One-Eyed_Jacks.png",
+   "author": "None visible/Paramount Pictures",
+   "license": "Public domain"
+  },
+  "forrest-gump": {
+   "src": "img/yabanci-karakterler/forrest-gump.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:TomHanksPrincEdw031223_(11_of_41)_(cropped).jpg",
+   "author": "Raph_PH",
+   "license": "CC BY 2.0"
+  },
+  "jack-dawson": {
+   "src": "img/yabanci-karakterler/jack-dawson.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:LeoPTABFI191125-28_(cropped).jpg",
+   "author": "Raph_PH",
+   "license": "CC BY 4.0"
+  },
+  "hermione-granger": {
+   "src": "img/yabanci-karakterler/hermione-granger.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emma_Watson_2013.jpg",
+   "author": "Georges Biard",
+   "license": "CC BY-SA 3.0"
+  },
+  "tokyo": {
+   "src": "img/yabanci-karakterler/tokyo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C3%9Arsula_Corber%C3%B3-65339.jpg",
+   "author": "Harald Krichel",
+   "license": "CC BY-SA 4.0"
+  },
+  "wednesday-addams": {
+   "src": "img/yabanci-karakterler/wednesday-addams.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jenna_Ortega-63799_(cropped).jpg",
+   "author": "Harald Krichel",
+   "license": "CC BY-SA 4.0"
+  },
+  "jesse-pinkman": {
+   "src": "img/yabanci-karakterler/jesse-pinkman.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aaron_Paul_at_Los_Angeles_Comic_Con_2026-1_(3x4_cropped).jpg",
+   "author": "Kevin Paul",
+   "license": "CC BY 4.0"
+  },
+  "tyrion-lannister": {
+   "src": "img/yabanci-karakterler/tyrion-lannister.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Peter_Dinklage_by_Gage_Skidmore_2.jpg",
+   "author": "Gage Skidmore",
+   "license": "CC BY-SA 3.0"
+  },
+  "thor": {
+   "src": "img/yabanci-karakterler/thor.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chris_Hemsworth_-_Crime_101.jpg",
+   "author": "Kevin Paul",
+   "license": "CC BY 4.0"
+  },
+  "kaptan-amerika": {
+   "src": "img/yabanci-karakterler/kaptan-amerika.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chris_Evans_at_the_2025_Toronto_International_Film_Festival_(cropped).jpg",
+   "author": "Sara Komatsu",
+   "license": "CC BY-SA 4.0"
+  },
+  "orumcek-adam": {
+   "src": "img/yabanci-karakterler/orumcek-adam.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:TomHolland-byPhilipRomano.jpg",
+   "author": "PhilipRomano",
+   "license": "CC BY-SA 4.0"
+  },
+  "gandalf": {
+   "src": "img/yabanci-karakterler/gandalf.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:SDCC13_-_Ian_McKellen.jpg",
+   "author": "Gage Skidmore",
+   "license": "CC BY-SA 2.0"
+  },
+  "frodo-baggins": {
+   "src": "img/yabanci-karakterler/frodo-baggins.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Elijah_Wood_(55223197178)_(cropped).jpg",
+   "author": "Miguel Discart &amp; Kiri Karma",
+   "license": "CC BY-SA 4.0"
+  },
+  "michael-corleone": {
+   "src": "img/yabanci-karakterler/michael-corleone.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Al_Pacino_-_Killing_Castro_-_Q%26A_-_Tribeca_2026_-_by_@JJxFile-23_(cropped).jpg",
+   "author": "Jorge Jaramillo",
+   "license": "CC BY-SA 4.0"
+  },
+  "berlin": {
+   "src": "img/yabanci-karakterler/berlin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:HospitalReal01_(cropped).jpg",
+   "author": "Marcusfernandez",
+   "license": "CC BY-SA 4.0"
+  },
+  "ragnar-lothbrok": {
+   "src": "img/yabanci-karakterler/ragnar-lothbrok.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Travis_Fimmel_by_Gage_Skidmore.jpg",
+   "author": "Gage Skidmore",
+   "license": "CC BY-SA 3.0"
+  },
+  "geralt": {
+   "src": "img/yabanci-karakterler/geralt.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Henry_Cavill_(48417913146)_(cropped).jpg",
+   "author": "Gage Skidmore from Peoria, AZ, United States of America",
+   "license": "CC BY-SA 2.0"
+  },
+  "dr-house": {
+   "src": "img/yabanci-karakterler/dr-house.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hugh_Laurie,_from_a_bit_of_Fry_%26_Laurie,_http---en.wikipedia.org-wiki-Hugh_laurie_(9450843901)_(cropped).jpg",
+   "author": "Jeroen Komen from Utrecht, Netherlands",
+   "license": "CC BY-SA 2.0"
+  },
+  "sheldon-cooper": {
+   "src": "img/yabanci-karakterler/sheldon-cooper.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:JimParsons-byPhilipRomano.jpg",
+   "author": "PhilipRomanoPhoto",
+   "license": "CC BY 4.0"
+  },
+  "barney-stinson": {
+   "src": "img/yabanci-karakterler/barney-stinson.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:NeilPatrickHarris-byPhilipRomano2.jpg",
+   "author": "PhilipRomano",
+   "license": "CC BY-SA 4.0"
+  },
+  "rachel-green": {
+   "src": "img/yabanci-karakterler/rachel-green.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:JenniferAnistonHWoFFeb2012.jpg",
+   "author": "Angela George",
+   "license": "CC BY-SA 3.0"
+  },
+  "joey-tribbiani": {
+   "src": "img/yabanci-karakterler/joey-tribbiani.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Matt_LeBlanc,_Arqiva_British_Academy_Television_Awards,_2013.jpg",
+   "author": "Richard Goldschmidt, www.piqtured.com",
+   "license": "CC BY 2.0"
+  },
+  "chandler-bing": {
+   "src": "img/yabanci-karakterler/chandler-bing.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Matthew_Perry_in_support_of_Awareness_on_Drug_Courts_and_Reduced_Substance_Abuse.jpg",
+   "author": "Valerie Jarrett / @vj44 via X (Twitter)",
+   "license": "Public domain"
+  },
+  "arya-stark": {
+   "src": "img/yabanci-karakterler/arya-stark.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Maisie_Williams_at_DIFF_2026.jpg",
+   "author": "Dublin International Film Festival",
+   "license": "CC BY 3.0"
+  },
+  "rose-dewitt-bukater": {
+   "src": "img/yabanci-karakterler/rose-dewitt-bukater.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:KateWinslet_(cropped).jpg",
+   "author": "Colleen Sturtevant",
+   "license": "CC BY-SA 4.0"
+  },
+  "michael-scott": {
+   "src": "img/yabanci-karakterler/michael-scott.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Steve_Carell_-_The_40-Year-Old-Virgin.jpg",
+   "author": "Kevin Paul",
+   "license": "CC BY 4.0"
+  },
+  "rick-grimes": {
+   "src": "img/yabanci-karakterler/rick-grimes.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andrew_Lincoln_(42749683025)_(cropped).jpg",
+   "author": "Gage Skidmore from Peoria, AZ, United States of America",
+   "license": "CC BY-SA 2.0"
+  },
+  "daryl-dixon": {
+   "src": "img/yabanci-karakterler/daryl-dixon.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Norman_Reedus_at_53rd_Saturn_Awards_2026-02.jpg",
+   "author": "Kevin Paul",
+   "license": "CC BY 4.0"
+  },
+  "negan": {
+   "src": "img/yabanci-karakterler/negan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jeffrey_Dean_Morgan_at_San_Diego_Comic_Con_2026-3.jpg",
+   "author": "Mandilea16",
+   "license": "CC BY 4.0"
+  },
+  "dexter-morgan": {
+   "src": "img/yabanci-karakterler/dexter-morgan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Michael_C._Hall_2011.jpg",
+   "author": "Keith McDuffee",
+   "license": "CC BY 2.0"
+  },
+  "saul-goodman": {
+   "src": "img/yabanci-karakterler/saul-goodman.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bob_Odenkirk_at_53rd_Saturn_Awards_2026-02.jpg",
+   "author": "Kevin Paul",
+   "license": "CC BY 4.0"
+  },
+  "pablo-escobar": {
+   "src": "img/yabanci-karakterler/pablo-escobar.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wagner_Moura-6546_(3x4).jpg",
+   "author": "Harald Krichel",
+   "license": "CC BY-SA 4.0"
+  },
+  "homelander": {
+   "src": "img/yabanci-karakterler/homelander.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Antony_Starr_by_Gage_Skidmore.jpg",
+   "author": "Gage Skidmore",
+   "license": "CC BY-SA 3.0"
+  },
+  "joel-miller": {
+   "src": "img/yabanci-karakterler/joel-miller.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pedro_Pascal_at_the_2026_New_York_Film_Festival-042.jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0"
+  },
+  "james-bond": {
+   "src": "img/yabanci-karakterler/james-bond.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Daniel_Craig_TIFF_2025_Red_Carpet_(cropped).jpg",
+   "author": "Max Surprenant",
+   "license": "CC BY 4.0"
+  },
+  "rocky-balboa": {
+   "src": "img/yabanci-karakterler/rocky-balboa.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P20251206DT-0472_(3x4_cropped_on_Stallone_with_moderate_headroom).jpg",
+   "author": "The White House",
+   "license": "Public domain"
+  },
+  "terminator": {
+   "src": "img/yabanci-karakterler/terminator.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Arnold_Schwarzenegger_-_Austrian_World_Summit_2026_BHO-2906.jpg",
+   "author": "Bernhard Holub",
+   "license": "CC BY-SA 4.0"
+  },
+  "john-mcclane": {
+   "src": "img/yabanci-karakterler/john-mcclane.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bruce_Willis_by_Gage_Skidmore_3.jpg",
+   "author": "Gage Skidmore",
+   "license": "CC BY-SA 3.0"
+  },
+  "indiana-jones": {
+   "src": "img/yabanci-karakterler/indiana-jones.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Harrison_Ford_-_Televerse_2025-03.jpg",
+   "author": "Kevin Paul",
+   "license": "CC BY 4.0"
+  },
+  "maximus": {
+   "src": "img/yabanci-karakterler/maximus.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Russell_Crowe_Venice_2026.jpg",
+   "author": "Colleen Sturtevant",
+   "license": "CC BY-SA 4.0"
+  },
+  "william-wallace": {
+   "src": "img/yabanci-karakterler/william-wallace.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mel_Gibson_Cannes_2016_2.jpg",
+   "author": "Georges Biard",
+   "license": "CC BY-SA 3.0"
+  },
+  "hannibal-lecter": {
+   "src": "img/yabanci-karakterler/hannibal-lecter.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Anthony_Hopkins_Red_Sea_Festival_2025_Portrait_(cropped).jpg",
+   "author": "Omar David Sandoval Sida",
+   "license": "CC BY-SA 4.0"
+  },
+  "ethan-hunt": {
+   "src": "img/yabanci-karakterler/ethan-hunt.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom_Cruise_at_53rd_Saturn_Awards_2026-01.jpg",
+   "author": "Kevin Paul",
+   "license": "CC BY 4.0"
+  },
+  "dominic-toretto": {
+   "src": "img/yabanci-karakterler/dominic-toretto.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vin_Diesel_by_Gage_Skidmore_2.jpg",
+   "author": "Gage Skidmore",
+   "license": "CC BY-SA 3.0"
+  },
+  "lucifer-morningstar": {
+   "src": "img/yabanci-karakterler/lucifer-morningstar.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom_Ellis_-_IGN_Live_2024.jpg",
+   "author": "Kevin Paul",
+   "license": "CC BY 4.0"
+  },
+  "harvey-specter": {
+   "src": "img/yabanci-karakterler/harvey-specter.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gabriel_Macht_3241.jpg",
+   "author": "Genevieve derivative work: CennoxX (talk)",
+   "license": "CC BY 2.0"
+  },
+  "damon-salvatore": {
+   "src": "img/yabanci-karakterler/damon-salvatore.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ian_Somerhalder_GalaxyCon_San_Jose_August-30-2026_761.jpg",
+   "author": "John Manard",
+   "license": "CC BY-SA 4.0"
+  },
+  "tony-soprano": {
+   "src": "img/yabanci-karakterler/tony-soprano.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:James_Gandolfini_@_Toronto_International_Film_Festival_2011.jpg",
+   "author": "gdcgraphics",
+   "license": "CC BY-SA 2.0"
+  },
+  "beth-harmon": {
+   "src": "img/yabanci-karakterler/beth-harmon.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Anya_Taylor-Joy_at_the_2025_Toronto_International_Film_Festival._07_(cropped).jpg",
+   "author": "Sara Komatsu",
+   "license": "CC BY-SA 4.0"
+  },
+  "seong-gi-hun": {
+   "src": "img/yabanci-karakterler/seong-gi-hun.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:240305_Lee_Jung-jae_(cropped).jpg",
+   "author": "K-POPIT 케이팝잇",
+   "license": "CC BY 3.0"
+  },
+  "harley-quinn": {
+   "src": "img/yabanci-karakterler/harley-quinn.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Margot_Robbie_Wuthering_Heights_premiere_(cropped).jpg",
+   "author": "Ondine Goat",
+   "license": "CC0"
+  }
+ },
+ "super-kahramanlar": {
+  "superman": {
+   "src": "img/super-kahramanlar/superman.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Henry_Cavill_(48417913146)_(cropped).jpg",
+   "author": "Gage Skidmore from Peoria, AZ, United States of America",
+   "license": "CC BY-SA 2.0"
+  },
+  "batman": {
+   "src": "img/super-kahramanlar/batman.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Christian_Bale-7837.jpg",
+   "author": "Harald Krichel",
+   "license": "CC BY-SA 4.0"
+  },
+  "orumcek-adam": {
+   "src": "img/super-kahramanlar/orumcek-adam.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:TomHolland-byPhilipRomano.jpg",
+   "author": "PhilipRomano",
+   "license": "CC BY-SA 4.0"
+  },
+  "iron-man": {
+   "src": "img/super-kahramanlar/iron-man.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:RobertDowneyJr-byPhilipRomano7_(cropped).jpg",
+   "author": "PhilipRomano",
+   "license": "CC BY-SA 4.0"
+  },
+  "hulk": {
+   "src": "img/super-kahramanlar/hulk.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mark_Ruffalo_(36201774756)_(cropped).jpg",
+   "author": "Gage Skidmore from Peoria, AZ, United States of America",
+   "license": "CC BY-SA 2.0"
+  },
+  "thor": {
+   "src": "img/super-kahramanlar/thor.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chris_Hemsworth_-_Crime_101.jpg",
+   "author": "Kevin Paul",
+   "license": "CC BY 4.0"
+  },
+  "kaptan-amerika": {
+   "src": "img/super-kahramanlar/kaptan-amerika.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chris_Evans_at_the_2025_Toronto_International_Film_Festival_(cropped).jpg",
+   "author": "Sara Komatsu",
+   "license": "CC BY-SA 4.0"
+  },
+  "wonder-woman": {
+   "src": "img/super-kahramanlar/wonder-woman.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gal_Gadot_by_Gage_Skidmore_3.jpg",
+   "author": "Gage Skidmore",
+   "license": "CC BY-SA 3.0"
+  },
+  "flash": {
+   "src": "img/super-kahramanlar/flash.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Grant_Gustin_(55267599668).jpg",
+   "author": "Tim Blackmon for Galaxy Con",
+   "license": "CC BY 4.0"
+  },
+  "wolverine": {
+   "src": "img/super-kahramanlar/wolverine.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hugh_Jackman_Is_This_Thing_On-68_(cropped).jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0"
+  },
+  "joker": {
+   "src": "img/super-kahramanlar/joker.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joaquin_Phoenix-64908_(cropped).jpg",
+   "author": "Harald Krichel",
+   "license": "CC BY-SA 4.0"
+  },
+  "goku": {
+   "src": "img/super-kahramanlar/goku.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Japan_Expo_2016_-_Goku_cosplay_(28001497560).jpg",
+   "author": "Miguel Discart",
+   "license": "CC BY-SA 2.0"
+  },
+  "thanos": {
+   "src": "img/super-kahramanlar/thanos.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Josh_Brolin_TIFF_2025_(cropped).jpg",
+   "author": "Max Surprenant",
+   "license": "CC BY 4.0"
+  },
+  "harry-potter": {
+   "src": "img/super-kahramanlar/harry-potter.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:DanielRadcliffe-byPhilipRomano.jpg",
+   "author": "PhilipRomano",
+   "license": "CC BY-SA 4.0"
+  },
+  "black-panther": {
+   "src": "img/super-kahramanlar/black-panther.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chadwick_Boseman_by_Gage_Skidmore_July_2017_(cropped).jpg",
+   "author": "Gage Skidmore",
+   "license": "CC BY-SA 2.0"
+  },
+  "doctor-strange": {
+   "src": "img/super-kahramanlar/doctor-strange.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Benedict_Cumberbatch-67555.jpg",
+   "author": "Harald Krichel",
+   "license": "CC BY-SA 4.0"
+  },
+  "deadpool": {
+   "src": "img/super-kahramanlar/deadpool.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Deadpool_2_Japan_Premiere_Red_Carpet_Ryan_Reynolds_(cropped).jpg",
+   "author": "Dick Thomas Johnson from Tokyo, Japan",
+   "license": "CC BY 2.0"
+  },
+  "naruto": {
+   "src": "img/super-kahramanlar/naruto.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cosplay_of_Naruto_Uzumaki_at_Florida_Supercon_2013_(9361352636).jpg",
+   "author": "Super Festivals from Ft. Lauderdale, USA",
+   "license": "CC BY 2.0"
+  },
+  "black-widow": {
+   "src": "img/super-kahramanlar/black-widow.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Scarlett_Johansson-8588.jpg",
+   "author": "Harald Krichel",
+   "license": "CC BY-SA 4.0"
+  },
+  "aquaman": {
+   "src": "img/super-kahramanlar/aquaman.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jason_Momoa_(43055621224)_(cropped).jpg",
+   "author": "Gage Skidmore from Peoria, AZ, United States of America",
+   "license": "CC BY-SA 2.0"
+  },
+  "loki": {
+   "src": "img/super-kahramanlar/loki.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom_Hiddleston_at_the_2024_Toronto_International_Film_Festival_(cropped).jpg",
+   "author": "Kevin Payravi",
+   "license": "CC BY-SA 4.0"
+  },
+  "eleven": {
+   "src": "img/super-kahramanlar/eleven.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Millie_Bobby_Brown_2025_(1).png",
+   "author": "TheWrap",
+   "license": "CC BY 3.0"
+  },
+  "scarlet-witch": {
+   "src": "img/super-kahramanlar/scarlet-witch.png",
+   "page": "https://commons.wikimedia.org/wiki/File:ElizabethOlsen-TIFF2025-02_(cropped).png",
+   "author": "JoshPopov",
+   "license": "CC BY 4.0"
+  },
+  "elsa": {
+   "src": "img/super-kahramanlar/elsa.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Frozen_cosplay,_Elsa_walking_in_the_city.jpg",
+   "author": "Stefan Schubert",
+   "license": "CC BY 2.0"
+  },
+  "neo": {
+   "src": "img/super-kahramanlar/neo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Keanu_Reeves_at_TIFF_2025_02_(Cropped).jpg",
+   "author": "Gabriel Hutchinson",
+   "license": "CC BY-SA 4.0"
+  },
+  "magneto": {
+   "src": "img/super-kahramanlar/magneto.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:SDCC13_-_Ian_McKellen.jpg",
+   "author": "Gage Skidmore",
+   "license": "CC BY-SA 2.0"
+  },
+  "profesor-x": {
+   "src": "img/super-kahramanlar/profesor-x.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Patrick_Stewart_1999_(retouch).jpg",
+   "author": "Kingkongphoto &amp; www.celebrity-photos.com from Laurel Maryland, USA",
+   "license": "CC BY-SA 2.0"
+  },
+  "venom": {
+   "src": "img/super-kahramanlar/venom.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom_Hardy_by_Gage_Skidmore_in_2018.jpg",
+   "author": "Gage Skidmore",
+   "license": "CC BY-SA 3.0"
+  },
+  "luke-skywalker": {
+   "src": "img/super-kahramanlar/luke-skywalker.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mark_Hamill_at_Fan_Expo_Anaheim_2026-1_(3x4_cropped).jpg",
+   "author": "Kevin Paul",
+   "license": "CC BY 4.0"
+  },
+  "darth-vader": {
+   "src": "img/super-kahramanlar/darth-vader.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hayden_Christensen_GalaxyCon_Oklahoma_City_05222026-22_(cropped).jpg",
+   "author": "John Manard",
+   "license": "CC BY-SA 4.0"
+  },
+  "voldemort": {
+   "src": "img/super-kahramanlar/voldemort.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ConclaveBFILFF101024_(16_of_44)_(54062064271)_(cropped).jpg",
+   "author": "Raph_PH",
+   "license": "CC BY 2.0"
+  },
+  "ant-man": {
+   "src": "img/super-kahramanlar/ant-man.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paul_Rudd_at_the_2026_New_York_Film_Festival-003.jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0"
+  },
+  "harley-quinn": {
+   "src": "img/super-kahramanlar/harley-quinn.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Margot_Robbie_Wuthering_Heights_premiere_(cropped).jpg",
+   "author": "Ondine Goat",
+   "license": "CC0"
+  },
+  "captain-marvel": {
+   "src": "img/super-kahramanlar/captain-marvel.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Brie_Larson_at_29th_Critics%27_Choice_Awards_(brightened).jpg",
+   "author": "The CW Network",
+   "license": "CC BY 3.0"
+  },
+  "storm": {
+   "src": "img/super-kahramanlar/storm.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Halle_Berry-1910.jpg",
+   "author": "Harald Krichel",
+   "license": "CC BY-SA 4.0"
+  },
+  "monkey-d-luffy": {
+   "src": "img/super-kahramanlar/monkey-d-luffy.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:I%C3%B1aki_Godoy_OP_01.jpg",
+   "author": "Ferfive",
+   "license": "CC BY-SA 4.0"
+  },
+  "hawkeye": {
+   "src": "img/super-kahramanlar/hawkeye.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jeremy_Renner_at_TIFF_2025_(cropped).jpg",
+   "author": "Max Surprenant",
+   "license": "CC BY 4.0"
+  },
+  "catwoman": {
+   "src": "img/super-kahramanlar/catwoman.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:AnneHathaway-byPhilipRomano-Crop.jpg",
+   "author": "PhilipRomano",
+   "license": "CC BY-SA 4.0"
+  },
+  "groot": {
+   "src": "img/super-kahramanlar/groot.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vin_Diesel_by_Gage_Skidmore_2.jpg",
+   "author": "Gage Skidmore",
+   "license": "CC BY-SA 3.0"
+  },
+  "star-lord": {
+   "src": "img/super-kahramanlar/star-lord.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chris_Pratt_Jurassic_World_Fallen_Kingdom_Japan_Premiere_Red_Carpet_(3x4_cropped).jpg",
+   "author": "Dick Thomas Johnson from Tokyo, Japan",
+   "license": "CC BY 2.0"
+  },
+  "mystique": {
+   "src": "img/super-kahramanlar/mystique.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jennifer_Lawrence,_Cannes_Film_Festival_2025.jpg",
+   "author": "Ciné Zooms 2",
+   "license": "CC BY 3.0"
+  },
+  "jean-grey": {
+   "src": "img/super-kahramanlar/jean-grey.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sophie_Turner_at_SXSW_London_June_2025_(cropped).jpg",
+   "author": "Duk3L1xon",
+   "license": "CC BY-SA 4.0"
+  },
+  "green-lantern": {
+   "src": "img/super-kahramanlar/green-lantern.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Green_Lantern_Deadpool_Cosplay_Fan_Expo_Canada_2012.jpg",
+   "author": "Maria Casacalenda",
+   "license": "CC BY-SA 2.0"
+  },
+  "vision": {
+   "src": "img/super-kahramanlar/vision.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:PaulBettany-byPhilipRomano.jpg",
+   "author": "PhilipRomano",
+   "license": "CC BY-SA 4.0"
+  },
+  "saitama": {
+   "src": "img/super-kahramanlar/saitama.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cosplay_of_Saitama_at_Cosplay_Mega_Gathering_2022.jpg",
+   "author": "Chongkian",
+   "license": "CC BY-SA 4.0"
+  },
+  "shazam": {
+   "src": "img/super-kahramanlar/shazam.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zachary_Levi_(54238375564).jpg",
+   "author": "Tim Blackmon for Galaxy Con",
+   "license": "CC BY 2.0"
+  },
+  "lex-luthor": {
+   "src": "img/super-kahramanlar/lex-luthor.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:JesseEisenberg-byPhilipRomano2.jpg",
+   "author": "PhilipRomano",
+   "license": "CC BY-SA 4.0"
+  },
+  "ghost-rider": {
+   "src": "img/super-kahramanlar/ghost-rider.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nicolas_Cage_at_Los_Angeles_Comic_Con_2026-2.jpg",
+   "author": "Kevin Paul",
+   "license": "CC BY 4.0"
+  },
+  "doctor-octopus": {
+   "src": "img/super-kahramanlar/doctor-octopus.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alfred_Molina_2021.jpg",
+   "author": "Jakesprake89",
+   "license": "CC BY-SA 4.0"
+  },
+  "green-goblin": {
+   "src": "img/super-kahramanlar/green-goblin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Willem_Dafoe_at_78th_Locarno_Film_Festival_(cropped).jpg",
+   "author": "Kalai Ramu",
+   "license": "CC BY-SA 4.0"
+  },
+  "the-mask": {
+   "src": "img/super-kahramanlar/the-mask.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jim_Carrey_2020_cropped.jpg",
+   "author": "SHOWTIME",
+   "license": "CC BY 3.0"
+  },
+  "hancock": {
+   "src": "img/super-kahramanlar/hancock.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:TechCrunch_Disrupt_San_Francisco_2019_-_Day_1_(48834070763)_(cropped).jpg",
+   "author": "TechCrunch",
+   "license": "CC BY 2.0"
+  },
+  "gamora": {
+   "src": "img/super-kahramanlar/gamora.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zoe_Salda%C3%B1a_at_the_2024_Toronto_International_Film_Festival_(cropped).jpg",
+   "author": "Kevin Payravi",
+   "license": "CC BY-SA 4.0"
+  },
+  "rocket": {
+   "src": "img/super-kahramanlar/rocket.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bradley_Cooper_Is_This_Thing_On-41_(cropped).jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0"
+  },
+  "nick-fury": {
+   "src": "img/super-kahramanlar/nick-fury.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:SamuelLJackson.jpg",
+   "author": "Philip Romano",
+   "license": "CC BY-SA 4.0"
+  },
+  "bane": {
+   "src": "img/super-kahramanlar/bane.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wondercon_2016_-_Bane_Cosplay_(25476143024).jpg",
+   "author": "William Tung from USA",
+   "license": "CC BY-SA 2.0"
+  },
+  "daredevil": {
+   "src": "img/super-kahramanlar/daredevil.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Charlie_Cox_at_MCM_Brum_26_04.jpg",
+   "author": "JaceMerlyn",
+   "license": "CC BY-SA 4.0"
+  },
+  "punisher": {
+   "src": "img/super-kahramanlar/punisher.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:JonBernthal-byPhilipRomano2.jpg",
+   "author": "PhilipRomano",
+   "license": "CC BY-SA 4.0"
+  },
+  "blade": {
+   "src": "img/super-kahramanlar/blade.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wesley_Snipes_(41969097750)_(cropped).jpg",
+   "author": "Gage Skidmore from Peoria, AZ, United States of America",
+   "license": "CC BY-SA 2.0"
+  },
+  "hellboy": {
+   "src": "img/super-kahramanlar/hellboy.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ron_Perlman_2022_(cropped).jpg",
+   "author": "Miguel Discart",
+   "license": "CC BY-SA 2.0"
+  },
+  "silver-surfer": {
+   "src": "img/super-kahramanlar/silver-surfer.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Silver_Surfer_(4836179419).jpg",
+   "author": "Ewen Roberts from San Diego, CA, United States",
+   "license": "CC BY 2.0"
+  },
+  "ultron": {
+   "src": "img/super-kahramanlar/ultron.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:James_Spader_by_Gage_Skidmore.jpg",
+   "author": "Gage Skidmore",
+   "license": "CC BY-SA 3.0"
+  },
+  "hela": {
+   "src": "img/super-kahramanlar/hela.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cate_Blanchett-63298_(cropped_2).jpg",
+   "author": "Harald Krichel",
+   "license": "CC BY-SA 4.0"
+  },
+  "killmonger": {
+   "src": "img/super-kahramanlar/killmonger.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Michael_B_Jordan_-_Sinners_(cropped).jpg",
+   "author": "Kevin Paul",
+   "license": "CC BY 4.0"
+  },
+  "mysterio": {
+   "src": "img/super-kahramanlar/mysterio.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jake_Gyllenhaal_2019_by_Glenn_Francis.jpg",
+   "author": "Toglenn",
+   "license": "CC BY-SA 4.0"
+  },
+  "electro": {
+   "src": "img/super-kahramanlar/electro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:TIFF_2019_jamie_foxx_(cropped).jpg",
+   "author": "John Bauld from Toronto, Canada",
+   "license": "CC BY 2.0"
+  },
+  "winter-soldier": {
+   "src": "img/super-kahramanlar/winter-soldier.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sebastian_Stan-64526.jpg",
+   "author": "Harald Krichel",
+   "license": "CC BY-SA 4.0"
+  },
+  "falcon": {
+   "src": "img/super-kahramanlar/falcon.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Anthony_Mackie_on_the_Green_Carpet_at_the_2025_Zurich_Film_Festival_03_(cropped).jpg",
+   "author": "Quejaytee",
+   "license": "CC BY 4.0"
+  },
+  "supergirl": {
+   "src": "img/super-kahramanlar/supergirl.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Melissa_Benoist_(48477063086)_(cropped).jpg",
+   "author": "Gage Skidmore from Peoria, AZ, United States of America",
+   "license": "CC BY-SA 2.0"
+  },
+  "mr-incredible": {
+   "src": "img/super-kahramanlar/mr-incredible.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2014_Dragon_Con_Cosplay_-_Mr_Incredible_(15123668502).jpg",
+   "author": "Amy from United States",
+   "license": "CC BY 2.0"
+  },
+  "elastigirl": {
+   "src": "img/super-kahramanlar/elastigirl.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Supanova_2022_Cosplay_The_Incredibles_Elastigirl_2.jpg",
+   "author": "Paul Carmona",
+   "license": "CC0"
+  },
+  "quicksilver": {
+   "src": "img/super-kahramanlar/quicksilver.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Evan_Peters_by_Gage_Skidmore_4.jpg",
+   "author": "Gage Skidmore",
+   "license": "CC BY-SA 3.0"
+  },
+  "rogue": {
+   "src": "img/super-kahramanlar/rogue.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:AnnaPaquinToronto2018.jpg",
+   "author": "Somewhere In Toronto",
+   "license": "CC BY-SA 2.0"
+  },
+  "gambit": {
+   "src": "img/super-kahramanlar/gambit.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stephanie_Simon_%26_Taylor_Kitsch_-_Sept_23,_2019_(48788474567)_(cropped).jpg",
+   "author": "Moody College of Communication from Austin, USA",
+   "license": "CC BY-SA 2.0"
+  },
+  "nightcrawler": {
+   "src": "img/super-kahramanlar/nightcrawler.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FM_and_Alan_Cumming_in_NY-4_(cropped).jpg",
+   "author": "Scottish Government",
+   "license": "CC BY 2.0"
+  },
+  "beast": {
+   "src": "img/super-kahramanlar/beast.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nicholas_Hoult-67849_(cropped).jpg",
+   "author": "Harald Krichel",
+   "license": "CC BY-SA 4.0"
+  },
+  "iceman": {
+   "src": "img/super-kahramanlar/iceman.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Shawn_Ashmore_at_San_Diego_Comic_Con_2026-3.jpg",
+   "author": "Kevin Paul",
+   "license": "CC BY 4.0"
+  },
+  "cyclops": {
+   "src": "img/super-kahramanlar/cyclops.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:James_Marsden_by_Gage_Skidmore.jpg",
+   "author": "Gage Skidmore",
+   "license": "CC BY-SA 3.0"
+  },
+  "doctor-doom": {
+   "src": "img/super-kahramanlar/doctor-doom.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cosplay_of_Doctor_Doom_at_Florida_Supercon_2013_(9359723545).jpg",
+   "author": "Super Festivals from Ft. Lauderdale, USA",
+   "license": "CC BY 2.0"
+  },
+  "invisible-woman": {
+   "src": "img/super-kahramanlar/invisible-woman.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jessica_Alba_-_Los_Angeles_Comic_Con_2025.jpg",
+   "author": "Kevin Paul",
+   "license": "CC BY 4.0"
+  },
+  "mister-fantastic": {
+   "src": "img/super-kahramanlar/mister-fantastic.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ioan_Gruffudd_at_the_2011_Comic-Con_International.jpg",
+   "author": "vagueonthehow from Tadcaster, York, England",
+   "license": "CC BY 2.0"
+  },
+  "the-thing": {
+   "src": "img/super-kahramanlar/the-thing.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chiklis.jpg",
+   "author": "ChiksWiki",
+   "license": "CC BY-SA 4.0"
+  },
+  "human-torch": {
+   "src": "img/super-kahramanlar/human-torch.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dragon_Con_2013_-_Human_Torch_(9694709273).jpg",
+   "author": "Pat Loika",
+   "license": "CC BY 2.0"
+  },
+  "black-adam": {
+   "src": "img/super-kahramanlar/black-adam.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dwayne_Johnson-1764_(4x5_cropped_with_moderate_headroom).jpg",
+   "author": "Harald Krichel",
+   "license": "CC BY-SA 4.0"
+  },
+  "general-zod": {
+   "src": "img/super-kahramanlar/general-zod.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:MichaelShannon-byPhilipRomano.jpg",
+   "author": "PhilipRomanoPhoto",
+   "license": "CC BY 4.0"
+  },
+  "poison-ivy": {
+   "src": "img/super-kahramanlar/poison-ivy.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:UmaThurman-byPhilipRomano.jpg",
+   "author": "PhilipRomanoPhoto",
+   "license": "CC BY 4.0"
+  },
+  "mr-freeze": {
+   "src": "img/super-kahramanlar/mr-freeze.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Arnold_Schwarzenegger_-_Austrian_World_Summit_2026_BHO-2906.jpg",
+   "author": "Bernhard Holub",
+   "license": "CC BY-SA 4.0"
+  },
+  "penguen": {
+   "src": "img/super-kahramanlar/penguen.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2025_Colin_Farrell_-_2_(cropped).jpg",
+   "author": "Quejaytee",
+   "license": "CC BY 4.0"
+  },
+  "riddler": {
+   "src": "img/super-kahramanlar/riddler.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paul_Dano-8062_(cropped).jpg",
+   "author": "Harald Krichel",
+   "license": "CC BY-SA 4.0"
+  },
+  "two-face": {
+   "src": "img/super-kahramanlar/two-face.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aaron_Eckhart_(29830286295)_(cropped).jpg",
+   "author": "Dick Thomas Johnson from Tokyo, Japan",
+   "license": "CC BY 2.0"
+  },
+  "scarecrow": {
+   "src": "img/super-kahramanlar/scarecrow.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cillian_Murphy_at_the_London_premier_of_Steve_in_September_2025_(cropped).jpg",
+   "author": "Netflix",
+   "license": "CC BY-SA 4.0"
+  },
+  "edward-cullen": {
+   "src": "img/super-kahramanlar/edward-cullen.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Robert_Pattinson_Venice_Film_Festival_(3x4_cropped).jpg",
+   "author": "Colleen Sturtevant",
+   "license": "CC BY-SA 4.0"
+  },
+  "jacob-black": {
+   "src": "img/super-kahramanlar/jacob-black.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Taylor_Lautner_by_Gage_Skidmore.jpg",
+   "author": "Gage Skidmore",
+   "license": "CC BY-SA 3.0"
+  },
+  "aang": {
+   "src": "img/super-kahramanlar/aang.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wizard_World_Anaheim_2011_-_Aang,_the_Last_Airbender_(5674469771).jpg",
+   "author": "The Conmunity - Pop Culture Geek from Los Angeles, CA, USA",
+   "license": "CC BY 2.0"
+  },
+  "kingpin": {
+   "src": "img/super-kahramanlar/kingpin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vincent_D%27Onofrio_GalaxyCon_Nashville_052026-4.jpg",
+   "author": "John Manard",
+   "license": "CC BY-SA 4.0"
+  },
+  "elektra": {
+   "src": "img/super-kahramanlar/elektra.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jennifer_Garner_-_2024_(54106107278)_(cropped).jpg",
+   "author": "Gage Skidmore from Surprise, AZ, United States of America",
+   "license": "CC BY-SA 2.0"
+  },
+  "wasp": {
+   "src": "img/super-kahramanlar/wasp.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Evangeline_Lilly_(53390939662).jpg",
+   "author": "Super Festivals from Ft. Lauderdale, USA",
+   "license": "CC BY 2.0"
+  },
+  "war-machine": {
+   "src": "img/super-kahramanlar/war-machine.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:DonCheadle-byPhilipRomano.jpg",
+   "author": "PhilipRomanoPhoto",
+   "license": "CC BY-SA 4.0"
+  },
+  "valkyrie": {
+   "src": "img/super-kahramanlar/valkyrie.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:TessaThompson-byPhilipRomano.jpg",
+   "author": "PhilipRomanoPhoto",
+   "license": "CC BY-SA 4.0"
+  },
+  "okoye": {
+   "src": "img/super-kahramanlar/okoye.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Danai_Gurira_2024_(cropped).jpg",
+   "author": "Gage Skidmore",
+   "license": "CC BY 4.0"
+  },
+  "shang-chi": {
+   "src": "img/super-kahramanlar/shang-chi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Simu_Liu_by_Gage_Skidmore_2.jpg",
+   "author": "Gage Skidmore",
+   "license": "CC BY-SA 3.0"
+  },
+  "moon-knight": {
+   "src": "img/super-kahramanlar/moon-knight.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oscar_Isaac_at_82nd_Venice_International_Film_Festival-1_(cropped).jpg",
+   "author": "LucaFazPhoto",
+   "license": "CC BY-SA 4.0"
+  },
+  "she-hulk": {
+   "src": "img/super-kahramanlar/she-hulk.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tatiana_Maslany_at_the_2026_New_York_Film_Festival-017.jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0"
+  },
+  "nebula": {
+   "src": "img/super-kahramanlar/nebula.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Karen_Gillan_Photo_Op_GalaxyCon_Des_Moines_2025_(cropped).jpg",
+   "author": "Super Festivals",
+   "license": "CC BY 4.0"
+  },
+  "drax": {
+   "src": "img/super-kahramanlar/drax.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dave_Bautista_Photo_Op_GalaxyCon_Minneapolis_2019.jpg",
+   "author": "Super Festivals",
+   "license": "CC BY 2.0"
+  },
+  "mantis": {
+   "src": "img/super-kahramanlar/mantis.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pom_Klementieff_at_the_2025_Cannes_Film_Festival_02.jpg",
+   "author": "Gabriel Hutchinson",
+   "license": "CC BY-SA 4.0"
+  },
+  "yoda": {
+   "src": "img/super-kahramanlar/yoda.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:SWCE_-_Costume_Pageant_Little_Yoda_(811295026).jpg",
+   "author": "Star Wars",
+   "license": "CC BY 2.0"
+  },
+  "martian-manhunter": {
+   "src": "img/super-kahramanlar/martian-manhunter.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dragon_Con_2013_-_Martian_Manhunter_(9661398421).jpg",
+   "author": "Pat Loika",
+   "license": "CC BY 2.0"
+  },
+  "nightwing": {
+   "src": "img/super-kahramanlar/nightwing.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cosplay_of_Nightwing_at_Florida_Supercon_2013_(9358537945).jpg",
+   "author": "Super Festivals from Ft. Lauderdale, USA",
+   "license": "CC BY 2.0"
+  },
+  "homelander": {
+   "src": "img/super-kahramanlar/homelander.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Antony_Starr_by_Gage_Skidmore.jpg",
+   "author": "Gage Skidmore",
+   "license": "CC BY-SA 3.0"
+  },
+  "starlight": {
+   "src": "img/super-kahramanlar/starlight.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Erin_Moriarty_-_LACC_2023.jpg",
+   "author": "Kevin Paul",
+   "license": "CC BY 4.0"
+  },
+  "peacemaker": {
+   "src": "img/super-kahramanlar/peacemaker.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:John_Cena_by_Gage_Skidmore.jpg",
+   "author": "Gage Skidmore",
+   "license": "CC BY-SA 3.0"
+  },
+  "hit-girl": {
+   "src": "img/super-kahramanlar/hit-girl.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chlo%C3%AB_Grace_Moretz_The_Peripheral_NYCC_2022_(cropped).jpg",
+   "author": "Chris Roth",
+   "license": "CC BY-SA 2.0"
+  },
+  "dr-manhattan": {
+   "src": "img/super-kahramanlar/dr-manhattan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Billy_Crudup_Jay_Kelly-10_(cropped).jpg",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0"
+  },
+  "spawn": {
+   "src": "img/super-kahramanlar/spawn.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Michael_Jai_White_(53894963652).jpg",
+   "author": "Super Festivals from Ft. Lauderdale, USA",
+   "license": "CC BY 2.0"
+  },
+  "robocop": {
+   "src": "img/super-kahramanlar/robocop.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Peter_Weller_2016.jpg",
+   "author": "Florida Supercon",
+   "license": "CC BY 2.0"
+  },
+  "claire-bennet": {
+   "src": "img/super-kahramanlar/claire-bennet.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hayden_Panettiere_2009_(Straighten_Crop).jpg",
+   "author": "Toglenn",
+   "license": "CC BY-SA 3.0"
+  },
+  "sylar": {
+   "src": "img/super-kahramanlar/sylar.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zachary_Quinto_at_the_2025_Toronto_International_Film_Festival.jpg",
+   "author": "Sara Komatsu",
+   "license": "CC BY-SA 4.0"
+  },
+  "sabrina": {
+   "src": "img/super-kahramanlar/sabrina.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Melissa_Joan_Hart_(36726572364)_(cropped_and_rotated).jpg",
+   "author": "https://www.flickr.com/photos/greg2600/",
+   "license": "CC BY-SA 2.0"
+  },
+  "green-arrow": {
+   "src": "img/super-kahramanlar/green-arrow.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stephen_Amell_(52773145678).jpg",
+   "author": "Super Festivals from Ft. Lauderdale, USA",
+   "license": "CC BY 2.0"
+  },
+  "captain-cold": {
+   "src": "img/super-kahramanlar/captain-cold.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wentworth_Miller_by_Gage_Skidmore.jpg",
+   "author": "Gage Skidmore",
+   "license": "CC BY-SA 3.0"
+  },
+  "reverse-flash": {
+   "src": "img/super-kahramanlar/reverse-flash.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom_Cavanagh_at_CCR_Ontario_2026.jpg",
+   "author": "Kevin Paul",
+   "license": "CC BY 4.0"
+  },
+  "atom": {
+   "src": "img/super-kahramanlar/atom.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Brandon_Routh_Photo_Op_GalaxyCon_Richmond_2026.jpg",
+   "author": "Super Festivals from Ft. Lauderdale, USA",
+   "license": "CC BY 4.0"
+  },
+  "batwoman": {
+   "src": "img/super-kahramanlar/batwoman.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ruby_Rose_at_the_GQ_Men_Of_The_Year_Awards_2012.jpg",
+   "author": "Eva Rinaldi",
+   "license": "CC BY-SA 2.0"
+  },
+  "black-canary": {
+   "src": "img/super-kahramanlar/black-canary.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jurnee_Smollett-67817_(cropped).jpg",
+   "author": "Harald Krichel",
+   "license": "CC BY-SA 4.0"
+  },
+  "blue-beetle": {
+   "src": "img/super-kahramanlar/blue-beetle.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Xolo_Maridue%C3%B1a.jpg",
+   "author": "Colleen Sturtevant",
+   "license": "CC BY-SA 4.0"
+  },
+  "starfire": {
+   "src": "img/super-kahramanlar/starfire.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Anna_Diop_at_TIFF_2025_(cropped).jpg",
+   "author": "Danielle G. Campbell",
+   "license": "CC BY-SA 4.0"
+  },
+  "beast-boy": {
+   "src": "img/super-kahramanlar/beast-boy.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Potter_talks_to_LA_Teen_Festival_about_Supah_Ninjas.jpg",
+   "author": "LATeenFestival",
+   "license": "CC BY 3.0"
+  }
+ },
+ "gun-tabagi": {
+  "sigara-boregi": {
+   "src": "img/gun-tabagi/sigara-boregi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sigara_B%C3%B6re%C4%9Fi.JPG",
+   "author": "CMoi",
+   "license": "CC BY-SA 3.0"
+  },
+  "pogaca": {
+   "src": "img/gun-tabagi/pogaca.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Turkish_pogachas.jpg",
+   "author": "E4024",
+   "license": "CC BY-SA 4.0"
+  },
+  "su-boregi": {
+   "src": "img/gun-tabagi/su-boregi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Su_B%C3%B6re%C4%9Fi.JPG",
+   "author": "Maderibeyza",
+   "license": "CC BY-SA 3.0"
+  },
+  "kisir": {
+   "src": "img/gun-tabagi/kisir.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kisir.jpg",
+   "author": "Noumenon",
+   "license": "CC BY-SA 3.0"
+  },
+  "mercimek-koftesi": {
+   "src": "img/gun-tabagi/mercimek-koftesi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mercimekkoftesi.jpg",
+   "author": "Ahzaryamed",
+   "license": "CC BY-SA 4.0"
+  },
+  "yaprak-sarma": {
+   "src": "img/gun-tabagi/yaprak-sarma.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vi%C5%9Fneli_Yaprak_Sarma.jpg",
+   "author": "Garrett Ziegler",
+   "license": "CC BY-SA 4.0"
+  },
+  "patates-salatasi": {
+   "src": "img/gun-tabagi/patates-salatasi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Potato_salad_(1).jpg",
+   "author": "SajjadF",
+   "license": "CC BY-SA 3.0"
+  },
+  "rus-salatasi": {
+   "src": "img/gun-tabagi/rus-salatasi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B0%D0%BB%D0%B0%D1%82_%D0%9E%D0%BB%D0%B8%D0%B2%D1%8C%D0%B5_03.jpg",
+   "author": "Pannet",
+   "license": "CC BY-SA 4.0"
+  },
+  "baklava": {
+   "src": "img/gun-tabagi/baklava.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Baklava(1).png",
+   "author": "Sakaman",
+   "license": "CC BY-SA 4.0"
+  },
+  "profiterol": {
+   "src": "img/gun-tabagi/profiterol.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chou_chocolat.JPG",
+   "author": "Hugues CREPIN",
+   "license": "CC BY-SA 3.0"
+  },
+  "tiramisu": {
+   "src": "img/gun-tabagi/tiramisu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tiramisu_-_Raffaele_Diomede.jpg",
+   "author": "Raffaele Diomede from Pordenone, ITALIA",
+   "license": "CC BY 2.0"
+  },
+  "cig-kofte": {
+   "src": "img/gun-tabagi/cig-kofte.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Turkish_%C3%A7i%C4%9F_k%C3%B6fte.jpg",
+   "author": "E4024",
+   "license": "CC BY-SA 4.0"
+  },
+  "haydari": {
+   "src": "img/gun-tabagi/haydari.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Meze_ve_kat%C4%B1kl%C4%B1_ekmek.jpg",
+   "author": "E4024",
+   "license": "CC BY-SA 4.0"
+  },
+  "simit": {
+   "src": "img/gun-tabagi/simit.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Simit,_Istanbul,_Turkey_(49579014147).jpg",
+   "author": "Andrey Filippov 安德烈",
+   "license": "CC BY 2.0"
+  },
+  "acma": {
+   "src": "img/gun-tabagi/acma.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Achma-Pogaca.jpg",
+   "author": "E4024",
+   "license": "CC BY-SA 4.0"
+  },
+  "pisi": {
+   "src": "img/gun-tabagi/pisi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Boortsog.JPG",
+   "author": "Vidor",
+   "license": "Public domain"
+  },
+  "pacanga-boregi": {
+   "src": "img/gun-tabagi/pacanga-boregi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pa%C3%A7anga_b%C3%B6re%C4%9Fi.jpg",
+   "author": "Gökçe Yörük",
+   "license": "Public domain"
+  },
+  "kol-boregi": {
+   "src": "img/gun-tabagi/kol-boregi.gif",
+   "page": "https://commons.wikimedia.org/wiki/File:Motani_burek_1.gif",
+   "author": "Bilinmiyor",
+   "license": "CC BY-SA 2.5"
+  },
+  "cig-borek": {
+   "src": "img/gun-tabagi/cig-borek.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ayran%2B%C3%87ib%C3%B6rek.jpg",
+   "author": "Eaeeae",
+   "license": "CC BY 3.0"
+  },
+  "revani": {
+   "src": "img/gun-tabagi/revani.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Revani.JPG",
+   "author": "Maderibeyza",
+   "license": "CC BY-SA 3.0"
+  },
+  "cheesecake": {
+   "src": "img/gun-tabagi/cheesecake.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Baked_cheesecake_with_raspberries_and_blueberries.jpg",
+   "author": "zingyyellow",
+   "license": "CC BY 2.0"
+  },
+  "brownie": {
+   "src": "img/gun-tabagi/brownie.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chocolatebrownie.JPG",
+   "author": "Ɱ",
+   "license": "CC BY-SA 3.0"
+  },
+  "supangle": {
+   "src": "img/gun-tabagi/supangle.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Supangle_2.jpg",
+   "author": "Lemon tart",
+   "license": "CC0"
+  },
+  "mozaik-pasta": {
+   "src": "img/gun-tabagi/mozaik-pasta.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Biscuit_Cake_by_Ms_Pranjali_Kasambe_DSCN0419_(1).jpg",
+   "author": "Dr. Raju Kasambe",
+   "license": "CC BY-SA 4.0"
+  },
+  "sutlac": {
+   "src": "img/gun-tabagi/sutlac.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:S%C3%BCtla%C3%A7_(Hamsik%C3%B6y).jpg",
+   "author": "E4024",
+   "license": "CC BY-SA 4.0"
+  },
+  "kazandibi": {
+   "src": "img/gun-tabagi/kazandibi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kazandibi_2023.jpg",
+   "author": "Basak",
+   "license": "CC BY-SA 4.0"
+  },
+  "sekerpare": {
+   "src": "img/gun-tabagi/sekerpare.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sheqerpare_me_bajame.JPG",
+   "author": "Violetamyftari",
+   "license": "CC BY-SA 3.0"
+  },
+  "irmik-helvasi": {
+   "src": "img/gun-tabagi/irmik-helvasi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C4%B0rmik_helvas%C4%B1.JPG",
+   "author": "Maderibeyza",
+   "license": "CC BY-SA 3.0"
+  },
+  "lokma": {
+   "src": "img/gun-tabagi/lokma.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sam%27dan_lokma_tatlisi.jpg",
+   "author": "elif ayse",
+   "license": "CC BY 2.0"
+  },
+  "trilece": {
+   "src": "img/gun-tabagi/trilece.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:TresLechesCake.jpg",
+   "author": "Lorelei Norman (Beau002 (talk))",
+   "license": "CC0"
+  },
+  "havuclu-kek": {
+   "src": "img/gun-tabagi/havuclu-kek.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Carrot_cake_at_America_Graffiti_(cropped).jpg",
+   "author": "Elitre",
+   "license": "CC BY-SA 4.0"
+  },
+  "mermer-kek": {
+   "src": "img/gun-tabagi/mermer-kek.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marmorkuchen.jpg",
+   "author": "Fotographen: Thomas Högner Maximilian Högner (User:Leberwurscht)",
+   "license": "Public domain"
+  },
+  "elmali-turta": {
+   "src": "img/gun-tabagi/elmali-turta.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Apple_pie_14.jpg",
+   "author": "Shisma",
+   "license": "CC BY 4.0"
+  },
+  "muffin": {
+   "src": "img/gun-tabagi/muffin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:NCI_Visuals_Food_Muffins.jpg",
+   "author": "Unknown photographer/artist",
+   "license": "Public domain"
+  },
+  "ekler": {
+   "src": "img/gun-tabagi/ekler.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Two_Safeway_Chocolate_Eclairs_(19043880936).jpg",
+   "author": "Willis Lam",
+   "license": "CC BY-SA 2.0"
+  },
+  "rulo-pasta": {
+   "src": "img/gun-tabagi/rulo-pasta.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sri_Lankan_Swiss_roll.jpg",
+   "author": "AntanO",
+   "license": "CC BY-SA 4.0"
+  },
+  "kurabiye": {
+   "src": "img/gun-tabagi/kurabiye.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gurabija_(%D0%B3%D1%83%D1%80%D0%B0%D0%B1%D0%B8%D1%98%D0%B0,Qurabiya;_Cuisine_of_Serbia).jpg",
+   "author": "Petar Milošević",
+   "license": "CC BY-SA 4.0"
+  },
+  "acibadem-kurabiyesi": {
+   "src": "img/gun-tabagi/acibadem-kurabiyesi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Acibadem_Kurabiyesi.jpg",
+   "author": "Mcozturk at English Wikipedia",
+   "license": "CC BY-SA 3.0"
+  },
+  "kalburabasti": {
+   "src": "img/gun-tabagi/kalburabasti.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tulumba_and_more.jpg",
+   "author": "E4024",
+   "license": "CC BY-SA 3.0"
+  },
+  "tulumba-tatlisi": {
+   "src": "img/gun-tabagi/tulumba-tatlisi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sweets_on_Spice_Bazaar_in_Istanbul_01.jpg",
+   "author": "Miomir Magdevski",
+   "license": "CC BY-SA 4.0"
+  },
+  "kadayif": {
+   "src": "img/gun-tabagi/kadayif.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tel_kaday%C4%B1f_production.jpg",
+   "author": "E4024",
+   "license": "CC BY-SA 4.0"
+  },
+  "muhallebi": {
+   "src": "img/gun-tabagi/muhallebi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mhallabiyyeh_(Arabic_milk_pudding).jpg",
+   "author": "Jktab",
+   "license": "CC BY-SA 4.0"
+  },
+  "tavukgogsu": {
+   "src": "img/gun-tabagi/tavukgogsu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tavuk_G%C3%B6%C4%9Fs%C3%BC_Dessert.jpg",
+   "author": "Garrett Ziegler",
+   "license": "CC BY-SA 4.0"
+  },
+  "kabak-tatlisi": {
+   "src": "img/gun-tabagi/kabak-tatlisi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Baked_pumpkin.jpg",
+   "author": "Biser Todorov",
+   "license": "CC BY 3.0"
+  },
+  "ayva-tatlisi": {
+   "src": "img/gun-tabagi/ayva-tatlisi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ayva_tatl%C4%B1s%C4%B1.jpg",
+   "author": "E4024",
+   "license": "CC BY-SA 4.0"
+  },
+  "asure": {
+   "src": "img/gun-tabagi/asure.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:A%C5%9Fure.jpg",
+   "author": "E4024",
+   "license": "CC BY-SA 4.0"
+  },
+  "imambayildi": {
+   "src": "img/gun-tabagi/imambayildi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C4%B0mam_bay%C4%B1ld%C4%B1_AvL.JPG",
+   "author": "AlexanderVanLoon",
+   "license": "CC BY-SA 4.0"
+  },
+  "biber-dolmasi": {
+   "src": "img/gun-tabagi/biber-dolmasi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Farshirovannyi_peretz.jpg",
+   "author": "User:Zserghei",
+   "license": "Public domain"
+  },
+  "cacik": {
+   "src": "img/gun-tabagi/cacik.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cacik-1.jpg",
+   "author": "Rainer Zenz",
+   "license": "CC BY-SA 3.0"
+  },
+  "piyaz": {
+   "src": "img/gun-tabagi/piyaz.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Piyaz_01.jpg",
+   "author": "Chapultepec",
+   "license": "Public domain"
+  },
+  "coban-salatasi": {
+   "src": "img/gun-tabagi/coban-salatasi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Shepherd%27s_salad,_Beyoglu_(2275153309).jpg",
+   "author": "angela n. from Washington, DC",
+   "license": "CC BY 2.0"
+  },
+  "makarna-salatasi": {
+   "src": "img/gun-tabagi/makarna-salatasi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pasta_salad_closeup.JPG",
+   "author": "Brynn",
+   "license": "CC BY-SA 3.0"
+  },
+  "babagannus": {
+   "src": "img/gun-tabagi/babagannus.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Baba_ganoush_closeup.jpg",
+   "author": "avlxyz",
+   "license": "CC BY-SA 2.0"
+  },
+  "muhammara": {
+   "src": "img/gun-tabagi/muhammara.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tanoreen_muhammara.jpg",
+   "author": "Krista",
+   "license": "CC BY 2.0"
+  },
+  "icli-kofte": {
+   "src": "img/gun-tabagi/icli-kofte.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kibbeh3.jpg",
+   "author": "Bazel",
+   "license": "CC BY-SA 3.0"
+  },
+  "midye-dolma": {
+   "src": "img/gun-tabagi/midye-dolma.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:A_plate_of_%22midye_dolma%22.jpg",
+   "author": "E4024",
+   "license": "CC BY-SA 4.0"
+  },
+  "krep": {
+   "src": "img/gun-tabagi/krep.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Crepes_dsc07085.jpg",
+   "author": "David Monniaux",
+   "license": "CC BY-SA 3.0"
+  },
+  "kruvasan": {
+   "src": "img/gun-tabagi/kruvasan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Croissant-Petr_Kratochvil.jpg",
+   "author": "Petr Kratochvil",
+   "license": "CC0"
+  },
+  "turk-cayi": {
+   "src": "img/gun-tabagi/turk-cayi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Turkish_tea2.jpg",
+   "author": "henribergius",
+   "license": "CC BY-SA 2.0"
+  },
+  "turk-kahvesi": {
+   "src": "img/gun-tabagi/turk-kahvesi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Turkish_coffee_in_Istanbul.jpg",
+   "author": "Tema",
+   "license": "CC BY-SA 3.0"
+  },
+  "limonata": {
+   "src": "img/gun-tabagi/limonata.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lemonade_-_27682817724.jpg",
+   "author": "HarshLight",
+   "license": "CC BY 2.0"
+  },
+  "gavurdagi-salatasi": {
+   "src": "img/gun-tabagi/gavurdagi-salatasi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gavurda%C4%9F%C4%B1_salad_with_lor_cheese.jpg",
+   "author": "E4024",
+   "license": "CC BY-SA 4.0"
+  },
+  "humus": {
+   "src": "img/gun-tabagi/humus.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lebanese_style_hummus.jpg",
+   "author": "Beyrouthhh at English Wikipedia",
+   "license": "CC BY 3.0"
+  },
+  "gozleme": {
+   "src": "img/gun-tabagi/gozleme.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yufka-opening_the_dough.jpg",
+   "author": "Mussklprozz",
    "license": "CC BY-SA 3.0"
   }
  }

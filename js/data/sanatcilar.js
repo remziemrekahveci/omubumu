@@ -25,7 +25,7 @@ window.CATEGORIES.push({
     { id: "ajda-pekkan", name: "Ajda Pekkan", tag: "Süperstar", wiki: "Ajda Pekkan" },
     { id: "baris-manco", name: "Barış Manço", tag: "Anadolu rock", wiki: "Barış Manço", photo: "Barış Manço cropped.JPG" },
     { id: "ibrahim-tatlises", name: "İbrahim Tatlıses", tag: "İmparator", wiki: "İbrahim Tatlıses" },
-    { id: "muslum-gurses", name: "Müslüm Gürses", tag: "Müslüm Baba", wiki: "Müslüm Gürses", noPhoto: true },
+    { id: "muslum-gurses", name: "Müslüm Gürses", tag: "Müslüm Baba", wiki: "Müslüm Gürses", photo: "Muslum Gurses.jpg", pos: "14% 45%" },
     { id: "zeki-muren", name: "Zeki Müren", tag: "Sanat Güneşi", wiki: "Zeki Müren" },
     { id: "cem-karaca", name: "Cem Karaca", tag: "Anadolu rock", wiki: "Cem Karaca", photo: "Cem Karaca 1997.JPG" },
     { id: "orhan-gencebay", name: "Orhan Gencebay", tag: "Arabesk", wiki: "Orhan Gencebay" },

@@ -6,131 +6,131 @@ intro: Yeşilçam'dan bugüne diziler ve filmler. Her eşleşmede birini ele, fa
 poster: true
 icon: 📺
 ---
-Aşk-ı Memnu|Dizi
-G.O.R.A.|Film
-Muhteşem Yüzyıl|Dizi
-Hababam Sınıfı|Film
-Ezel|Dizi
-Eşkıya|Film
-Kurtlar Vadisi|Dizi
-Babam ve Oğlum|Film
-Çukur|Dizi
-Vizontele|Film
-Behzat Ç.|Dizi
-Recep İvedik|Film
-Leyla ile Mecnun|Dizi
-Yedinci Koğuştaki Mucize|Film
-Yalı Çapkını|Dizi
-Arif V 216|Film
-Kara Sevda|Dizi
-Organize İşler|Film
-Fatmagül'ün Suçu Ne?|Dizi
-Ayla|Film
-Avrupa Yakası|Dizi
-Müslüm|Film
-Yaprak Dökümü|Dizi
-Yahşi Batı|Film
-Bir Zamanlar Çukurova|Dizi
-Kurtlar Vadisi: Irak|Film
-Diriliş: Ertuğrul|Dizi
-Selvi Boylum Al Yazmalım|Film
-Kuruluş: Osman|Dizi
-Tosun Paşa|Film
-Sen Çal Kapımı|Dizi
-Süt Kardeşler|Film
-Erkenci Kuş|Dizi
-Neşeli Günler|Film
-Kiralık Aşk|Dizi
-Kibar Feyzo|Film
-Medcezir|Dizi
-Hokkabaz|Film
-Kuzey Güney|Dizi
-Düğün Dernek|Film
-Gümüş|Dizi
-Eyyvah Eyvah|Film
-İçerde|Dizi
-Kış Uykusu|Film
-Yargı|Dizi
-Ölümlü Dünya|Film
-Poyraz Karayel|Dizi
-Dünyayı Kurtaran Adam|Film
-Hercai|Dizi
-Fetih 1453|Film
-Sefirin Kızı|Dizi
-Kelebeğin Rüyası|Film
-Kızılcık Şerbeti|Dizi
-Bir Zamanlar Anadolu'da|Film
-Masumlar Apartmanı|Dizi
-Ahlat Ağacı|Film
-Bir Başkadır|Dizi
-Kocan Kadar Konuş|Film
-Şahsiyet|Dizi
-Aile Arasında|Film
-Kardeş Payı|Dizi
-Dedemin İnsanları|Film
-Seksenler|Dizi
-Av Mevsimi|Film
-Bizimkiler|Dizi
-Şabaniye|Film
-Çocuklar Duymasın|Dizi
-Çalgı Çengi|Film
-Yabancı Damat|Dizi
-Mucize|Film
-Sihirli Annem|Dizi
-Gönül Yarası|Film
-Kavak Yelleri|Dizi
-Uzak|Film
-Asi|Dizi
-Yol|Film
-Binbir Gece|Dizi
-Sürü|Film
-Adını Feriha Koydum|Dizi
-Çiçek Abbas|Film
-Öyle Bir Geçer Zaman ki|Dizi
-Bizim Aile|Film
-Karadayı|Dizi
-Hababam Sınıfı Sınıfta Kaldı|Film
-Ramo|Dizi
-Kahpe Bizans|Film
-Söz|Dizi
-Hayat Bilgisi|Dizi
-Ufak Tefek Cinayetler|Dizi
-Kara Para Aşk|Dizi
-Kırgın Çiçekler|Dizi
-Bizim Hikaye|Dizi
-Ihlamurlar Altında|Dizi
-Hatırla Sevgili|Dizi
-Deli Yürek|Dizi
-Arka Sokaklar|Dizi
-Tatlı Hayat|Dizi
-Cennet Mahallesi|Dizi
-Ulan İstanbul|Dizi
-Aşk Laftan Anlamaz|Dizi
-Dolunay|Dizi
-Kuzgun|Dizi
-Eşkıya Dünyaya Hükümdar Olmaz|Dizi
-Aldatmak|Dizi
-Teşkilat|Dizi
-Payitaht Abdülhamid|Dizi
-Camdaki Kız|Dizi
-Hekimoğlu|Dizi
-Sadakatsiz|Dizi
-Gönül Dağı|Dizi
-Yalan Dünya|Dizi
-Atiye|Dizi
-Hakan: Muhafız|Dizi
-Kulüp|Dizi
-Kızım|Dizi
-Mucize Doktor|Dizi
-Siyah Beyaz Aşk|Dizi
-Gibi|Dizi
-Ekip 1|Dizi
-Şefkat Tepe|Dizi
-Elif|Dizi
-Tozkoparan İskender|Dizi
-Bir İstanbul Masalı|Dizi
-Kaybolan Yıllar|Dizi
-Issız Adam|Film
-Kırmızı Oda|Dizi
-Çağrı|Film
-Masum|Dizi
+Aşk-ı Memnu|Dizi · Kıvanç Tatlıtuğ|tr:Kıvanç Tatlıtuğ
+G.O.R.A.|Film · Cem Yılmaz|tr:Cem Yılmaz
+Muhteşem Yüzyıl|Dizi · Halit Ergenç|tr:Halit Ergenç
+Hababam Sınıfı|Film · Adile Naşit|tr:Adile Naşit
+Ezel|Dizi · Kenan İmirzalıoğlu|tr:Kenan İmirzalıoğlu
+Eşkıya|Film · Şener Şen|tr:Şener Şen
+Kurtlar Vadisi|Dizi · Gürkan Uygun|tr:Gürkan Uygun
+Babam ve Oğlum|Film · Şerif Sezer|tr:Şerif Sezer
+Çukur|Dizi · Aras Bulut İynemli|tr:Aras Bulut İynemli
+Vizontele|Film · Yılmaz Erdoğan|tr:Yılmaz Erdoğan
+Behzat Ç.|Dizi · Erdal Beşikçioğlu|tr:Erdal Beşikçioğlu
+Recep İvedik|Film · Şahan Gökbakar|tr:Şahan Gökbakar
+Leyla ile Mecnun|Dizi · Ali Atay|tr:Ali Atay
+Yedinci Koğuştaki Mucize|Film · Aras Bulut İynemli|tr:Aras Bulut İynemli
+Yalı Çapkını|Dizi · Afra Saraçoğlu|tr:Afra Saraçoğlu
+Arif V 216|Film · Cem Yılmaz|tr:Cem Yılmaz
+Kara Sevda|Dizi · Burak Özçivit|tr:Burak Özçivit
+Organize İşler|Film · Yılmaz Erdoğan|tr:Yılmaz Erdoğan
+Fatmagül'ün Suçu Ne?|Dizi · Beren Saat|tr:Beren Saat
+Ayla|Film · İsmail Hacıoğlu|tr:İsmail Hacıoğlu
+Avrupa Yakası|Dizi · Gülse Birsel|tr:Gülse Birsel
+Müslüm|Film · Erkan Can|tr:Erkan Can
+Yaprak Dökümü|Dizi · Halil Ergün|tr:Halil Ergün
+Yahşi Batı|Film · Cem Yılmaz|tr:Cem Yılmaz
+Bir Zamanlar Çukurova|Dizi · Hilal Altınbilek|tr:Hilal Altınbilek
+Kurtlar Vadisi: Irak|Film · Billy Zane|en:Billy Zane
+Diriliş: Ertuğrul|Dizi · Engin Altan Düzyatan|tr:Engin Altan Düzyatan
+Selvi Boylum Al Yazmalım|Film · Türkan Şoray|tr:Türkan Şoray
+Kuruluş: Osman|Dizi · Burak Özçivit|tr:Burak Özçivit
+Tosun Paşa|Film · Şener Şen|tr:Şener Şen
+Sen Çal Kapımı|Dizi · Hande Erçel|tr:Hande Erçel
+Süt Kardeşler|Film · Halit Akçatepe|tr:Halit Akçatepe
+Erkenci Kuş|Dizi · Can Yaman|tr:Can Yaman
+Neşeli Günler|Film · Adile Naşit|tr:Adile Naşit
+Kiralık Aşk|Dizi · Elçin Sangu|tr:Elçin Sangu
+Kibar Feyzo|Film · Şener Şen|tr:Şener Şen
+Medcezir|Dizi · Serenay Sarıkaya|tr:Serenay Sarıkaya
+Hokkabaz|Film · Cem Yılmaz|tr:Cem Yılmaz
+Kuzey Güney|Dizi · Kıvanç Tatlıtuğ|tr:Kıvanç Tatlıtuğ
+Düğün Dernek|Film · Ahmet Kural|tr:Ahmet Kural
+Gümüş|Dizi · Songül Öden|tr:Songül Öden
+Eyyvah Eyvah|Film · Ata Demirer|tr:Ata Demirer
+İçerde|Dizi · Çağatay Ulusoy|tr:Çağatay Ulusoy
+Kış Uykusu|Film · Haluk Bilginer|tr:Haluk Bilginer
+Yargı|Dizi · Pınar Deniz|tr:Pınar Deniz
+Ölümlü Dünya|Film · Ezgi Mola|tr:Ezgi Mola
+Poyraz Karayel|Dizi · İlker Kaleli|tr:İlker Kaleli
+Aşk Tesadüfleri Sever|Film · Mehmet Günsür|tr:Mehmet Günsür
+Hercai|Dizi · Ebru Şahin|tr:Ebru Şahin (oyuncu)
+Fetih 1453|Film · Cengiz Coşkun|tr:Cengiz Coşkun
+Kadın|Dizi · Özge Özpirinçci|tr:Özge Özpirinçci
+Kelebeğin Rüyası|Film · Kıvanç Tatlıtuğ|tr:Kıvanç Tatlıtuğ
+Kızılcık Şerbeti|Dizi · Barış Kılıç|tr:Barış Kılıç
+Bir Zamanlar Anadolu'da|Film · Yılmaz Erdoğan|tr:Yılmaz Erdoğan
+Masumlar Apartmanı|Dizi · Ezgi Mola|tr:Ezgi Mola
+Ahlat Ağacı|Film · Murat Cemcir|tr:Murat Cemcir
+Asmalı Konak|Dizi · Nurgül Yeşilçay|tr:Nurgül Yeşilçay
+Kocan Kadar Konuş|Film · Ezgi Mola|tr:Ezgi Mola
+Şahsiyet|Dizi · Haluk Bilginer|tr:Haluk Bilginer
+Aile Arasında|Film · Demet Akbağ|tr:Demet Akbağ
+Kardeş Payı|Dizi · Emre Karayel|tr:Emre Karayel
+Dedemin İnsanları|Film · Yiğit Özşener|tr:Yiğit Özşener
+Seksenler|Dizi · Rasim Öztekin|tr:Rasim Öztekin
+Av Mevsimi|Film · Cem Yılmaz|tr:Cem Yılmaz
+Bizimkiler|Dizi · Erdal Özyağcılar|tr:Erdal Özyağcılar
+Çalıkuşu|Dizi · Fahriye Evcen|tr:Fahriye Evcen
+Çocuklar Duymasın|Dizi · Tamer Karadağlı|tr:Tamer Karadağlı
+Çalgı Çengi|Film · Ahmet Kural|tr:Ahmet Kural
+Susuz Yaz|Film · Hülya Koçyiğit|tr:Hülya Koçyiğit
+Mucize|Film · Talat Bulut|tr:Talat Bulut
+Sihirli Annem|Dizi · Hümeyra|tr:Hümeyra
+Gönül Yarası|Film · Şener Şen|tr:Şener Şen
+Kiraz Mevsimi|Dizi · Serkan Çayoğlu|tr:Serkan Çayoğlu
+Uzak|Film · Nazan Kesal|tr:Nazan Kesal
+Asi|Dizi · Murat Yıldırım|tr:Murat Yıldırım (oyuncu)
+Yol|Film · Tarık Akan|tr:Tarık Akan
+Binbir Gece|Dizi · Bergüzar Korel|tr:Bergüzar Korel
+Sürü|Film · Tarık Akan|tr:Tarık Akan
+Adını Feriha Koydum|Dizi · Hazal Kaya|tr:Hazal Kaya
+Çiçek Abbas|Film · İlyas Salman|tr:İlyas Salman
+Öyle Bir Geçer Zaman ki|Dizi · Erkan Petekkaya|tr:Erkan Petekkaya
+Bizim Aile|Film · Adile Naşit|tr:Adile Naşit
+Karadayı|Dizi · Kenan İmirzalıoğlu|tr:Kenan İmirzalıoğlu
+Hababam Sınıfı Sınıfta Kaldı|Film · Tarık Akan|tr:Tarık Akan
+Ramo|Dizi · Murat Yıldırım|tr:Murat Yıldırım (oyuncu)
+Kahpe Bizans|Film · Cengiz Küçükayvaz|tr:Cengiz Küçükayvaz
+Söz|Dizi · Tolga Sarıtaş|tr:Tolga Sarıtaş
+Şeref Meselesi|Dizi · Kerem Bürsin|tr:Kerem Bürsin
+Ufak Tefek Cinayetler|Dizi · Tülin Özen|tr:Tülin Özen
+Afili Aşk|Dizi · Burcu Özberk|tr:Burcu Özberk
+Kardeşim Benim|Film · Murat Boz|tr:Murat Boz
+Bizim Hikaye|Dizi · Hazal Kaya|tr:Hazal Kaya
+Ihlamurlar Altında|Dizi · Tuba Büyüküstün|tr:Tuba Büyüküstün
+Hatırla Sevgili|Dizi · Beren Saat|tr:Beren Saat
+Deli Yürek|Dizi · Kenan İmirzalıoğlu|tr:Kenan İmirzalıoğlu
+Doğduğun Ev Kaderindir|Dizi · Demet Özdemir|tr:Demet Özdemir
+Tatlı Hayat|Dizi · Gamze Özçelik|tr:Gamze Özçelik
+Cennet Mahallesi|Dizi · Özkan Uğur|tr:Özkan Uğur
+Vatanım Sensin|Dizi · Bergüzar Korel|tr:Bergüzar Korel
+Aşk Laftan Anlamaz|Dizi · Hande Erçel|tr:Hande Erçel
+Dolunay|Dizi · Can Yaman|tr:Can Yaman
+Kuzgun|Dizi · Burcu Biricik|tr:Burcu Biricik
+Eşkıya Dünyaya Hükümdar Olmaz|Dizi · Oktay Kaynarca|tr:Oktay Kaynarca
+Aldatmak|Dizi · Ercan Kesal|tr:Ercan Kesal
+Teşkilat|Dizi · Deniz Baysal|tr:Deniz Baysal
+Muhteşem Yüzyıl: Kösem|Dizi · Beren Saat|tr:Beren Saat
+Camdaki Kız|Dizi · Burcu Biricik|tr:Burcu Biricik
+Anne|Dizi · Cansu Dere|tr:Cansu Dere
+Sadakatsiz|Dizi · Cansu Dere|tr:Cansu Dere
+Fi|Dizi · Birkan Sokullu|tr:Birkan Sokullu
+Yalan Dünya|Dizi · Gülse Birsel|tr:Gülse Birsel
+Atiye|Dizi · Beren Saat|tr:Beren Saat
+Hakan: Muhafız|Dizi · Çağatay Ulusoy|tr:Çağatay Ulusoy
+Kulüp|Dizi · Salih Bademci|tr:Salih Bademci
+Kızım|Dizi · Beren Gökyıldız|tr:Beren Gökyıldız
+Mucize Doktor|Dizi · Reha Özcan|tr:Reha Özcan
+Siyah Beyaz Aşk|Dizi · Birce Akalay|tr:Birce Akalay
+Şahmaran|Dizi · Serenay Sarıkaya|tr:Serenay Sarıkaya
+Sultan|Film · Türkan Şoray|tr:Türkan Şoray
+Yeşilçam|Dizi · Cem Yılmaz|tr:Cem Yılmaz
+Bay Yanlış|Dizi · Can Yaman|tr:Can Yaman
+Eşref Rüya|Dizi · Çağatay Ulusoy|tr:Çağatay Ulusoy
+Aile|Dizi · Kıvanç Tatlıtuğ|tr:Kıvanç Tatlıtuğ
+Erşan Kuneri|Dizi · Cem Yılmaz|tr:Cem Yılmaz
+Issız Adam|Film · Cemal Hünal|tr:Cemal Hünal
+Kırmızı Oda|Dizi · Binnur Kaya|tr:Binnur Kaya
+Çağrı|Film · Anthony Quinn|en:Anthony Quinn
+Masum|Dizi · Haluk Bilginer|tr:Haluk Bilginer

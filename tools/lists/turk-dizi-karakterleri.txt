@@ -1,0 +1,73 @@
+id: turk-dizi-karakterleri
+title: Yerli Dizi & Film Karakterleri
+noun: yerli karakter
+question: Hangi karakter daha efsane?
+intro: Behlül'den Polat Alemdar'a, İnek Şaban'dan Yamaç'a unutulmaz karakterler. Her eşleşmede birini ele, favori karakterin kalana kadar devam et.
+cover: behlul-haznedar
+poster: true
+icon: 🎭
+---
+Behlül Haznedar|Aşk-ı Memnu · Kıvanç Tatlıtuğ|Kıvanç Tatlıtuğ
+Bihter Ziyagil|Aşk-ı Memnu · Beren Saat|Beren Saat
+Ezel Bayraktar|Ezel · Kenan İmirzalıoğlu|Kenan İmirzalıoğlu
+Kanuni Sultan Süleyman|Muhteşem Yüzyıl · Halit Ergenç|Halit Ergenç
+Hürrem Sultan|Muhteşem Yüzyıl · Meryem Uzerli|Meryem Uzerli
+Behzat Ç.|Behzat Ç. · Erdal Beşikçioğlu|Erdal Beşikçioğlu
+Yamaç Koçovalı|Çukur · Aras Bulut İynemli|Aras Bulut İynemli
+Arif Işık|G.O.R.A. · Cem Yılmaz|Cem Yılmaz
+Recep İvedik|Recep İvedik · Şahan Gökbakar|Şahan Gökbakar
+Baran|Eşkıya · Şener Şen|Şener Şen
+Kemal Soydere|Kara Sevda · Burak Özçivit|Burak Özçivit
+Ertuğrul Bey|Diriliş: Ertuğrul · Engin Altan Düzyatan|Engin Altan Düzyatan
+Mecnun Çınar|Leyla ile Mecnun · Ali Atay|Ali Atay
+Memati Baş|Kurtlar Vadisi · Gürkan Uygun|Gürkan Uygun
+Burhan Altıntop|Avrupa Yakası · Ata Demirer|Ata Demirer
+Seyran Şanlı|Yalı Çapkını · Afra Saraçoğlu|Afra Saraçoğlu
+Ferit Korhan|Yalı Çapkını · Mert Ramazan Demir|Mert Ramazan Demir
+Eda Yıldız|Sen Çal Kapımı · Hande Erçel|Hande Erçel
+Serkan Bolat|Sen Çal Kapımı · Kerem Bürsin|Kerem Bürsin
+Can Divit|Erkenci Kuş · Can Yaman|Can Yaman
+Sanem Aydın|Erkenci Kuş · Demet Özdemir|Demet Özdemir
+Yaman Koper|Medcezir · Çağatay Ulusoy|Çağatay Ulusoy
+Mira Beylice|Medcezir · Serenay Sarıkaya|Serenay Sarıkaya
+Defne Topaloğlu|Kiralık Aşk · Elçin Sangu|Elçin Sangu
+Asım Noyan|Organize İşler · Yılmaz Erdoğan|Yılmaz Erdoğan
+Süperman Samet|Organize İşler · Tolga Çevik|Tolga Çevik
+Aslı|Avrupa Yakası · Gülse Birsel|Gülse Birsel
+Sacit|Avrupa Yakası · Engin Günaydın|Engin Günaydın
+İsmail Abi|Leyla ile Mecnun · Serkan Keskin|Serkan Keskin
+Erdal Bakkal|Leyla ile Mecnun · Cengiz Bozkurt|Cengiz Bozkurt
+Cengiz Atay|Ezel · Barış Falay|Barış Falay
+Eyşan|Ezel · Cansu Dere|Cansu Dere
+Firdevs Yöreoğlu|Aşk-ı Memnu · Nebahat Çehre|Nebahat Çehre
+Adnan Ziyagil|Aşk-ı Memnu · Selçuk Yöntem|Selçuk Yöntem
+Şehzade Mustafa|Muhteşem Yüzyıl · Mehmet Günsür|Mehmet Günsür
+Ceylin Erguvan|Yargı · Pınar Deniz|Pınar Deniz
+Feriha Yılmaz|Adını Feriha Koydum · Hazal Kaya|Hazal Kaya
+Elif Denizer|Kara Para Aşk · Tuba Büyüküstün|Tuba Büyüküstün
+Cihan Gürpınar|Asi · Murat Yıldırım (oyuncu)|Murat Yıldırım (oyuncu)
+Agah Beyoğlu|Şahsiyet · Haluk Bilginer|Haluk Bilginer
+Feride|Karadayı · Bergüzar Korel|Bergüzar Korel
+Züleyha|Bir Zamanlar Çukurova · Hilal Altınbilek|Hilal Altınbilek
+Demir Yaman|Bir Zamanlar Çukurova · Murat Ünalmış|Murat Ünalmış
+Tarkan|Tarkan · Kartal Tibet|Kartal Tibet
+Asya|Selvi Boylum Al Yazmalım · Türkan Şoray|Türkan Şoray
+Haluk|Çocuklar Duymasın · Tamer Karadağlı|Tamer Karadağlı
+Ali Rıza Bey|Yaprak Dökümü · Halil Ergün|Halil Ergün
+Efsun|Kocan Kadar Konuş · Ezgi Mola|Ezgi Mola
+Kuzey Tekinoğlu|Kuzey Güney · Kıvanç Tatlıtuğ|Kıvanç Tatlıtuğ
+Osman Bey|Kuruluş: Osman · Burak Özçivit|Burak Özçivit
+Şehrazat|Binbir Gece · Bergüzar Korel|Bergüzar Korel
+Damat Ferit|Hababam Sınıfı · Tarık Akan|Tarık Akan
+Güdük Necmi|Hababam Sınıfı · Halit Akçatepe|Halit Akçatepe
+Çalıkuşu Feride|Çalıkuşu · Fahriye Evcen|Fahriye Evcen
+İlyas|Selvi Boylum Al Yazmalım · Kadir İnanır|Kadir İnanır
+Poyraz Karayel|Poyraz Karayel · İlker Kaleli|İlker Kaleli
+Turgut Alp|Diriliş: Ertuğrul · Cengiz Coşkun|Cengiz Coşkun
+Hızır Çakırbeyli|Eşkıya Dünyaya Hükümdar Olmaz · Oktay Kaynarca|Oktay Kaynarca
+Yavuz Karasu|Söz · Tolga Sarıtaş|Tolga Sarıtaş
+Ali Kaptan|Öyle Bir Geçer Zaman ki · Erkan Petekkaya|Erkan Petekkaya
+Nur|Gümüş · Songül Öden|Songül Öden
+Bahar Çeşmeli|Kadın · Özge Özpirinçci|Özge Özpirinçci
+Bahar Hanım|Asmalı Konak · Nurgül Yeşilçay|Nurgül Yeşilçay
+Salih|Çalgı Çengi · Ahmet Kural|Ahmet Kural

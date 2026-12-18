@@ -6,131 +6,131 @@ intro: Hollywood'dan Netflix'e efsane diziler ve filmler. Her eşleşmede birini
 poster: true
 icon: 🍿
 ---
-Breaking Bad|Dizi
-Titanik|Film
-Game of Thrones|Dizi
-Baba|Film
-La Casa de Papel|Dizi
-Esaretin Bedeli|Film
-Prison Break|Dizi
-Yüzüklerin Efendisi|Film
-Friends|Dizi
-Harry Potter|Film
-Peaky Blinders|Dizi
-Forrest Gump|Film
-Stranger Things|Dizi
-Matrix|Film
-Squid Game|Dizi
-Kara Şövalye|Film
-The Walking Dead|Dizi
-Başlangıç|Film
-Dark|Dizi
-Yıldızlararası|Film
-Wednesday|Dizi
-Avatar|Film
-Sherlock|Dizi
-Joker|Film
-How I Met Your Mother|Dizi
-Yenilmezler: Oyunun Sonu|Film
-The Big Bang Theory|Dizi
-Dövüş Kulübü|Film
-The Witcher|Dizi
-Gladyatör|Film
-Vikings|Dizi
-Karayip Korsanları|Film
-The Office|Dizi
-Hızlı ve Öfkeli|Film
-Lost|Dizi
-Aslan Kral|Animasyon
-Dexter|Dizi
-Ucuz Roman|Film
-The Boys|Dizi
-Yeşil Yol|Film
-House of the Dragon|Dizi
-Kuzuların Sessizliği|Film
-The Last of Us|Dizi
-Jurassic Park|Film
-Better Call Saul|Dizi
-Terminatör 2|Film
-Narcos|Dizi
-Yıldız Savaşları|Film
-Black Mirror|Dizi
-Geleceğe Dönüş|Film
-Dr. House|Dizi
-Cesur Yürek|Film
-Chernobyl|Dizi
-Er Ryan'ı Kurtarmak|Film
-The Crown|Dizi
-Schindler'in Listesi|Film
-Lupin|Dizi
-Shrek|Animasyon
-The Simpsons|Dizi
-Buz Devri|Animasyon
-Rick and Morty|Dizi
-Oyuncak Hikayesi|Animasyon
-Suits|Dizi
-Kayıp Balık Nemo|Animasyon
-Lucifer|Dizi
-Rocky|Film
-Grey's Anatomy|Dizi
-Kill Bill|Film
-Supernatural|Dizi
-John Wick|Film
-The Sopranos|Dizi
-Görevimiz Tehlike|Film
-Mr. Robot|Dizi
-Örümcek-Adam|Film
-Westworld|Dizi
-Barbie|Film
-True Detective|Dizi
-Oppenheimer|Film
-Euphoria|Dizi
-Dune|Film
-Elite|Dizi
-Karlar Ülkesi|Animasyon
-You|Dizi
-Kung Fu Panda|Animasyon
-The Mandalorian|Dizi
-Yukarı Bak|Animasyon
-Arcane|Dizi
-Ratatouille|Animasyon
-Bridgerton|Dizi
-Çılgın Hırsız|Animasyon
-Emily in Paris|Dizi
-Ters Yüz|Animasyon
-Gossip Girl|Dizi
-Coco|Animasyon
-The Vampire Diaries|Dizi
-Madagaskar|Animasyon
-13 Reasons Why|Dizi
-Hayat Güzeldir|Film
-Two and a Half Men|Dizi
-Parazit|Film
-Seinfeld|Dizi
-Ruhların Kaçışı|Animasyon
-Ozark|Dizi
-Piyanist|Film
-The Queen's Gambit|Dizi
-Leon|Film
-Succession|Dizi
-Truman Show|Film
-Shōgun|Dizi
-Zindan Adası|Film
-Desperate Housewives|Dizi
-Köstebek|Film
-Fargo|Dizi
-Para Avcısı|Film
-Mindhunter|Dizi
-Prestij|Film
-Yellowstone|Dizi
-Akıl Defteri|Film
-Ted Lasso|Dizi
-Yedi|Film
-Attack on Titan|Anime
-Olağan Şüpheliler|Film
-One Piece|Anime
-Zor Ölüm|Film
-Severance|Dizi
-Yağmur Adam|Film
-The Bear|Dizi
-Hobbit|Film
+Breaking Bad|Dizi · Bryan Cranston|en:Bryan Cranston
+Titanik|Film · Leonardo DiCaprio|en:Leonardo DiCaprio
+Game of Thrones|Dizi · Emilia Clarke|en:Emilia Clarke
+Baba|Film · Marlon Brando|en:Marlon Brando
+La Casa de Papel|Dizi · Úrsula Corberó|en:Úrsula Corberó
+Esaretin Bedeli|Film · Morgan Freeman|en:Morgan Freeman
+Prison Break|Dizi · Wentworth Miller|en:Wentworth Miller
+Yüzüklerin Efendisi|Film · Elijah Wood|en:Elijah Wood
+Friends|Dizi · Jennifer Aniston|en:Jennifer Aniston
+Harry Potter|Film · Daniel Radcliffe|en:Daniel Radcliffe
+Peaky Blinders|Dizi · Cillian Murphy|en:Cillian Murphy
+Forrest Gump|Film · Tom Hanks|en:Tom Hanks
+Stranger Things|Dizi · Millie Bobby Brown|en:Millie Bobby Brown
+Matrix|Film · Laurence Fishburne|en:Laurence Fishburne
+Squid Game|Dizi · Lee Jung-jae|en:Lee Jung-jae
+Kara Şövalye|Film · Heath Ledger|en:Heath Ledger
+The Walking Dead|Dizi · Andrew Lincoln|en:Andrew Lincoln
+Başlangıç|Film · Joseph Gordon-Levitt|en:Joseph Gordon-Levitt
+Dark|Dizi · Louis Hofmann|en:Louis Hofmann
+Yıldızlararası|Film · Matthew McConaughey|en:Matthew McConaughey
+Wednesday|Dizi · Jenna Ortega|en:Jenna Ortega
+Avatar|Film · Zoe Saldaña|en:Zoe Saldaña
+Sherlock|Dizi · Benedict Cumberbatch|en:Benedict Cumberbatch
+Joker|Film · Joaquin Phoenix|en:Joaquin Phoenix
+How I Met Your Mother|Dizi · Neil Patrick Harris|en:Neil Patrick Harris
+Yenilmezler: Oyunun Sonu|Film · Robert Downey Jr.|en:Robert Downey Jr.
+The Big Bang Theory|Dizi · Jim Parsons|en:Jim Parsons
+Dövüş Kulübü|Film · Brad Pitt|en:Brad Pitt
+The Witcher|Dizi · Henry Cavill|en:Henry Cavill
+Gladyatör|Film · Russell Crowe|en:Russell Crowe
+Vikings|Dizi · Travis Fimmel|en:Travis Fimmel
+Karayip Korsanları|Film · Johnny Depp|en:Johnny Depp
+The Office|Dizi · Steve Carell|en:Steve Carell
+Hızlı ve Öfkeli|Film · Vin Diesel|en:Vin Diesel
+Lost|Dizi · Evangeline Lilly|en:Evangeline Lilly
+Aslan Kral|Animasyon · James Earl Jones (ses)|en:James Earl Jones
+Dexter|Dizi · Michael C. Hall|en:Michael C. Hall
+Ucuz Roman|Film · John Travolta|en:John Travolta
+The Boys|Dizi · Karl Urban|en:Karl Urban
+Yeşil Yol|Film · Michael Clarke Duncan|en:Michael Clarke Duncan
+House of the Dragon|Dizi · Matt Smith|en:Matt Smith
+Kuzuların Sessizliği|Film · Jodie Foster|en:Jodie Foster
+The Last of Us|Dizi · Pedro Pascal|en:Pedro Pascal
+Jurassic Park|Film · Jeff Goldblum|en:Jeff Goldblum
+Better Call Saul|Dizi · Bob Odenkirk|en:Bob Odenkirk
+Terminatör 2|Film · Arnold Schwarzenegger|en:Arnold Schwarzenegger
+Narcos|Dizi · Wagner Moura|en:Wagner Moura
+Yıldız Savaşları|Film · Harrison Ford|en:Harrison Ford
+Black Mirror|Dizi · Charlie Brooker (yaratıcı)|en:Charlie Brooker
+Geleceğe Dönüş|Film · Michael J. Fox|en:Michael J. Fox
+Dr. House|Dizi · Hugh Laurie|en:Hugh Laurie
+Cesur Yürek|Film · Mel Gibson|en:Mel Gibson
+Chernobyl|Dizi · Jared Harris|en:Jared Harris
+Er Ryan'ı Kurtarmak|Film · Matt Damon|en:Matt Damon
+The Crown|Dizi · Claire Foy|en:Claire Foy
+Schindler'in Listesi|Film · Liam Neeson|en:Liam Neeson
+Lupin|Dizi · Omar Sy|en:Omar Sy
+Shrek|Animasyon · Mike Myers (ses)|en:Mike Myers
+The Simpsons|Dizi · Matt Groening (yaratıcı)|en:Matt Groening
+Buz Devri|Animasyon · Ray Romano (ses)|en:Ray Romano
+Rick and Morty|Dizi · Dan Harmon (yaratıcı)|en:Dan Harmon
+Oyuncak Hikayesi|Animasyon · Tim Allen (ses)|en:Tim Allen
+Suits|Dizi · Gabriel Macht|en:Gabriel Macht
+Kayıp Balık Nemo|Animasyon · Ellen DeGeneres (ses)|en:Ellen DeGeneres
+Lucifer|Dizi · Tom Ellis|en:Tom Ellis (actor)
+Rocky|Film · Sylvester Stallone|en:Sylvester Stallone
+Grey's Anatomy|Dizi · Ellen Pompeo|en:Ellen Pompeo
+Kill Bill|Film · Uma Thurman|en:Uma Thurman
+Supernatural|Dizi · Jensen Ackles|en:Jensen Ackles
+John Wick|Film · Keanu Reeves|en:Keanu Reeves
+The Sopranos|Dizi · James Gandolfini|en:James Gandolfini
+Görevimiz Tehlike|Film · Tom Cruise|en:Tom Cruise
+Mr. Robot|Dizi · Rami Malek|en:Rami Malek
+Örümcek-Adam|Film · Tom Holland|en:Tom Holland
+Westworld|Dizi · Evan Rachel Wood|en:Evan Rachel Wood
+Barbie|Film · Margot Robbie|en:Margot Robbie
+True Detective|Dizi · Woody Harrelson|en:Woody Harrelson
+Oppenheimer|Film · Emily Blunt|en:Emily Blunt
+Euphoria|Dizi · Zendaya|en:Zendaya
+Dune|Film · Timothée Chalamet|en:Timothée Chalamet
+Elite|Dizi · Danna Paola|en:Danna Paola
+Karlar Ülkesi|Animasyon · Idina Menzel (ses)|en:Idina Menzel
+You|Dizi · Penn Badgley|en:Penn Badgley
+Kung Fu Panda|Animasyon · Jack Black (ses)|en:Jack Black
+The Mandalorian|Dizi · Jon Favreau (yaratıcı)|en:Jon Favreau
+Yukarı Bak|Animasyon · Ed Asner (ses)|en:Ed Asner
+Arcane|Dizi · Hailee Steinfeld|en:Hailee Steinfeld
+Ratatouille|Animasyon · Brad Bird (yönetmen)|en:Brad Bird
+Bridgerton|Dizi · Regé-Jean Page|en:Regé-Jean Page
+Çılgın Hırsız|Animasyon · Pierre Coffin (yönetmen)|en:Pierre Coffin
+Emily in Paris|Dizi · Lily Collins|en:Lily Collins
+Ters Yüz|Animasyon · Pete Docter (yönetmen)|en:Pete Docter
+Gossip Girl|Dizi · Blake Lively|en:Blake Lively
+Coco|Animasyon · Lee Unkrich (yönetmen)|en:Lee Unkrich
+The Vampire Diaries|Dizi · Ian Somerhalder|en:Ian Somerhalder
+Madagaskar|Animasyon · Ben Stiller (ses)|en:Ben Stiller
+13 Reasons Why|Dizi · Dylan Minnette|en:Dylan Minnette
+Hayat Güzeldir|Film · Roberto Benigni|en:Roberto Benigni
+Two and a Half Men|Dizi · Charlie Sheen|en:Charlie Sheen
+Parazit|Film · Song Kang-ho|en:Song Kang-ho
+Seinfeld|Dizi · Jerry Seinfeld|en:Jerry Seinfeld
+Ruhların Kaçışı|Animasyon · Hayao Miyazaki (yönetmen)|en:Hayao Miyazaki
+Ozark|Dizi · Jason Bateman|en:Jason Bateman
+Piyanist|Film · Adrien Brody|en:Adrien Brody
+The Queen's Gambit|Dizi · Anya Taylor-Joy|en:Anya Taylor-Joy
+Leon|Film · Jean Reno|en:Jean Reno
+Succession|Dizi · Brian Cox|en:Brian Cox (actor)
+Truman Show|Film · Jim Carrey|en:Jim Carrey
+Shōgun|Dizi · Hiroyuki Sanada|en:Hiroyuki Sanada
+Zindan Adası|Film · Mark Ruffalo|en:Mark Ruffalo
+Desperate Housewives|Dizi · Eva Longoria|en:Eva Longoria
+Köstebek|Film · Jack Nicholson|en:Jack Nicholson
+Fargo|Dizi · Billy Bob Thornton|en:Billy Bob Thornton
+Para Avcısı|Film · Jonah Hill|en:Jonah Hill
+Mindhunter|Dizi · Jonathan Groff|en:Jonathan Groff
+Prestij|Film · Hugh Jackman|en:Hugh Jackman
+Yellowstone|Dizi · Kevin Costner|en:Kevin Costner
+Akıl Defteri|Film · Guy Pearce|en:Guy Pearce
+Ted Lasso|Dizi · Jason Sudeikis|en:Jason Sudeikis
+Yedi|Film · Gwyneth Paltrow|en:Gwyneth Paltrow
+Attack on Titan|Anime · Hajime Isayama (yaratıcı)|en:Hajime Isayama
+Olağan Şüpheliler|Film · Gabriel Byrne|en:Gabriel Byrne
+One Piece|Anime · Iñaki Godoy|en:Iñaki Godoy
+Zor Ölüm|Film · Bruce Willis|en:Bruce Willis
+Severance|Dizi · Adam Scott|en:Adam Scott (actor)
+Yağmur Adam|Film · Dustin Hoffman|en:Dustin Hoffman
+The Bear|Dizi · Jeremy Allen White|en:Jeremy Allen White
+Hobbit|Film · Martin Freeman|en:Martin Freeman

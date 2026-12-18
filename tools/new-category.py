@@ -27,7 +27,8 @@ for line in body.strip().splitlines():
     if it["id"] in seen:
         sys.exit("Tekrar eden öğe: " + name)
     seen.add(it["id"])
-    if meta.get("poster") != "true":
+    # Afiş (dizi/film) kategorilerinde 3. sütun isteğe bağlı: fotoğrafı kullanılacak sayfa (örn. başrol oyuncusu)
+    if meta.get("poster") != "true" or (len(parts) > 2 and parts[2]):
         wiki = parts[2] if len(parts) > 2 and parts[2] else name
         it["wiki"] = wiki if re.match(r"^(en|tr):", wiki) or lang == "tr" else "en:" + wiki
         if len(parts) > 3 and parts[3] == "-":
